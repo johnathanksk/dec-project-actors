@@ -10,6 +10,10 @@ Small, focused data tools (Actors) for the Apify platform, billed per result. Ea
 | [Shopify Store Product Catalogue and Price Tracker](actors/shopify-products) | Products, prices, sale and stock status from public Shopify stores | US$1.00 per 1,000 products | [Run on Apify](https://apify.com/orcaline/shopify-products) |
 | [App Details from Google Play and the App Store](actors/app-listing-details) | Ratings, installs, versions and other listing facts for apps | US$0.70 per 1,000 apps | [Run on Apify](https://apify.com/orcaline/app-listing-details) |
 
+## Free weekly data
+
+[Open hiring data](https://johnathanksk.github.io/dec-project-actors/): a remote hiring snapshot and a startup hiring tracker, rebuilt every Monday from public job boards with these tools.
+
 ## Repository layout
 
 - `actors/<name>/`: one folder per Actor (TypeScript, Apify SDK), with its README, COMPLIANCE.md (data-source checks and test results) and store.json (pricing and visibility).
