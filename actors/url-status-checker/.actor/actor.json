@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "url-status-checker",
   "title": "Bulk URL Status and Redirect Chain Checker",
-  "description": "Check a list of URLs in bulk: HTTP status code, every redirect hop, final URL, response time, content type and clear problem flags such as broken, redirect loop, long redirect chain, temporary redirect and slow.",
+  "description": "Paste URLs, get status codes, every redirect hop and plain problem flags like broken, loop or slow. Built for site migrations, link audits and calm launches.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

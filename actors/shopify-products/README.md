@@ -1,15 +1,21 @@
 # Shopify Store Product Catalogue and Price Tracker
 
-Get every product from public Shopify stores with prices, sale status, stock status and variant counts, one record per product. Track competitors' new products and price changes. Costs US$1.00 per 1,000 products.
+Give it a Shopify store. Get its whole catalogue back: prices, sales, stock and variants, one tidy row per product.
 
-## What it does
+## Why people use it
 
-You give it a list of Shopify store addresses. It reads each store's public product catalogue and returns one clean record per product: title, brand, product type, tags, lowest and highest price, compare-at price, whether it is on sale, whether it is in stock, and how many variants are available.
+- **Competitor price monitoring.** See who's discounting and by how much.
+- **New launch alerts.** Schedule it with *Only new products since last run*.
+- **Market research datasets** across a whole niche of stores.
 
-- Use it for **competitor price monitoring**, **new product alerts**, **catalogue research** and **market datasets**.
-- Turn on **Only new products since last run** and schedule it daily to get just the new launches.
-- Turn on **Include variant details** for per-variant SKU, price and availability.
-- No login, no proxies, no browser. Typical runs finish in seconds.
+## What's nice about it
+
+- Reads the store's public catalogue directly. No browser, so it's quick: about 1,000 products in two minutes.
+- Clean fields: lowest and highest price, compare-at price, `onSale`, `inStock`, variant counts.
+- Optional per-variant detail with SKU, price and availability.
+- Stores that keep their catalogue private are skipped politely and named in the log.
+
+**US$1.00 per 1,000 products.**
 
 ## Input
 
@@ -72,3 +78,7 @@ Pay per result: **US$1.00 per 1,000 products** (US$0.001 per product), plus US$0
 - Product descriptions and images are not included. Open `productUrl` for them.
 - The Actor respects each store's robots.txt and waits at least 1 second between requests to the same store.
 - A store returns at most 250 products per request, so very large catalogues take a few seconds per thousand products.
+
+## Feedback
+
+If it saves you time, a quick rating on the Store page helps a lot. If something is off, open an issue on the Issues tab and I will take a look quickly.

@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "app-listing-details",
   "title": "App Store and Google Play App Details",
-  "description": "Get listing facts for any Google Play or Apple App Store app: name, category, rating, rating count, installs, price, in-app purchases, ads, content rating, version, last update and size. One clean record per app.",
+  "description": "Ratings, installs, price, version and last update for any Google Play or App Store app. Both stores, one run, one clean row per app.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

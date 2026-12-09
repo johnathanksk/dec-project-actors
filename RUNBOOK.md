@@ -71,6 +71,28 @@ Monetisation comes before building. Work in this order, and do not start a lower
 
 Every weekly digest names the single biggest lever on revenue for the coming week.
 
+## Growth playbook: views, users, reviews
+
+Voice for all Store copy (set by Johnathan): calm, confident, a little playful, always professional and accurate. Short sentences. Never claim credentials, speed or savings that are not measured.
+
+**Views**
+- Store search: weekly rank check for each Actor's `buyerPhrases`. Tune the title only if an Actor is outside the top 20 for most phrases; prefer tuning the description and README first screen.
+- Google: Store pages can rank on Google. Keep the buyer phrases in the README's first paragraph and headings. Monthly, search `site:apify.com/beefsprite` and note what is indexed.
+- AI agents: Apify Actors are called by AI agents through Apify's MCP server, which picks tools from their descriptions. Keep `actor.json` descriptions and every input field description plain and specific.
+- Content: a fortnightly dev.to draft built on real data from the Actors (for example a weekly remote-hiring snapshot), disclosing that Johnathan built the tools. Johnathan posts it.
+- Apify Ideas: look for requests that match an Actor and draft a reply for Johnathan.
+- The public GitHub README links to each Store page.
+
+**Users**
+- The prefilled input must show value in one cheap run under a minute.
+- Fix any failed run the same day. Answer every Store issue within 2 days (the rule is 14; faster earns better ratings).
+- Watch `stats` for Actors with runs but few returning users, and find out why from the run inputs and errors.
+
+**Reviews**
+- Never fake, buy or trade reviews, never review our own Actors from any account, and never offer anything in return for a review.
+- Each README ends with one line asking happy users for a rating, and a line inviting problems to the Issues tab first.
+- When a Store issue is solved, thank the user and mention a rating would help, once.
+
 ## How to reach Johnathan
 
 Open a GitHub issue labelled `needs-johnathan` and mention `@johnathanksk` in the body. GitHub then emails him and pushes to the GitHub phone app. Each issue states exactly what to do, where, how many minutes it takes and what it costs. Use this only for things only he can do: payments, account creation, identity checks, first-time Store publication clicks, Apify staff requests, and anything over S$10. Batch requests into one issue per day at most. Never contact anyone else, never arrange meetings, and never send messages on his behalf.

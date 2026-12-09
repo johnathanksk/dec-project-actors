@@ -1,15 +1,21 @@
 # Company Career Site Job Feed (Greenhouse, Lever, Ashby)
 
-Get every open job from company career sites on Greenhouse, Lever, Ashby and Recruitee as clean, structured records: title, department, location, remote or hybrid, posted date and apply link. One record per job. Costs US$1.00 per 1,000 jobs.
+Point it at a few companies. Get every open job back as clean, structured data. That's the whole trick.
 
-## What it does
+## Why people use it
 
-You give it a list of companies. It reads each company's public job board through the board's official public API and returns one record per open job. Use it to track who is hiring, monitor competitors' hiring, build a job board, or feed a daily jobs alert.
+- **Track who's hiring.** Competitors, target accounts, the startup everyone's talking about.
+- **Daily job alerts.** Schedule it with *Only new jobs since last run* and get just the fresh postings.
+- **Feed a job board or dashboard** without writing four different integrations.
 
-- Works with **Greenhouse, Lever, Ashby and Recruitee** boards.
-- Filter by **title keywords** and **location keywords**.
-- Turn on **Only new jobs since last run** and schedule it daily to get just the new postings.
-- No login, no proxies, no browser. Runs finish in seconds.
+## What's nice about it
+
+- Works with **Greenhouse, Lever, Ashby and Recruitee** in one run. Paste a careers URL or `lever:palantir`, either works.
+- Filter by **title** and **location** keywords.
+- Uses each board's official public API. No browser, no proxies, so a typical run finishes in under a minute.
+- Short description snippet included, with emails and phone numbers stripped out.
+
+**US$1.00 per 1,000 jobs.** With only-new mode on, watching 20 companies every morning usually costs a few dollars a year.
 
 ## Input
 
@@ -73,3 +79,7 @@ Pay per result: **US$1.00 per 1,000 jobs** (US$0.001 per job), plus US$0.002 per
 - Recruiter names, emails and phone numbers are never returned.
 - The Actor respects each site's robots.txt and waits at least 1 second between requests to the same site, so very large company lists take a little longer.
 - If a slug is wrong, the run logs a warning and carries on with the other companies.
+
+## Feedback
+
+If it saves you time, a quick rating on the Store page helps a lot. If something is off, open an issue on the Issues tab and I will take a look quickly.
