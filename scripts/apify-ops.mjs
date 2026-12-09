@@ -104,8 +104,11 @@ async function health(names) {
             const secs = Math.round((Date.now() - started) / 1000);
             if (run.status !== 'SUCCEEDED') problem = `Run ended with status ${run.status} after ${secs} s. Run ID ${run.id}.`;
             else {
-                const ds = await api(`/datasets/${run.defaultDatasetId}`);
-                items = ds?.itemCount ?? 0;
+                // The dataset's itemCount lags a few seconds behind short runs, so read items directly.
+                const listRes = await fetch(`${API}/datasets/${run.defaultDatasetId}/items?limit=1&clean=true`, { headers: { authorization: `Bearer ${TOKEN}` } });
+                const total = Number(listRes.headers.get('x-apify-pagination-total'));
+                const first = listRes.ok ? await listRes.json() : [];
+                items = Number.isFinite(total) && total > 0 ? total : Array.isArray(first) ? first.length : 0;
                 const usd = run.usageTotalUsd ?? null;
                 console.log(`${name}: ${items} items in ${secs} s, platform usage US$${usd ?? '?'}`);
                 if (!items) problem = `Run succeeded but returned 0 items. Run ID ${run.id}.`;
