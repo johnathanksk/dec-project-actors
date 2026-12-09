@@ -1,0 +1,35 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "source": { "type": "string", "description": "Job board the listing came from: Remote OK, Jobicy or We Work Remotely" },
+      "sourceUrl": { "type": "string", "description": "Attribution link to the listing on the source job board" },
+      "jobId": { "type": "string", "description": "Listing ID on the source job board" },
+      "title": { "type": "string" },
+      "companyName": { "type": ["string", "null"] },
+      "location": { "type": ["string", "null"], "description": "Where candidates may be based, as the board states it, for example \"USA Only\" or \"Worldwide\"" },
+      "tags": { "type": "array", "items": { "type": "string" }, "description": "Board tags or categories" },
+      "employmentType": { "type": ["string", "null"] },
+      "salaryText": { "type": ["string", "null"], "description": "Only when the board publishes a structured salary" },
+      "postedAt": { "type": ["string", "null"], "description": "ISO 8601" },
+      "jobUrl": { "type": ["string", "null"], "description": "Apply or listing link given by the board" },
+      "descriptionSnippet": { "type": ["string", "null"], "description": "Up to 300 characters, emails and phone numbers removed" },
+      "scrapedAt": { "type": "string" }
+    },
+    "required": ["source", "sourceUrl", "jobId", "title", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Jobs",
+      "transformation": { "fields": ["title", "companyName", "location", "salaryText", "postedAt", "source", "sourceUrl"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "sourceUrl": { "label": "Listing", "format": "link" },
+          "postedAt": { "label": "Posted", "format": "date" }
+        }
+      }
+    }
+  }
+}

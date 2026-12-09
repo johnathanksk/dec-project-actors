@@ -1,0 +1,20 @@
+{
+  "visibility": "private",
+  "title": "Shopify Store Product Catalogue and Price Tracker",
+  "pricing": {
+    "model": "PAY_PER_EVENT",
+    "events": {
+      "product": { "title": "Product", "description": "One product returned", "priceUsd": 0.001, "isPrimary": true },
+      "apify-actor-start": { "title": "Run start", "description": "Charged once per run", "priceUsd": 0.002 }
+    }
+  },
+  "nicheMedianPer1kUsd": 2.0,
+  "plannedPriceRise": "To US$1.50 per 1,000 once the Actor has 10 monthly users (14 days notice, max one change a month)",
+  "buyerPhrases": [
+    "shopify scraper",
+    "shopify products",
+    "shopify price tracker",
+    "competitor price monitoring shopify",
+    "shopify store catalog"
+  ]
+}

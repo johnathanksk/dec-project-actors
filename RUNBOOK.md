@@ -1,6 +1,6 @@
 # RUNBOOK
 
-How a fresh Claude session (usually a cloud scheduled task) runs this business. Read this whole file, then `research/NICHES.md`, `CREATED_BY_CLAUDE.md` and the newest files in `stats/` and `reports/` before acting.
+How a fresh Claude session (usually a cloud scheduled task) runs this business. Read this whole file, then `research/NICHES.md`, `CREATED_BY_CLAUDE.md`, the newest stats on the `data` branch and the newest files in `reports/` before acting.
 
 ## Who and what
 
@@ -31,7 +31,7 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 
 ## Daily run
 
-1. Read the newest `stats/YYYY-MM-DD.json` (written by `stats.yml`). Note users, runs, failures and earnings per Actor.
+1. Read the newest daily stats file. `stats.yml` commits it to the `data` branch (not main, because main only accepts PRs): run `git fetch origin data` and `git show origin/data:stats/YYYY-MM-DD.json`, or `git ls-tree --name-only origin/data stats/` to list them. Note users, runs and failures per Actor. Earnings are not in the API data; Johnathan reads them in Apify Console.
 2. Look for open GitHub issues labelled `broken` (opened by `health.yml`). For each one: reproduce from the logs in the issue, fix the Actor's code on a branch, and link the issue in the PR. An Actor broken for 7 days without a merged fix gets an unpublish PR.
 3. Check `stats/` for Apify Store issues and messages, if the stats workflow recorded them. Store issues must be answered within 14 days: draft the reply in `support/<actor>/<issue-id>.md` in the PR, because a cloud session cannot post on Apify. **Apify staff requests must be answered within 3 business days**: put them at the top of the PR title and description, prefixed `URGENT APIFY STAFF:`.
 4. Then do the next unblocked item in "Work queue" below. Stop when the run's PR is a sensible size.
@@ -51,19 +51,22 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 | 20 Dec 2026 | 5 Actors live and passing health checks | Say so in the digest |
 | 10 Jan 2027 | At least 5 external users and at least 1 paying user | Swap the 2 weakest niches (once only) |
 | 31 Jan 2027 | At least 15 monthly users and at least US$10 January revenue | Stop building; maintenance only |
-| 7 Mar 2027 | February profit at least US$20 | Wind down |
+| 12 Mar 2027 (February earnings are invoiced on 11 March) | February profit at least US$20 | Wind down |
 | 30 Apr 2027 | April profit at least US$150 | Do not scale beyond 12 Actors |
 
 ## Pricing rules
 
-Pay-per-event: one result event plus an optional small start event. For the first 4 to 5 weeks, price at roughly 50% of the niche median, never below 2 times the measured cost. Plan a rise once an Actor has 10 monthly users. Apify allows at most one price change a month, with 14 days' notice.
+Pay-per-event: one result event plus an optional small start event. Never also define Apify's default per-dataset-item event (`apify-default-dataset-item`), or buyers are charged twice. Earnings have no API: they come from the Apify invoice email and a monthly screenshot Johnathan takes around the 11th. For the first 4 to 5 weeks, price at roughly 50% of the niche median, never below 2 times the measured cost. Plan a rise once an Actor has 10 monthly users. Apify allows at most one price change a month, with 14 days' notice.
 
 ## Work queue
 
 Update this list in each PR. Items move top to bottom. Blocked items say who they wait for.
 
-1. [waiting for Johnathan] Merge the Step 1 PR (`research/NICHES.md`).
-2. Before any code: check Temasek's published portfolio list in a browser-capable session (temasek.com.sg returns 403 to scripts). If it cannot be fetched, ask Johnathan in the digest (2 minutes). Read Instahyre's terms of use. Record both checks in `research/NICHES.md`.
-3. Step 2: build the approved top 5 Actors in `actors/<name>/` (TypeScript, Apify SDK with Crawlee, CheerioCrawler or fetch, 256 MB). Each one gets `COMPLIANCE.md`, `input_schema.json` (required array input with prefilled example, `maxItems`, `onlyNewSinceLastRun` where it makes sense, using a named key-value store), a dataset schema, a README whose title names the job, and `store.json` (visibility, pricing, buyerPhrases). Target: live by 20 Dec 2026.
-4. Step 3: write `.github/workflows/deploy.yml`, `publish.yml`, `stats.yml` and `health.yml` as specified in the brief. None of them may print the token.
+Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad Transparency, Workday and trending searches dropped (see `research/NICHES.md` section 8); 5 Actors built and tested locally (`career-site-jobs`, `remote-jobs`, `url-status-checker`, `shopify-products`, `app-listing-details`); the four workflows written.
+
+1. [waiting for Johnathan] Merge PR #1 (Step 1) and then the Step 2 PR.
+2. [waiting for Johnathan] Create an Apify account, put `APIFY_TOKEN` in the GitHub repository secrets, and tell Claude the Apify username.
+3. After the token exists: merging the Step 2 PR triggers `deploy.yml`. Check the run in GitHub Actions. If it fails, fix it in a PR. Then run `health.yml` by hand (workflow_dispatch) and record the first real platform cost per 1,000 results in each `COMPLIANCE.md`; reprice in `store.json` if any cost is over half the price.
+4. Publish PR: set `"visibility": "public"` in each `store.json` and add the "Run on Apify" links (`https://apify.com/<username>/<name>`) to the root README. Johnathan merges; `publish.yml` applies it or opens an issue with console clicks. Target: all 5 live and passing health checks by 20 Dec 2026.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
+6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).

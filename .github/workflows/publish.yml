@@ -1,0 +1,39 @@
+# Applies visibility, title and pricing from actors/<name>/store.json after a merge.
+# If the API refuses something, it opens an issue with the exact console clicks.
+name: publish
+on:
+  push:
+    branches: [main]
+    paths: ['actors/*/store.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Apply store.json changes
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            names=""
+          else
+            names=$(git diff --name-only HEAD^ HEAD -- 'actors/*/store.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          node scripts/apify-ops.mjs publish $names
+      - name: Open an issue for manual steps
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s publish-manual-steps.md ]; then
+            gh issue create --title "Manual Apify console steps needed" --label needs-johnathan --body-file publish-manual-steps.md \
+              || gh issue create --title "Manual Apify console steps needed" --body-file publish-manual-steps.md
+          fi

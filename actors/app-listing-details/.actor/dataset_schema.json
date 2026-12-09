@@ -1,0 +1,50 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "input": { "type": "string", "description": "The input line this record came from" },
+      "store": { "type": ["string", "null"], "description": "google-play or app-store" },
+      "appId": { "type": ["string", "null"], "description": "Play package name or Apple numeric id" },
+      "name": { "type": ["string", "null"] },
+      "developerName": { "type": ["string", "null"], "description": "Only when the developer looks like an organisation, otherwise null" },
+      "developerIsOrganisation": { "type": "boolean" },
+      "category": { "type": ["string", "null"] },
+      "ratingAverage": { "type": ["number", "null"], "description": "Average star rating, 1 to 5" },
+      "ratingCount": { "type": ["number", "null"] },
+      "installs": { "type": ["string", "null"], "description": "Install range such as 1,000,000,000+ (Google Play only)" },
+      "priceText": { "type": ["string", "null"], "description": "Free, or the price as shown, for example $6.99" },
+      "isFree": { "type": ["boolean", "null"] },
+      "hasInAppPurchases": { "type": ["boolean", "null"] },
+      "containsAds": { "type": ["boolean", "null"] },
+      "contentRating": { "type": ["string", "null"], "description": "For example Everyone, Teen, 4+ or 13+" },
+      "version": { "type": ["string", "null"] },
+      "updatedAt": { "type": ["string", "null"], "description": "ISO 8601 date of the latest update" },
+      "releasedAt": { "type": ["string", "null"], "description": "YYYY-MM-DD first release date, when the store shows it (Google Play only)" },
+      "sizeText": { "type": ["string", "null"], "description": "Download size as shown (App Store only)" },
+      "minOsText": { "type": ["string", "null"], "description": "Minimum OS as shown" },
+      "summary": { "type": ["string", "null"], "description": "Up to 200 characters, emails and phone numbers removed" },
+      "appUrl": { "type": ["string", "null"] },
+      "country": { "type": "string" },
+      "language": { "type": "string" },
+      "scrapedAt": { "type": "string" },
+      "error": { "type": ["string", "null"], "description": "Set when the app could not be read. Error records are not charged." }
+    },
+    "required": ["input", "country", "language", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Apps",
+      "transformation": { "fields": ["store", "name", "developerName", "category", "ratingAverage", "ratingCount", "installs", "priceText", "version", "updatedAt", "appUrl", "error"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "appUrl": { "label": "App page", "format": "link" },
+          "updatedAt": { "label": "Updated", "format": "date" },
+          "ratingAverage": { "label": "Rating", "format": "number" },
+          "ratingCount": { "label": "Ratings", "format": "number" }
+        }
+      }
+    }
+  }
+}

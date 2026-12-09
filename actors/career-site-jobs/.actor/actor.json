@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "career-site-jobs",
+  "title": "Company Career Site Job Feed (Greenhouse, Lever, Ashby)",
+  "description": "Get every open job from company career sites on Greenhouse, Lever, Ashby and Recruitee as clean, structured records. Filter by title and location, and return only new jobs since your last run.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}
