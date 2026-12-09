@@ -1,0 +1,48 @@
+{
+  "title": "Bulk URL status checker input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs",
+      "type": "array",
+      "description": "One URL per line. http:// and https:// URLs are checked. A URL without a scheme, such as example.com, is checked as https://. Duplicates are removed.",
+      "editor": "stringList",
+      "prefill": ["https://apify.com", "http://github.com", "https://example.com/this-page-does-not-exist"]
+    },
+    "method": {
+      "title": "Request method",
+      "type": "string",
+      "description": "auto sends HEAD first and falls back to GET when the server rejects HEAD (405 or 501) or the HEAD request fails. HEAD or GET forces one method. GET reads at most the first 64 KB of the page and never stores it.",
+      "editor": "select",
+      "enum": ["auto", "HEAD", "GET"],
+      "enumTitles": ["Auto (HEAD, then GET if needed)", "HEAD only", "GET only"],
+      "default": "auto"
+    },
+    "timeoutSecs": {
+      "title": "Timeout per request (seconds)",
+      "type": "integer",
+      "description": "A request that takes longer is stopped and the URL is flagged as timeout.",
+      "minimum": 1,
+      "maximum": 60,
+      "default": 15
+    },
+    "maxConcurrency": {
+      "title": "Parallel requests",
+      "type": "integer",
+      "description": "How many URLs are checked at the same time across different sites. Each single site still gets at most 1 new request per second and at most 2 at once.",
+      "minimum": 1,
+      "maximum": 50,
+      "default": 10
+    },
+    "maxItems": {
+      "title": "Maximum URLs",
+      "type": "integer",
+      "description": "Stop after this many URLs have been checked. You pay per URL checked.",
+      "minimum": 1,
+      "maximum": 100000,
+      "default": 10000
+    }
+  },
+  "required": ["urls"]
+}

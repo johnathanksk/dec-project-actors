@@ -1,0 +1,56 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "inputUrl": { "type": "string", "description": "The URL as you entered it" },
+      "finalUrl": { "type": ["string", "null"], "description": "Where the redirect chain ended" },
+      "statusCode": { "type": ["integer", "null"], "description": "HTTP status of the first response (for the input URL)" },
+      "finalStatusCode": { "type": ["integer", "null"], "description": "HTTP status of the last response in the chain" },
+      "ok": { "type": "boolean", "description": "True when the chain ends in a 2xx response with no error" },
+      "hops": {
+        "type": "array",
+        "description": "Every response in the chain, in order: url, statusCode and location (the absolute redirect target, or null)",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": { "type": "string" },
+            "statusCode": { "type": "integer" },
+            "location": { "type": ["string", "null"] }
+          }
+        }
+      },
+      "hopCount": { "type": "integer", "description": "Number of redirects followed" },
+      "responseTimeMs": { "type": ["integer", "null"], "description": "Total time to response headers over all hops, in milliseconds" },
+      "contentType": { "type": ["string", "null"], "description": "Content-Type of the final response" },
+      "flags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "broken, redirect-chain, redirect-loop, http-to-https, https-to-http, temporary-redirect, slow, robots-blocked, timeout"
+      },
+      "error": { "type": ["string", "null"], "description": "For example invalid-url, timeout, redirect-loop, too-many-redirects or network-error: ENOTFOUND" },
+      "robotsBlocked": { "type": "boolean", "description": "True when robots.txt disallows the URL (or a redirect target), so it was not requested" },
+      "checkedAt": { "type": "string" }
+    },
+    "required": ["inputUrl", "ok", "hops", "hopCount", "flags", "robotsBlocked", "checkedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "URL status",
+      "transformation": { "fields": ["inputUrl", "statusCode", "finalStatusCode", "finalUrl", "hopCount", "responseTimeMs", "flags", "error"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "inputUrl": { "label": "Input URL", "format": "link" },
+          "statusCode": { "label": "Status", "format": "number" },
+          "finalStatusCode": { "label": "Final status", "format": "number" },
+          "finalUrl": { "label": "Final URL", "format": "link" },
+          "hopCount": { "label": "Redirects", "format": "number" },
+          "responseTimeMs": { "label": "Time (ms)", "format": "number" },
+          "flags": { "label": "Flags", "format": "array" },
+          "error": { "label": "Error", "format": "text" }
+        }
+      }
+    }
+  }
+}

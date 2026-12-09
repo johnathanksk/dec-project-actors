@@ -90,6 +90,11 @@ export async function politeJson<T = unknown>(url: string): Promise<T | null> {
                 log.warning(`Access refused, not retrying: ${url}`);
                 return null;
             }
+            // A bot challenge is a refusal, not a rate limit: never retry through it.
+            if (res.headers.get("cf-mitigated") || (res.status === 429 && (res.headers.get("content-type") ?? "").includes("text/html"))) {
+                log.warning(`Bot challenge served, skipping and not retrying: ${url}`);
+                return null;
+            }
             log.warning(`HTTP ${res.status} for ${url}, attempt ${attempt + 1}`);
         } catch (e) {
             log.warning(`Request failed for ${url}: ${(e as Error).message}`);

@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-products",
+  "title": "Shopify Store Product Catalogue and Price Tracker",
+  "description": "Get every product from public Shopify stores with prices, sale status, stock status and variant counts. Track new products and price changes in competitor stores.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

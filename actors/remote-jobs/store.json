@@ -1,0 +1,19 @@
+{
+  "visibility": "private",
+  "title": "Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)",
+  "pricing": {
+    "model": "PAY_PER_EVENT",
+    "events": {
+      "job-listing": { "title": "Job listing", "description": "One remote job returned", "priceUsd": 0.001, "isPrimary": true },
+      "apify-actor-start": { "title": "Run start", "description": "Charged once per run", "priceUsd": 0.002 }
+    }
+  },
+  "nicheMedianPer1kUsd": 2.0,
+  "buyerPhrases": [
+    "remote jobs scraper",
+    "remote job listings api",
+    "remote job aggregator",
+    "work from home jobs data",
+    "remote jobs feed"
+  ]
+}
