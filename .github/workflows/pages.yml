@@ -3,7 +3,7 @@
 name: pages
 on:
   schedule:
-    - cron: '0 1 * * 1'
+    - cron: '23 1 * * 1'
   workflow_dispatch:
 permissions:
   contents: write
