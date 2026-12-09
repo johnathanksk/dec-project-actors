@@ -1,0 +1,62 @@
+{
+  "title": "Remote job aggregator input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchTerms": {
+      "title": "Search terms",
+      "type": "array",
+      "description": "Keep jobs whose title or tags contain any of these words. Use \"*\" for all remote jobs.",
+      "editor": "stringList",
+      "prefill": ["engineer", "marketing"]
+    },
+    "sources": {
+      "title": "Sources",
+      "type": "array",
+      "description": "Job boards to read. Leave empty for all of them.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": ["remoteok", "jobicy", "weworkremotely"],
+        "enumTitles": ["Remote OK", "Jobicy", "We Work Remotely"]
+      },
+      "default": ["remoteok", "jobicy", "weworkremotely"]
+    },
+    "locationKeywords": {
+      "title": "Location keywords",
+      "type": "array",
+      "description": "Keep only jobs whose candidate location contains any of these words, for example \"Anywhere\", \"Worldwide\", \"Europe\" or \"USA\".",
+      "editor": "stringList",
+      "default": []
+    },
+    "postedWithinDays": {
+      "title": "Posted within (days)",
+      "type": "integer",
+      "description": "Skip jobs posted more than this many days ago.",
+      "minimum": 1,
+      "maximum": 365,
+      "default": 30
+    },
+    "includeDescriptionSnippet": {
+      "title": "Include a short description snippet",
+      "type": "boolean",
+      "description": "Adds the first 300 characters of the job description, with email addresses and phone numbers removed.",
+      "default": true
+    },
+    "maxItems": {
+      "title": "Maximum jobs",
+      "type": "integer",
+      "description": "Stop after this many jobs. You pay per job returned.",
+      "minimum": 1,
+      "maximum": 10000,
+      "default": 500
+    },
+    "onlyNewSinceLastRun": {
+      "title": "Only new jobs since last run",
+      "type": "boolean",
+      "description": "Return only jobs not returned by an earlier run with the same search terms and sources. Useful for daily schedules.",
+      "default": false
+    }
+  },
+  "required": ["searchTerms"]
+}

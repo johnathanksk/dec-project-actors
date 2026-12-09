@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "remote-jobs",
+  "title": "Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)",
+  "description": "Get current remote job listings from several public remote job boards as clean records, one per job, deduplicated across sources. Filter by keyword, region and age, and return only new jobs since your last run.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

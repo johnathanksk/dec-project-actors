@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "url-status-checker",
+  "title": "Bulk URL Status and Redirect Chain Checker",
+  "description": "Check a list of URLs in bulk: HTTP status code, every redirect hop, final URL, response time, content type and clear problem flags such as broken, redirect loop, long redirect chain, temporary redirect and slow.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "App listing details input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apps": {
+      "title": "Apps",
+      "type": "array",
+      "description": "One app per line. Use a Google Play package name (com.spotify.music), a Google Play URL, an Apple App Store id (id324684580 or 324684580) or an App Store URL. Duplicates are removed.",
+      "editor": "stringList",
+      "prefill": ["com.spotify.music", "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580"]
+    },
+    "country": {
+      "title": "Country",
+      "type": "string",
+      "description": "Two-letter store country, for example \"us\", \"gb\" or \"sg\". Prices, ratings and availability depend on it. An App Store URL that already contains a country uses that country.",
+      "editor": "textfield",
+      "default": "us"
+    },
+    "language": {
+      "title": "Language",
+      "type": "string",
+      "description": "Language for names, categories and summaries, for example \"en\", \"de\" or \"pt-BR\".",
+      "editor": "textfield",
+      "default": "en"
+    },
+    "maxItems": {
+      "title": "Maximum apps",
+      "type": "integer",
+      "description": "Stop after this many app records. You pay per app returned. Error records are free.",
+      "minimum": 1,
+      "maximum": 20000,
+      "default": 1000
+    }
+  },
+  "required": ["apps"]
+}

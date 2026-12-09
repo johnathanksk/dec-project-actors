@@ -1,0 +1,29 @@
+{
+  "visibility": "private",
+  "title": "Bulk URL Status and Redirect Chain Checker",
+  "pricing": {
+    "model": "PAY_PER_EVENT",
+    "events": {
+      "url-checked": {
+        "title": "URL checked",
+        "description": "One input URL checked, with its full redirect chain",
+        "priceUsd": 0.0006,
+        "isPrimary": true
+      },
+      "apify-actor-start": {
+        "title": "Run start",
+        "description": "Charged once per run",
+        "priceUsd": 0.002
+      }
+    }
+  },
+  "nicheMedianPer1kUsd": 1.2,
+  "buyerPhrases": [
+    "bulk url status checker",
+    "redirect checker",
+    "broken link checker",
+    "http status code checker",
+    "redirect chain checker"
+  ],
+  "plannedPriceRise": "To US$0.90 per 1,000 once the Actor has 10 monthly users (14 days notice, max one change a month)"
+}

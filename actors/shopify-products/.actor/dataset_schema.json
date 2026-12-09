@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "store": { "type": "string" },
+      "productId": { "type": "string" },
+      "title": { "type": "string" },
+      "handle": { "type": ["string", "null"] },
+      "productUrl": { "type": ["string", "null"] },
+      "vendor": { "type": ["string", "null"], "description": "Brand as set by the store" },
+      "productType": { "type": ["string", "null"] },
+      "tags": { "type": "array" },
+      "minPrice": { "type": ["number", "null"] },
+      "maxPrice": { "type": ["number", "null"] },
+      "compareAtMinPrice": { "type": ["number", "null"] },
+      "onSale": { "type": "boolean" },
+      "variantCount": { "type": "integer" },
+      "availableVariantCount": { "type": "integer" },
+      "inStock": { "type": "boolean" },
+      "optionNames": { "type": "array" },
+      "variants": { "type": ["array", "null"] },
+      "createdAt": { "type": ["string", "null"] },
+      "publishedAt": { "type": ["string", "null"] },
+      "updatedAt": { "type": ["string", "null"] },
+      "currencyNote": { "type": "string" },
+      "scrapedAt": { "type": "string" }
+    },
+    "required": ["store", "productId", "title", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Products",
+      "transformation": { "fields": ["store", "title", "vendor", "productType", "minPrice", "maxPrice", "onSale", "inStock", "productUrl"] },
+      "display": { "component": "table", "properties": { "productUrl": { "label": "Product URL", "format": "link" } } }
+    }
+  }
+}

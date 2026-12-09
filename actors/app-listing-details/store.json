@@ -1,0 +1,33 @@
+{
+  "visibility": "private",
+  "title": "App Store and Google Play App Details",
+  "pricing": {
+    "model": "PAY_PER_EVENT",
+    "events": {
+      "app-details": {
+        "title": "App details",
+        "description": "One app listing returned with its details",
+        "priceUsd": 0.0007,
+        "isPrimary": true
+      },
+      "apify-actor-start": {
+        "title": "Run start",
+        "description": "Charged once per run",
+        "priceUsd": 0.002
+      }
+    }
+  },
+  "nicheMedianPer1kUsd": 1,
+  "measuredCostPer1kUsd": {
+    "typical": 0.06,
+    "upperBound": 0.32
+  },
+  "buyerPhrases": [
+    "app store scraper",
+    "google play app details",
+    "app metadata api",
+    "google play scraper",
+    "app store app details"
+  ],
+  "plannedPriceRise": "To US$1.00 per 1,000 once the Actor has 10 monthly users (14 days notice, max one change a month)"
+}

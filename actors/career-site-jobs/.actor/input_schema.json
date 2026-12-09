@@ -1,0 +1,49 @@
+{
+  "title": "Career site job feed input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Companies",
+      "type": "array",
+      "description": "One company per line. Use \"greenhouse:<slug>\", \"lever:<slug>\", \"ashby:<slug>\", \"recruitee:<slug>\", or paste the career page URL (for example https://jobs.lever.co/palantir).",
+      "editor": "stringList",
+      "prefill": ["greenhouse:airbnb", "lever:palantir", "ashby:ramp"]
+    },
+    "titleKeywords": {
+      "title": "Title keywords",
+      "type": "array",
+      "description": "Keep only jobs whose title contains any of these words. Leave empty for all jobs.",
+      "editor": "stringList",
+      "default": []
+    },
+    "locationKeywords": {
+      "title": "Location keywords",
+      "type": "array",
+      "description": "Keep only jobs whose location contains any of these words, for example \"Remote\" or \"Singapore\".",
+      "editor": "stringList",
+      "default": []
+    },
+    "includeDescriptionSnippet": {
+      "title": "Include a short description snippet",
+      "type": "boolean",
+      "description": "Adds the first 300 characters of the job description, with email addresses and phone numbers removed.",
+      "default": true
+    },
+    "maxItems": {
+      "title": "Maximum jobs",
+      "type": "integer",
+      "description": "Stop after this many jobs. You pay per job returned.",
+      "minimum": 1,
+      "maximum": 100000,
+      "default": 1000
+    },
+    "onlyNewSinceLastRun": {
+      "title": "Only new jobs since last run",
+      "type": "boolean",
+      "description": "Return only jobs not returned by an earlier run with the same company list. Useful for daily schedules.",
+      "default": false
+    }
+  },
+  "required": ["companies"]
+}

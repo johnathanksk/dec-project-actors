@@ -1,0 +1,41 @@
+# Builds each changed Actor privately on Apify. It does not publish anything to the Store.
+name: deploy
+on:
+  push:
+    branches: [main]
+    paths: ['actors/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Find changed Actors
+        id: changed
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            names=$(ls actors)
+          else
+            names=$(git diff --name-only HEAD^ HEAD -- actors | cut -d/ -f2 | sort -u)
+          fi
+          echo "names=$(echo $names | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+      - name: Push changed Actors to Apify (private build)
+        if: steps.changed.outputs.names != ''
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: |
+          npm install -g apify-cli@latest --silent
+          for name in ${{ steps.changed.outputs.names }}; do
+            if [ -f "actors/$name/.actor/actor.json" ]; then
+              echo "Pushing $name"
+              (cd "actors/$name" && apify push --force)
+            fi
+          done

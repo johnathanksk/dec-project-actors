@@ -1,0 +1,43 @@
+{
+  "title": "Shopify product catalogue input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "stores": {
+      "title": "Store addresses",
+      "type": "array",
+      "description": "One Shopify store per line, for example \"colourpop.com\" or \"https://www.allbirds.com\".",
+      "editor": "stringList",
+      "prefill": ["colourpop.com", "www.deathwishcoffee.com"]
+    },
+    "maxProductsPerStore": {
+      "title": "Maximum products per store",
+      "type": "integer",
+      "description": "Stop reading a store after this many products.",
+      "minimum": 1,
+      "maximum": 25000,
+      "default": 1000
+    },
+    "includeVariants": {
+      "title": "Include variant details",
+      "type": "boolean",
+      "description": "Adds each variant's title, SKU, price and availability to the product record.",
+      "default": false
+    },
+    "maxItems": {
+      "title": "Maximum products in total",
+      "type": "integer",
+      "description": "Stop after this many products. You pay per product returned.",
+      "minimum": 1,
+      "maximum": 100000,
+      "default": 1000
+    },
+    "onlyNewSinceLastRun": {
+      "title": "Only new products since last run",
+      "type": "boolean",
+      "description": "Return only products not returned by an earlier run with the same store list.",
+      "default": false
+    }
+  },
+  "required": ["stores"]
+}
