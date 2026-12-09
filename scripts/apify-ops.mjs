@@ -93,18 +93,36 @@ async function health(names) {
         const started = Date.now();
         let problem = null;
         let items = 0;
+        let runId = null;
         try {
-            const run = await api(`/acts/${act.id}/runs?waitForFinish=300&memory=256`, { method: 'POST', body: input });
+            // The API waits at most 60 s per call, so keep polling until the run ends or 6 minutes pass.
+            let run = await api(`/acts/${act.id}/runs?waitForFinish=60&memory=256`, { method: 'POST', body: input });
+            runId = run.id;
+            while (['READY', 'RUNNING'].includes(run.status) && Date.now() - started < 360_000) {
+                run = await api(`/actor-runs/${run.id}?waitForFinish=60`);
+            }
             const secs = Math.round((Date.now() - started) / 1000);
             if (run.status !== 'SUCCEEDED') problem = `Run ended with status ${run.status} after ${secs} s. Run ID ${run.id}.`;
             else {
                 const ds = await api(`/datasets/${run.defaultDatasetId}`);
                 items = ds?.itemCount ?? 0;
+                const usd = run.usageTotalUsd ?? null;
+                console.log(`${name}: ${items} items in ${secs} s, platform usage US$${usd ?? '?'}`);
                 if (!items) problem = `Run succeeded but returned 0 items. Run ID ${run.id}.`;
                 else if (secs > 300) problem = `Run took ${secs} s, over the 5 minute limit. Run ID ${run.id}.`;
             }
         } catch (e) {
             problem = e.message.replace(TOKEN, '***');
+        }
+        if (problem && runId) {
+            // Attach the end of the run log so the failure can be diagnosed from the GitHub issue.
+            try {
+                const res = await fetch(`${API}/actor-runs/${runId}/log`, { headers: { authorization: `Bearer ${TOKEN}` } });
+                const tail = (await res.text()).split('\n').slice(-30).join('\n').replaceAll(TOKEN, '***');
+                problem += `\n\nLast log lines:\n\`\`\`\n${tail}\n\`\`\``;
+            } catch {
+                /* log is optional */
+            }
         }
         console.log(`${name}: ${problem ? 'FAIL ' + problem : `OK, ${items} items`}`);
         if (problem) failures.push({ name, problem });
