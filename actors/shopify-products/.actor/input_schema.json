@@ -8,7 +8,10 @@
       "type": "array",
       "description": "One Shopify store per line, for example \"colourpop.com\" or \"https://www.allbirds.com\".",
       "editor": "stringList",
-      "prefill": ["colourpop.com", "www.deathwishcoffee.com"]
+      "prefill": [
+        "colourpop.com",
+        "www.deathwishcoffee.com"
+      ]
     },
     "maxProductsPerStore": {
       "title": "Maximum products per store",
@@ -30,7 +33,8 @@
       "description": "Stop after this many products. You pay per product returned.",
       "minimum": 1,
       "maximum": 100000,
-      "default": 1000
+      "default": 1000,
+      "prefill": 50
     },
     "onlyNewSinceLastRun": {
       "title": "Only new products since last run",
@@ -39,5 +43,7 @@
       "default": false
     }
   },
-  "required": ["stores"]
+  "required": [
+    "stores"
+  ]
 }

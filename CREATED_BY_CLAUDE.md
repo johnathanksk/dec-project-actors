@@ -32,3 +32,4 @@ Future items created by GitHub Actions on Claude's behalf (the five Apify Actors
 | 2026-12-09 | scripts/snapshot.mjs | file |
 | 2026-12-09 | GitHub repo description, homepage and 18 topics | repository setting |
 | 2026-12-09 | .github/workflows/pages.yml and the GitHub Pages site | workflow, website |
+| 2026-12-10 | research/LISTINGS.md | file |

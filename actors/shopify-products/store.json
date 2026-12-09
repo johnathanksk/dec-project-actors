@@ -1,6 +1,6 @@
 {
   "visibility": "public",
-  "title": "Shopify Store Product Catalogue and Price Tracker",
+  "title": "Shopify Product & Price Scraper",
   "pricing": {
     "model": "PAY_PER_EVENT",
     "events": {
@@ -25,5 +25,7 @@
     "shopify price tracker",
     "competitor price monitoring shopify",
     "shopify store catalog"
-  ]
+  ],
+  "seoTitle": "Shopify Products Scraper | Prices, Stock & New Products",
+  "seoDescription": "Scrape any public Shopify store catalog: prices, compare-at prices, sale and stock status, variants and SKUs. Track competitor launches. JSON, CSV or API."
 }

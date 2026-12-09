@@ -1,6 +1,8 @@
-# Shopify Store Product Catalogue and Price Tracker
+# Shopify Product & Price Scraper
 
-Give it a Shopify store. Get its whole catalogue back: prices, sales, stock and variants, one tidy row per product.
+Get every product, price, sale and stock status from any public Shopify store. Variant SKUs on request, plus an only-new mode for competitor launch alerts. $1 per 1,000 products.
+
+Give it a Shopify store. Get its whole catalogue back: prices, sales, stock and variants, one tidy row per product. A test run with the example input costs about 5 cents.
 
 ## Why people use it
 

@@ -8,7 +8,10 @@
       "type": "array",
       "description": "Keep jobs whose title or tags contain any of these words. Use \"*\" for all remote jobs.",
       "editor": "stringList",
-      "prefill": ["engineer", "marketing"]
+      "prefill": [
+        "engineer",
+        "marketing"
+      ]
     },
     "sources": {
       "title": "Sources",
@@ -17,10 +20,22 @@
       "editor": "select",
       "items": {
         "type": "string",
-        "enum": ["remoteok", "jobicy", "weworkremotely"],
-        "enumTitles": ["Remote OK", "Jobicy", "We Work Remotely"]
+        "enum": [
+          "remoteok",
+          "jobicy",
+          "weworkremotely"
+        ],
+        "enumTitles": [
+          "Remote OK",
+          "Jobicy",
+          "We Work Remotely"
+        ]
       },
-      "default": ["remoteok", "jobicy", "weworkremotely"]
+      "default": [
+        "remoteok",
+        "jobicy",
+        "weworkremotely"
+      ]
     },
     "locationKeywords": {
       "title": "Location keywords",
@@ -49,7 +64,8 @@
       "description": "Stop after this many jobs. You pay per job returned.",
       "minimum": 1,
       "maximum": 10000,
-      "default": 500
+      "default": 500,
+      "prefill": 50
     },
     "onlyNewSinceLastRun": {
       "title": "Only new jobs since last run",
@@ -58,5 +74,7 @@
       "default": false
     }
   },
-  "required": ["searchTerms"]
+  "required": [
+    "searchTerms"
+  ]
 }

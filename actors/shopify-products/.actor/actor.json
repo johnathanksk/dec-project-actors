@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "shopify-products",
-  "title": "Shopify Store Product Catalogue and Price Tracker",
-  "description": "Every product from any public Shopify store: prices, sales, stock and variants. Watch competitors and new launches without opening forty tabs.",
+  "title": "Shopify Product & Price Scraper",
+  "description": "Get every product, price, sale and stock status from any public Shopify store. Variant SKUs on request, plus an only-new mode for competitor launch alerts. $1 per 1,000 products.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

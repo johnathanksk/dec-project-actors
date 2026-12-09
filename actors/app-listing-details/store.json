@@ -1,6 +1,6 @@
 {
   "visibility": "public",
-  "title": "App Store and Google Play App Details",
+  "title": "App Store & Google Play Scraper",
   "pricing": {
     "model": "PAY_PER_EVENT",
     "events": {
@@ -29,5 +29,7 @@
     "google play scraper",
     "app store app details"
   ],
-  "plannedPriceRise": "To US$1.00 per 1,000 once the Actor has 10 monthly users (14 days notice, max one change a month)"
+  "plannedPriceRise": "To US$1.00 per 1,000 once the Actor has 10 monthly users (14 days notice, max one change a month)",
+  "seoTitle": "App Store & Google Play Scraper | Ratings & Installs",
+  "seoDescription": "Scrape app details from Google Play and the Apple App Store: ratings, rating counts, installs, price, version and update date. Bulk IDs or links. JSON or CSV."
 }

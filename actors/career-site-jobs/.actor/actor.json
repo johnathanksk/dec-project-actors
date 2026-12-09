@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "career-site-jobs",
-  "title": "Company Career Site Job Feed (Greenhouse, Lever, Ashby)",
-  "description": "Every open job from any company on Greenhouse, Lever, Ashby or Recruitee. Clean records, keyword filters and an only-new mode for daily alerts. Fast, cheap, no fuss.",
+  "title": "Career Site Jobs Scraper",
+  "description": "Track open jobs at the companies you pick, straight from their Greenhouse, Lever, Ashby and Recruitee career sites. Title and location filters, only-new mode for daily alerts. $1 per 1,000 jobs.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

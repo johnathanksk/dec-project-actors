@@ -1,6 +1,6 @@
 {
   "visibility": "public",
-  "title": "Company Career Site Job Feed (Greenhouse, Lever, Ashby)",
+  "title": "Career Site Jobs Scraper",
   "pricing": {
     "model": "PAY_PER_EVENT",
     "events": {
@@ -25,5 +25,7 @@
     "ashby jobs",
     "company career page jobs",
     "ats job listings"
-  ]
+  ],
+  "seoTitle": "Greenhouse, Lever & Ashby Jobs Scraper | Career Site Jobs",
+  "seoDescription": "Scrape open jobs from any company on Greenhouse, Lever, Ashby or Recruitee. Title and location filters, new-jobs-only alerts. JSON, CSV or API. $1 per 1,000."
 }
