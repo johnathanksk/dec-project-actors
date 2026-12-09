@@ -6,9 +6,9 @@ Small, focused data tools (Actors) for the Apify platform, billed per result. Ea
 |---|---|---|---|
 | [Company Career Site Job Feed](actors/career-site-jobs) | Open jobs from Greenhouse, Lever, Ashby and Recruitee career sites | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
 | [Remote Job Aggregator](actors/remote-jobs) | Remote jobs from official public job feeds, deduplicated | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
-| [Workday Career Site Job Feed](actors/workday-jobs) | Open jobs from public Workday career sites | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
 | [Bulk URL Status and Redirect Chain Checker](actors/url-status-checker) | Status codes, redirect hops and problem flags for a list of URLs | US$0.60 per 1,000 URLs | Run on Apify (link added after first publish) |
-| [App Details from Google Play and the App Store](actors/app-listing-details) | Ratings, installs, versions and other listing facts for apps | See the Actor's README | Run on Apify (link added after first publish) |
+| [Shopify Store Product Catalogue and Price Tracker](actors/shopify-products) | Products, prices, sale and stock status from public Shopify stores | US$1.00 per 1,000 products | Run on Apify (link added after first publish) |
+| [App Details from Google Play and the App Store](actors/app-listing-details) | Ratings, installs, versions and other listing facts for apps | US$0.70 per 1,000 apps | Run on Apify (link added after first publish) |
 
 ## Repository layout
 

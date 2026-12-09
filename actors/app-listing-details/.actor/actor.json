@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "app-listing-details",
+  "title": "App Store and Google Play App Details",
+  "description": "Get listing facts for any Google Play or Apple App Store app: name, category, rating, rating count, installs, price, in-app purchases, ads, content rating, version, last update and size. One clean record per app.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 256,
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

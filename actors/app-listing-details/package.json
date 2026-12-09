@@ -1,0 +1,21 @@
+{
+  "name": "app-listing-details",
+  "version": "1.0.0",
+  "description": "Listing facts for Google Play and Apple App Store apps: rating, installs, price, version, update date and more.",
+  "type": "module",
+  "private": true,
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "start:dev": "tsx src/main.ts"
+  },
+  "dependencies": {
+    "apify": "^3.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

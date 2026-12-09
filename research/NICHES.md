@@ -90,3 +90,20 @@ Risk, stated plainly: four of the five are job feeds (18% newcomer success in th
 - **Instahyre terms:** every terms URL (`/terms/`, `/terms-of-use/`, `/terms-and-conditions/`) returned 403 to automated readers on 9 Dec 2026, so the terms cannot be confirmed. **Status: dropped from the top 5.** #6 (Ad Transparency) takes the slot if its feasibility test passes; otherwise #7 (app listings).
 - **Ad Transparency:** on 9 Dec 2026 the only HTTP route found is Google's undocumented internal RPC behind the public page, which is not an official public API. **Status: fails the hard data rule, dropped.** Slot 5 goes to #7 (app listing details from public Google Play and App Store pages).
 - **Pricing:** every price above is a proposal and can be reset after the 1,000-result cost test. No price goes below 2 times the measured cost.
+
+## 8. Build-time changes (9 Dec 2026)
+
+Checks made while building changed the top 5. Each change follows the hard rules, not preference.
+
+| Job | Result | Evidence |
+|---|---|---|
+| #2 Workday job feed | **Dropped** | Cloudflare served a JavaScript bot challenge (`cf-mitigated: challenge`) to a plain Node client on 5 of 6 tenants tested, while curl got through, so reliable access would need fingerprint changes or challenge solving. Workday's site terms also ban scraping tools, and it is unclear whether myworkdayjobs.com is covered. |
+| #5 Instahyre | **Dropped** | Terms pages return 403 to automated readers, so the terms cannot be confirmed |
+| #6 Ad Transparency | **Dropped** | The only HTTP route is Google's undocumented internal RPC, not an official public API |
+| #9 Trending searches (Google Trends RSS) | **Dropped** | The feed itself is allowed, but many trending terms and the attached headlines are names of individuals, which the personal-data rule forbids |
+| #7 App listing details | **Promoted** | Public Google Play and App Store pages allowed by robots.txt. No reviews, no images, developer names only for organisations. |
+| #10 Shopify product catalogue | **Promoted** | 7 of 12 sampled stores serve `products.json` to an honest client. Stores that refuse are skipped, never retried. |
+
+**Final 5 built:** #1 career-site job feed, #3 remote job aggregator, #4 URL status and redirect checker, #7 app listing details, #10 Shopify product catalogue.
+
+**Honest effect on the odds:** two of the five (#7 and #10) sit in categories Apify calls crowded, so Store search will show them less until they earn usage. The jobs exposure fell from four Actors to two.

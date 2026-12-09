@@ -62,8 +62,11 @@ Pay-per-event: one result event plus an optional small start event. For the firs
 
 Update this list in each PR. Items move top to bottom. Blocked items say who they wait for.
 
-1. [waiting for Johnathan] Merge the Step 1 PR (`research/NICHES.md`).
-2. Before any code: check Temasek's published portfolio list in a browser-capable session (temasek.com.sg returns 403 to scripts). If it cannot be fetched, ask Johnathan in the digest (2 minutes). Read Instahyre's terms of use. Record both checks in `research/NICHES.md`.
-3. Step 2: build the approved top 5 Actors in `actors/<name>/` (TypeScript, Apify SDK with Crawlee, CheerioCrawler or fetch, 256 MB). Each one gets `COMPLIANCE.md`, `input_schema.json` (required array input with prefilled example, `maxItems`, `onlyNewSinceLastRun` where it makes sense, using a named key-value store), a dataset schema, a README whose title names the job, and `store.json` (visibility, pricing, buyerPhrases). Target: live by 20 Dec 2026.
-4. Step 3: write `.github/workflows/deploy.yml`, `publish.yml`, `stats.yml` and `health.yml` as specified in the brief. None of them may print the token.
+Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad Transparency, Workday and trending searches dropped (see `research/NICHES.md` section 8); 5 Actors built and tested locally (`career-site-jobs`, `remote-jobs`, `url-status-checker`, `shopify-products`, `app-listing-details`); the four workflows written.
+
+1. [waiting for Johnathan] Merge PR #1 (Step 1) and then the Step 2 PR.
+2. [waiting for Johnathan] Create an Apify account, put `APIFY_TOKEN` in the GitHub repository secrets, and tell Claude the Apify username.
+3. After the token exists: merging the Step 2 PR triggers `deploy.yml`. Check the run in GitHub Actions. If it fails, fix it in a PR. Then run `health.yml` by hand (workflow_dispatch) and record the first real platform cost per 1,000 results in each `COMPLIANCE.md`; reprice in `store.json` if any cost is over half the price.
+4. Publish PR: set `"visibility": "public"` in each `store.json` and add the "Run on Apify" links (`https://apify.com/<username>/<name>`) to the root README. Johnathan merges; `publish.yml` applies it or opens an issue with console clicks. Target: all 5 live and passing health checks by 20 Dec 2026.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
+6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).
