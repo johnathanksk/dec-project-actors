@@ -17,6 +17,86 @@ Give it a Shopify store. Get its whole catalogue back: prices, sales, stock and 
 
 **US$1.00 per 1,000 products.**
 
+## Use cases
+
+- **Monitor a competitor's Shopify prices daily.** Schedule it and compare `minPrice`, `onSale` and `inStock` between runs.
+- **Get alerts when a Shopify store launches new products.** Turn on *Only new products since last run*.
+- **Export a Shopify store's full product catalogue to CSV or Excel.** One row per product, ready for a spreadsheet.
+- **Find which products are on sale or out of stock** across a group of stores.
+- **Collect SKUs and variant prices** with *Include variant details* on.
+- **Build a product dataset for a whole niche** of Shopify stores in one run.
+
+## Run it from your code
+
+Call the Actor through the Apify API and get the products back in the same request:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/orcaline~shopify-products/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "stores": ["colourpop.com", "www.deathwishcoffee.com"],
+    "maxProductsPerStore": 100,
+    "maxItems": 200
+  }'
+```
+
+JavaScript (`npm install apify-client`):
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+
+const input = {
+    stores: ['colourpop.com', 'www.deathwishcoffee.com'],
+    maxProductsPerStore: 100,
+    maxItems: 200,
+};
+
+const run = await client.actor('orcaline/shopify-products').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+items.forEach((p) => console.log(p.store, p.title, p.minPrice, p.onSale));
+```
+
+Python (`pip install apify-client`):
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_TOKEN")
+
+run = client.actor("orcaline/shopify-products").call(run_input={
+    "stores": ["colourpop.com", "www.deathwishcoffee.com"],
+    "maxProductsPerStore": 100,
+    "maxItems": 200,
+})
+
+for p in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(p["store"], p["title"], p["minPrice"], p["onSale"])
+```
+
+It also works with Apify schedules, webhooks and [integrations](https://docs.apify.com/platform/integrations) such as Make, Zapier and n8n, and AI agents can call it through Apify's MCP server.
+
+## FAQ
+
+**Will it work with any Shopify store?**
+It works with stores that publish their public catalogue, which many do. If a store hides it or refuses automated access, that store is skipped and named in the log. The Actor never tries to get around a refusal. The quickest way to know is a small test run.
+
+**Does "Only new products since last run" catch price changes?**
+No. It remembers product IDs, so it returns products the store has added since your last run with the same store list. To track prices, leave it off and compare runs.
+
+**What currency are the prices in?**
+The store's own currency. The public catalogue does not say which one, so check the store if it sells in several.
+
+**Do I need proxies, a login or a Shopify API key?**
+No. The Actor reads the store's public catalogue with no login, no key and no proxies. It respects each store's robots.txt and waits at least 1 second between requests.
+
+**What does a daily price check cost?**
+US$0.002 per run plus US$0.001 per product returned. A daily check of a 500-product store is about US$0.50 a run, so roughly US$15 a month. With only-new mode on you pay only for new products, often just the US$0.002 run start.
+
+**Is this public data? What about personal data?**
+Yes, it is the same catalogue any shopper sees on the store. The output holds product facts only: no customer data, no descriptions, no images. `vendor` is the brand name the store sets.
+
 ## Input
 
 | Field | What to enter |

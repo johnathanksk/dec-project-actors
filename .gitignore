@@ -3,3 +3,5 @@ dist/
 storage/
 health-failures.json
 publish-manual-steps.md
+site/
+history/

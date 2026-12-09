@@ -17,6 +17,100 @@ Paste a list of URLs. Get back the status code, every redirect hop and a short l
 
 **US$0.60 per 1,000 URLs.**
 
+## Use cases
+
+- **Find broken links after a site migration.** Paste the old URLs and filter on `broken`.
+- **Check that old URLs 301 redirect to the right new pages**, in one hop and not a chain.
+- **Bulk check HTTP status codes for every URL in your sitemap.** Paste the list, get a table back.
+- **Find redirect chains and loops** that slow pages down and waste crawl budget.
+- **Catch temporary 302 redirects and HTTPS downgrades** before an SEO audit does.
+- **Monitor key landing pages on a schedule** and hear about a 404 before your customers do.
+
+## Run it from your code
+
+Call the Actor through the Apify API and get the results back in the same request:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/orcaline~url-status-checker/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "urls": [
+      "https://apify.com",
+      "http://apify.com",
+      "https://apify.com/this-page-does-not-exist"
+    ],
+    "method": "auto",
+    "timeoutSecs": 15
+  }'
+```
+
+The sync endpoint waits up to 5 minutes. For long lists, use the clients below, which wait until the run is done.
+
+JavaScript (`npm install apify-client`):
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+
+const input = {
+    urls: [
+        'https://apify.com',
+        'http://apify.com',
+        'https://apify.com/this-page-does-not-exist',
+    ],
+    method: 'auto',
+    timeoutSecs: 15,
+};
+
+const run = await client.actor('orcaline/url-status-checker').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+items.forEach((r) => console.log(r.inputUrl, r.finalStatusCode, r.flags));
+```
+
+Python (`pip install apify-client`):
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_TOKEN")
+
+run = client.actor("orcaline/url-status-checker").call(run_input={
+    "urls": [
+        "https://apify.com",
+        "http://apify.com",
+        "https://apify.com/this-page-does-not-exist",
+    ],
+    "method": "auto",
+    "timeoutSecs": 15,
+})
+
+for r in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(r["inputUrl"], r["finalStatusCode"], r["flags"])
+```
+
+It also works with Apify schedules, webhooks and [integrations](https://docs.apify.com/platform/integrations) such as Make, Zapier and n8n, and AI agents can call it through Apify's MCP server.
+
+## FAQ
+
+**Does it crawl my site to find links?**
+No. It checks exactly the URLs you give it, plus the redirect targets they send it to. Nothing else is discovered or requested. To check a whole site, paste the URLs from your sitemap.
+
+**Why is a URL marked `robots-blocked`, and can I turn that off?**
+The site's robots.txt disallows that URL, so the Actor did not request it. This is always on and cannot be turned off.
+
+**Why do some sites return 403 or 429? Do I need proxies?**
+Some sites refuse automated checks or ask callers to slow down. The Actor reports that status as it is, with no proxies, no retries and no attempt to get around it. It also does not log in, so pages behind a login show whatever the site returns to a visitor who is not signed in.
+
+**Do I pay for invalid or duplicate URLs?**
+No. Duplicates are removed before checking, and invalid URLs come back with `invalid-url` free of charge.
+
+**What does a scheduled check cost?**
+US$0.002 per run plus US$0.0006 per URL. A weekly check of 1,000 URLs is about US$0.60 a run, so roughly US$2.40 a month.
+
+**What data is stored? Is any of it personal?**
+Only the URL, status codes, redirect targets, content type, timing and flags. Page content, cookies and other headers are never stored, so no personal data ends up in the output. Private and local network addresses are not checked.
+
 ## Input
 
 | Field | What to enter |

@@ -29,3 +29,5 @@ Future items created by GitHub Actions on Claude's behalf (the five Apify Actors
 | 2026-12-09 | .github/workflows/ci.yml | workflow |
 | 2026-12-09 | Required status check "ci" on main | repository setting |
 | 2026-12-09 | logos/ (5 SVG and 5 PNG Actor logos) | files |
+| 2026-12-09 | scripts/snapshot.mjs | file |
+| 2026-12-09 | GitHub repo description, homepage and 18 topics | repository setting |

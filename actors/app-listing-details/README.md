@@ -17,6 +17,88 @@ Paste app IDs or store links from either store. Get the listing facts back in on
 
 **US$0.70 per 1,000 apps.**
 
+## Use cases
+
+- **Export Google Play app ratings to a spreadsheet.** Rating, rating count and installs for a whole list of apps.
+- **Track competitor app ratings and update cadence** with a weekly schedule.
+- **Compare app prices across countries** by running the same list with a different `country`.
+- **Look up App Store app details by ID in bulk.** Paste Apple ids or links, get one clean row each.
+- **Check install ranges for a list of Android apps** before a market sizing exercise.
+- **Enrich a list of app IDs** with name, category, price, in-app purchases and ads.
+
+## Run it from your code
+
+Call the Actor through the Apify API and get the apps back in the same request:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/orcaline~app-listing-details/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "apps": ["com.spotify.music", "id324684580"],
+    "country": "us",
+    "language": "en"
+  }'
+```
+
+The sync endpoint waits up to 5 minutes, which covers a couple of hundred apps. For longer lists, use the clients below, which wait until the run is done.
+
+JavaScript (`npm install apify-client`):
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+
+const input = {
+    apps: ['com.spotify.music', 'id324684580'],
+    country: 'us',
+    language: 'en',
+};
+
+const run = await client.actor('orcaline/app-listing-details').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+items.forEach((app) => console.log(app.store, app.name, app.ratingAverage, app.ratingCount));
+```
+
+Python (`pip install apify-client`):
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_TOKEN")
+
+run = client.actor("orcaline/app-listing-details").call(run_input={
+    "apps": ["com.spotify.music", "id324684580"],
+    "country": "us",
+    "language": "en",
+})
+
+for app in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(app["store"], app["name"], app["ratingAverage"], app["ratingCount"])
+```
+
+It also works with Apify schedules, webhooks and [integrations](https://docs.apify.com/platform/integrations) such as Make, Zapier and n8n, and AI agents can call it through Apify's MCP server.
+
+## FAQ
+
+**How do I find an app's ID?**
+On Google Play it is the `id=` part of the app's address, such as `com.spotify.music`. On the App Store it is the number after `id`, such as `324684580`. Or just paste the whole address.
+
+**How fresh is the data?**
+Each run reads the public store pages live, so you get what the stores show at that moment. `updatedAt` tells you when the app itself was last updated.
+
+**Can I get data for another country or language?**
+Yes. Set `country` (for example `gb` or `sg`) and `language` (for example `de` or `pt-BR`). Prices, ratings and availability follow the country you pick.
+
+**Do I need proxies or a login? What if a store blocks a request?**
+No proxies, no login, no API keys. If a store refuses a request or shows a bot check, that app gets an error record, which is free, and the block is never worked around. If every request in a run is refused, the run fails and nothing is charged.
+
+**What does a weekly check cost?**
+US$0.002 per run plus US$0.0007 per app. Checking 50 competitor apps every week is about US$0.04 a run, so under US$0.20 a month. Error records and invalid inputs are free.
+
+**Is this public data? Why is `developerName` sometimes empty?**
+Yes, it is the same listing anyone sees on the store. No personal data is returned: no developer emails, phones, addresses, reviews or images. Developer names are only filled in when they look like an organisation, so an individual developer's name is never published.
+
 ## Input
 
 | Field | What to enter |
