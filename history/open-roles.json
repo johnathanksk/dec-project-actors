@@ -1,0 +1,202 @@
+{
+ "2026-W50": [
+  {
+   "name": "Airbnb",
+   "slug": "airbnb",
+   "provider": "greenhouse",
+   "openRoles": 185
+  },
+  {
+   "name": "Stripe",
+   "slug": "stripe",
+   "provider": "greenhouse",
+   "openRoles": 737
+  },
+  {
+   "name": "Discord",
+   "slug": "discord",
+   "provider": "greenhouse",
+   "openRoles": 29
+  },
+  {
+   "name": "Figma",
+   "slug": "figma",
+   "provider": "greenhouse",
+   "openRoles": 147
+  },
+  {
+   "name": "Dropbox",
+   "slug": "dropbox",
+   "provider": "greenhouse",
+   "openRoles": 85
+  },
+  {
+   "name": "Reddit",
+   "slug": "reddit",
+   "provider": "greenhouse",
+   "openRoles": 172
+  },
+  {
+   "name": "Pinterest",
+   "slug": "pinterest",
+   "provider": "greenhouse",
+   "openRoles": 137
+  },
+  {
+   "name": "Duolingo",
+   "slug": "duolingo",
+   "provider": "greenhouse",
+   "openRoles": 62
+  },
+  {
+   "name": "GitLab",
+   "slug": "gitlab",
+   "provider": "greenhouse",
+   "openRoles": 236
+  },
+  {
+   "name": "Databricks",
+   "slug": "databricks",
+   "provider": "greenhouse",
+   "openRoles": 820
+  },
+  {
+   "name": "Cloudflare",
+   "slug": "cloudflare",
+   "provider": "greenhouse",
+   "openRoles": 542
+  },
+  {
+   "name": "Twitch",
+   "slug": "twitch",
+   "provider": "greenhouse",
+   "openRoles": 50
+  },
+  {
+   "name": "Lyft",
+   "slug": "lyft",
+   "provider": "greenhouse",
+   "openRoles": 139
+  },
+  {
+   "name": "Instacart",
+   "slug": "instacart",
+   "provider": "greenhouse",
+   "openRoles": 106
+  },
+  {
+   "name": "Asana",
+   "slug": "asana",
+   "provider": "greenhouse",
+   "openRoles": 106
+  },
+  {
+   "name": "Airtable",
+   "slug": "airtable",
+   "provider": "greenhouse",
+   "openRoles": 9
+  },
+  {
+   "name": "Anthropic",
+   "slug": "anthropic",
+   "provider": "greenhouse",
+   "openRoles": 681
+  },
+  {
+   "name": "Brex",
+   "slug": "brex",
+   "provider": "greenhouse",
+   "openRoles": 264
+  },
+  {
+   "name": "Gusto",
+   "slug": "gusto",
+   "provider": "greenhouse",
+   "openRoles": 80
+  },
+  {
+   "name": "Vercel",
+   "slug": "vercel",
+   "provider": "greenhouse",
+   "openRoles": 81
+  },
+  {
+   "name": "Checkr",
+   "slug": "checkr",
+   "provider": "greenhouse",
+   "openRoles": 35
+  },
+  {
+   "name": "Flexport",
+   "slug": "flexport",
+   "provider": "greenhouse",
+   "openRoles": 221
+  },
+  {
+   "name": "Palantir",
+   "slug": "palantir",
+   "provider": "lever",
+   "openRoles": 309
+  },
+  {
+   "name": "Match Group",
+   "slug": "matchgroup",
+   "provider": "lever",
+   "openRoles": 74
+  },
+  {
+   "name": "Ramp",
+   "slug": "ramp",
+   "provider": "ashby",
+   "openRoles": 187
+  },
+  {
+   "name": "OpenAI",
+   "slug": "openai",
+   "provider": "ashby",
+   "openRoles": 883
+  },
+  {
+   "name": "Notion",
+   "slug": "notion",
+   "provider": "ashby",
+   "openRoles": 172
+  },
+  {
+   "name": "Linear",
+   "slug": "linear",
+   "provider": "ashby",
+   "openRoles": 31
+  },
+  {
+   "name": "Replit",
+   "slug": "replit",
+   "provider": "ashby",
+   "openRoles": 37
+  },
+  {
+   "name": "Perplexity",
+   "slug": "perplexity",
+   "provider": "ashby",
+   "openRoles": 146
+  },
+  {
+   "name": "Supabase",
+   "slug": "supabase",
+   "provider": "ashby",
+   "openRoles": 79
+  },
+  {
+   "name": "PostHog",
+   "slug": "posthog",
+   "provider": "ashby",
+   "openRoles": 11
+  },
+  {
+   "name": "ClickHouse",
+   "slug": "clickhouse",
+   "provider": "ashby",
+   "openRoles": 210
+  }
+ ]
+}
