@@ -34,3 +34,7 @@ The Actor also re-checks robots.txt for every host at run time (`src/common.ts`,
 | 1,000-result cost test (5 companies) | 1,000 jobs in 12.9 s locally; dataset 0.9 MB |
 
 **Cost estimate per 1,000 results on Apify:** about 25 s at 256 MB including start-up, which is 0.0018 compute units (about US$0.001), plus under US$0.01 for dataset writes and transfer. **Total under US$0.02.** Price US$1.00 per 1,000 is over 50 times cost. The cost will be re-measured from the first platform run and recorded here.
+
+## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
+
+669 jobs in 42 s, platform usage US$0.0038, so about US$0.006 per 1,000 jobs including start-up. Price US$1.00 per 1,000 is about 170 times cost.

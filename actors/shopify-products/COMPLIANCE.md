@@ -31,3 +31,7 @@ Each store's public storefront catalogue at `https://<store>/products.json?limit
 | Refused and non-Shopify stores (gymshark 403, bluebottlecoffee 403, example.com 404) plus an invalid address | Skipped with warnings, no retries, run succeeded |
 
 **Cost estimate per 1,000 results on Apify:** about 25 s at 256 MB including start-up, which is 0.0018 compute units (about US$0.001), plus under US$0.01 for dataset writes and about 5 MB of transfer. **Total under US$0.02.** Price US$1.00 per 1,000 is over 50 times cost.
+
+## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
+
+992 products in 130 s, platform usage US$0.0048, so about US$0.005 per 1,000 products including start-up. Price US$1.00 per 1,000 is about 200 times cost.
