@@ -5,7 +5,7 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 ## Who and what
 
 - Owner: Johnathan (Singapore, UTC+8). He merges PRs from his phone. His time cap is about 25 minutes a week.
-- Business: a portfolio of pay-per-event Actors on the Apify Store, in `actors/<name>/`. Apify username: `beefsprite`, so Store pages are `https://apify.com/beefsprite/<name>`.
+- Business: a portfolio of pay-per-event Actors on the Apify Store, in `actors/<name>/`. Apify username: `orcaline`, so Store pages are `https://apify.com/orcaline/<name>`.
 - Targets: (a) March 2027 cash received exceeds March running costs; (b) a credible path to S$500 net a month by June 2027.
 - Cash at risk is capped at S$150 unless Johnathan approves more in writing in a merged PR.
 
@@ -77,7 +77,7 @@ Voice for all Store copy (set by Johnathan): calm, confident, a little playful, 
 
 **Views**
 - Store search: weekly rank check for each Actor's `buyerPhrases`. Tune the title only if an Actor is outside the top 20 for most phrases; prefer tuning the description and README first screen.
-- Google: Store pages can rank on Google. Keep the buyer phrases in the README's first paragraph and headings. Monthly, search `site:apify.com/beefsprite` and note what is indexed.
+- Google: Store pages can rank on Google. Keep the buyer phrases in the README's first paragraph and headings. Monthly, search `site:apify.com/orcaline` and note what is indexed.
 - AI agents: Apify Actors are called by AI agents through Apify's MCP server, which picks tools from their descriptions. Keep `actor.json` descriptions and every input field description plain and specific.
 - Content: a fortnightly dev.to draft built on real data from the Actors (for example a weekly remote-hiring snapshot), disclosing that Johnathan built the tools. Johnathan posts it.
 - Apify Ideas: look for requests that match an Actor and draft a reply for Johnathan.
@@ -104,7 +104,7 @@ Update this list in each PR. Items move top to bottom. Blocked items say who the
 Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad Transparency, Workday and trending searches dropped (see `research/NICHES.md` section 8); 5 Actors built and tested locally (`career-site-jobs`, `remote-jobs`, `url-status-checker`, `shopify-products`, `app-listing-details`); the four workflows written.
 
 1. Done 9 Dec 2026: Step 1 and Step 2 merged; Actors deployed and passing health checks on Apify; Johnathan finished billing (Wise) and identity checks; pay-per-event pricing stored on all five Actors (verified by read-back).
-2. [waiting for Johnathan] First Store publication of each Actor (issue #11 has the clicks). When he comments "published" on issue #11: set `"visibility": "public"` in each `store.json`, add "Run on Apify" links (`https://apify.com/beefsprite/<name>`) to the root README, merge through CI, and run `gh workflow run publish.yml` to confirm `public true` in the read-back. Then close issue #11.
+2. [waiting for Johnathan] First Store publication of each Actor (issue #11 has the clicks). When he comments "published" on issue #11: set `"visibility": "public"` in each `store.json`, add "Run on Apify" links (`https://apify.com/orcaline/<name>`) to the root README, merge through CI, and run `gh workflow run publish.yml` to confirm `public true` in the read-back. Then close issue #11.
 3. After publication: measure first platform cost per 1,000 results for url-status-checker and app-listing-details from a larger run, and record it in their COMPLIANCE.md.
 4. Start the weekly Store search rank checks for every Actor's buyerPhrases.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
