@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "App details output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Apps",
+      "description": "One record per app with listing facts from Google Play or the App Store.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

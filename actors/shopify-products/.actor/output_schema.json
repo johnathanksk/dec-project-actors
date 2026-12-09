@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify products output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Products",
+      "description": "One record per product with prices, sale status and stock status.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
