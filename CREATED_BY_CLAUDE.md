@@ -28,3 +28,4 @@ Every file, workflow, Actor and Apify resource Claude created, with its date. Cl
 Future items created by GitHub Actions on Claude's behalf (the five Apify Actors created by deploy.yml, the `data` branch created by stats.yml, `broken` and `needs-johnathan` labels) also count as created by Claude.
 | 2026-12-09 | .github/workflows/ci.yml | workflow |
 | 2026-12-09 | Required status check "ci" on main | repository setting |
+| 2026-12-09 | logos/ (5 SVG and 5 PNG Actor logos) | files |
