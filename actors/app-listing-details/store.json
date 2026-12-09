@@ -1,5 +1,5 @@
 {
-  "visibility": "private",
+  "visibility": "public",
   "title": "App Store and Google Play App Details",
   "pricing": {
     "model": "PAY_PER_EVENT",

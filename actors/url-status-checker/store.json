@@ -1,5 +1,5 @@
 {
-  "visibility": "private",
+  "visibility": "public",
   "title": "Bulk URL Status and Redirect Chain Checker",
   "pricing": {
     "model": "PAY_PER_EVENT",
