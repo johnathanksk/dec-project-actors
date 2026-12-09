@@ -5,7 +5,7 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 ## Who and what
 
 - Owner: Johnathan (Singapore, UTC+8). He merges PRs from his phone. His time cap is about 25 minutes a week.
-- Business: a portfolio of pay-per-event Actors on the Apify Store, in `actors/<name>/`.
+- Business: a portfolio of pay-per-event Actors on the Apify Store, in `actors/<name>/`. Apify username: `beefsprite`, so Store pages are `https://apify.com/beefsprite/<name>`.
 - Targets: (a) March 2027 cash received exceeds March running costs; (b) a credible path to S$500 net a month by June 2027.
 - Cash at risk is capped at S$150 unless Johnathan approves more in writing in a merged PR.
 
@@ -65,7 +65,7 @@ Update this list in each PR. Items move top to bottom. Blocked items say who the
 Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad Transparency, Workday and trending searches dropped (see `research/NICHES.md` section 8); 5 Actors built and tested locally (`career-site-jobs`, `remote-jobs`, `url-status-checker`, `shopify-products`, `app-listing-details`); the four workflows written.
 
 1. [waiting for Johnathan] Merge PR #1 (Step 1) and then the Step 2 PR.
-2. [waiting for Johnathan] Create an Apify account, put `APIFY_TOKEN` in the GitHub repository secrets, and tell Claude the Apify username.
+2. Done 9 Dec 2026: `APIFY_TOKEN` is in the repository secrets and the Apify username is `beefsprite`. Still with Johnathan: 2FA, Creator plan, US$50 spend alert, payout method (Wise recommended) and identity check in Apify Console.
 3. After the token exists: merging the Step 2 PR triggers `deploy.yml`. Check the run in GitHub Actions. If it fails, fix it in a PR. Then run `health.yml` by hand (workflow_dispatch) and record the first real platform cost per 1,000 results in each `COMPLIANCE.md`; reprice in `store.json` if any cost is over half the price.
 4. Publish PR: set `"visibility": "public"` in each `store.json` and add the "Run on Apify" links (`https://apify.com/<username>/<name>`) to the root README. Johnathan merges; `publish.yml` applies it or opens an issue with console clicks. Target: all 5 live and passing health checks by 20 Dec 2026.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
