@@ -1,6 +1,6 @@
 # Applies visibility, title and pricing from actors/<name>/store.json.
 # Runs after deploy.yml succeeds on main, so the Actors exist before settings are applied.
-# If the API refuses something, it opens an issue with the exact console clicks.
+# If the API refuses something, it records the exact console clicks in one open issue.
 name: publish
 on:
   workflow_run:
@@ -32,11 +32,17 @@ jobs:
             names=$(git diff --name-only HEAD^ HEAD -- actors | cut -d/ -f2 | sort -u | tr '\n' ' ')
           fi
           node scripts/apify-ops.mjs publish $names
-      - name: Open an issue for manual steps
+      - name: Record manual steps in one open issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -s publish-manual-steps.md ]; then
-            gh issue create --title "Manual Apify console steps needed" --label needs-johnathan --body-file publish-manual-steps.md \
-              || gh issue create --title "Manual Apify console steps needed" --body-file publish-manual-steps.md
+            title="Manual Apify console steps needed"
+            open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+            if [ -n "$open" ]; then
+              gh issue comment "$open" --body-file publish-manual-steps.md
+            else
+              gh issue create --title "$title" --label needs-johnathan --body-file publish-manual-steps.md \
+                || gh issue create --title "$title" --body-file publish-manual-steps.md
+            fi
           fi
