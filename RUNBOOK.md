@@ -95,6 +95,16 @@ Voice for all Store copy (set by Johnathan): calm, confident, a little playful, 
 - Each README ends with one line asking happy users for a rating, and a line inviting problems to the Issues tab first.
 - When a Store issue is solved, thank the user and mention a rating would help, once.
 
+## Entry plan (from research/LISTINGS.md, 10 Dec 2026)
+
+Store search hides new low-usage Actors in crowded categories until they have real usage, so the first users must come from outside search. Work these in order every week and record results in the digest:
+
+1. **Track visibility:** weekly, the rank of each Actor for its `buyerPhrases` and for its exact title. The first appearance in the top 100 is the signal that Apify has started showing it.
+2. **Owned channels that bring users in:** the weekly data site (live), the public GitHub repo with topics, and the Run on Apify links. Add one new data page per month if a clear search question exists (for example "companies hiring remote engineers in Europe").
+3. **Johnathan's channels, highest leverage but his choice:** each weekly digest includes one ready-to-post item (a dev.to post, a short LinkedIn or X post, or an answer to a real public question) built on that week's data, with the exact link to use. Never post for him.
+4. **Copy experiments:** change one thing per Actor at most every 2 weeks (title wording, first description line, SEO fields), log the change and date in `research/LISTINGS.md`, and compare ranks and users two weeks later. Keep titles 3 to 5 words with "Scraper" or "API", put the price in the first description line, keep SEO titles to 60 characters and SEO descriptions to 160.
+5. **Product edges that win reviews:** fix every failed run the same day, answer every Store issue within 2 days, and add small features users ask for. Never fake, buy or trade reviews.
+
 ## How to reach Johnathan
 
 Open a GitHub issue labelled `needs-johnathan` and mention `@johnathanksk` in the body. GitHub then emails him and pushes to the GitHub phone app. Each issue states exactly what to do, where, how many minutes it takes and what it costs. Use this only for things only he can do: payments, account creation, identity checks, first-time Store publication clicks, Apify staff requests, and anything over S$10. Batch requests into one issue per day at most. Never contact anyone else, never arrange meetings, and never send messages on his behalf.

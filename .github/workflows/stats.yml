@@ -22,6 +22,7 @@ jobs:
         run: |
           f=$(ls stats/*.json | tail -1)
           cp "$f" /tmp/today.json
+          rm -rf stats
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin data >/dev/null; then

@@ -1,6 +1,6 @@
 {
   "visibility": "public",
-  "title": "Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)",
+  "title": "Remote Jobs Scraper",
   "pricing": {
     "model": "PAY_PER_EVENT",
     "events": {
@@ -24,5 +24,7 @@
     "remote job aggregator",
     "work from home jobs data",
     "remote jobs feed"
-  ]
+  ],
+  "seoTitle": "Remote Jobs Scraper | Remote OK, Jobicy & We Work Remotely",
+  "seoDescription": "Scrape remote jobs from Remote OK, Jobicy and We Work Remotely in one run. Deduplicated, filter by role and region, new jobs only. JSON, CSV or API."
 }

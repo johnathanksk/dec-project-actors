@@ -1,6 +1,8 @@
-# App Details from Google Play and the App Store
+# App Store & Google Play Scraper
 
-Paste app IDs or store links from either store. Get the listing facts back in one clean table.
+Get ratings, installs, price, version and last update for any Google Play or App Store app, both stores in one run. Paste IDs or links. $0.70 per 1,000 apps.
+
+Paste app IDs or store links from either store. Get the listing facts back in one clean table. A test run costs under a cent.
 
 ## Why people use it
 

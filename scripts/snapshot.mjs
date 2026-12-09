@@ -134,7 +134,7 @@ ${salaries.length} jobs (${pct(salaries.length)}) published a salary range.${med
 
 ## Get the raw feed
 
-These numbers come from the same public feeds as the [Remote Job Aggregator](${STORE}/remote-jobs) on Apify. It returns every job as a clean record, deduplicated, with an only-new mode for daily alerts. US$1.00 per 1,000 jobs.
+These numbers come from the same public feeds as the [Remote Jobs Scraper](${STORE}/remote-jobs) on Apify. It returns every job as a clean record, deduplicated, with an only-new mode for daily alerts. US$1.00 per 1,000 jobs.
 
 *Sources: [Remote OK](https://remoteok.com), [Jobicy](https://jobicy.com) and [We Work Remotely](https://weworkremotely.com), credited as their terms ask. Aggregate counts only; no listings are republished.*
 
@@ -195,7 +195,7 @@ ${live.map((r) => `| ${r.name} | ${r.openRoles} | ${delta(r)} | ${r.provider} |`
 
 ## Track any company yourself
 
-Every number here comes from the same public job-board APIs as the [Company Career Site Job Feed](${STORE}/career-site-jobs) on Apify. Point it at any companies on Greenhouse, Lever, Ashby or Recruitee and get every open job as a clean record, with an only-new mode for daily alerts. US$1.00 per 1,000 jobs.
+Every number here comes from the same public job-board APIs as the [Career Site Jobs Scraper](${STORE}/career-site-jobs) on Apify. Point it at any companies on Greenhouse, Lever, Ashby or Recruitee and get every open job as a clean record, with an only-new mode for daily alerts. US$1.00 per 1,000 jobs.
 
 *Counts only; no job listings are republished.*
 
@@ -251,11 +251,11 @@ ${weeks.map((w) => `- ${w}: [remote hiring](remote-hiring/${w}.html), [startup h
 
 Built with small open-source data tools on Apify:
 
-- [Company Career Site Job Feed](${STORE}/career-site-jobs): every open job from companies on Greenhouse, Lever, Ashby and Recruitee.
-- [Remote Job Aggregator](${STORE}/remote-jobs): remote jobs from three boards, deduplicated.
-- [Bulk URL Status and Redirect Chain Checker](${STORE}/url-status-checker)
-- [Shopify Store Product Catalogue and Price Tracker](${STORE}/shopify-products)
-- [App Details from Google Play and the App Store](${STORE}/app-listing-details)
+- [Career Site Jobs Scraper](${STORE}/career-site-jobs): every open job from companies on Greenhouse, Lever, Ashby and Recruitee.
+- [Remote Jobs Scraper](${STORE}/remote-jobs): remote jobs from three boards, deduplicated.
+- [Bulk URL Status & Redirect Checker](${STORE}/url-status-checker)
+- [Shopify Product & Price Scraper](${STORE}/shopify-products)
+- [App Store & Google Play Scraper](${STORE}/app-listing-details)
 
 Source code: [github.com/johnathanksk/dec-project-actors](https://github.com/johnathanksk/dec-project-actors). Built and run by Johnathan Khoo.
 `);

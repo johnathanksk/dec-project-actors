@@ -1,6 +1,8 @@
-# Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)
+# Remote Jobs Scraper
 
-Three remote job boards, one clean list, duplicates already gone. Runs in under a minute.
+Pull fresh remote jobs from Remote OK, Jobicy and We Work Remotely into one deduplicated feed. Filter by role, region and age, and get only new jobs each run. $1 per 1,000 jobs.
+
+Three remote job boards, one clean list, duplicates already gone. Runs in under a minute. A test run with the example input costs about 5 cents.
 
 ## Why people use it
 

@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "url-status-checker",
-  "title": "Bulk URL Status and Redirect Chain Checker",
-  "description": "Paste URLs, get status codes, every redirect hop and plain problem flags like broken, loop or slow. Built for site migrations, link audits and calm launches.",
+  "title": "Bulk URL Status & Redirect Checker",
+  "description": "Check thousands of URLs for status codes, full redirect chains, loops and broken links, with plain problem flags you can filter. Built for SEO migrations and link audits. $0.60 per 1,000 URLs.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

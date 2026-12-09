@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "remote-jobs",
-  "title": "Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)",
-  "description": "Fresh remote jobs from Remote OK, Jobicy and We Work Remotely in one deduplicated list. Filter by role, region and age, schedule it, get only what is new.",
+  "title": "Remote Jobs Scraper",
+  "description": "Pull fresh remote jobs from Remote OK, Jobicy and We Work Remotely into one deduplicated feed. Filter by role, region and age, and get only new jobs each run. $1 per 1,000 jobs.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

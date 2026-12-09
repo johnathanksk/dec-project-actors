@@ -1,6 +1,8 @@
-# Bulk URL Status and Redirect Chain Checker
+# Bulk URL Status & Redirect Checker
 
-Paste a list of URLs. Get back the status code, every redirect hop and a short list of what's wrong. Nothing more, nothing less.
+Check thousands of URLs for status codes, full redirect chains, loops and broken links, with plain problem flags you can filter. Built for SEO migrations and link audits. $0.60 per 1,000 URLs.
+
+Paste a list of URLs. Get back the status code, every redirect hop and a short list of what's wrong. Nothing more, nothing less. A test run costs under a cent.
 
 ## Why people use it
 
