@@ -150,8 +150,17 @@ async function publish(names) {
             events[key] = { eventTitle: ev.title, eventDescription: ev.description, eventPriceUsd: ev.priceUsd };
         }
         const body = { title: store.title };
-        if (Object.keys(events).length) {
-            body.pricingInfos = [{ pricingModel: 'PAY_PER_EVENT', pricingPerEvent: { actorChargeEvents: events } }];
+        // Apify keeps pricing as a history: a change must resend the existing entries and append the new one.
+        const existing = act.pricingInfos ?? [];
+        const current = existing.at(-1);
+        const priceKey = (evs) =>
+            JSON.stringify(Object.entries(evs ?? {}).map(([k, v]) => [k, Number(v.eventPriceUsd)]).sort());
+        const unchanged = current?.pricingModel === 'PAY_PER_EVENT' && priceKey(current.pricingPerEvent?.actorChargeEvents) === priceKey(events);
+        if (Object.keys(events).length && !unchanged) {
+            body.pricingInfos = [...existing, { pricingModel: 'PAY_PER_EVENT', pricingPerEvent: { actorChargeEvents: events } }];
+            console.log(`${name}: pricing differs from what Apify has, appending a new pricing entry.`);
+        } else if (unchanged) {
+            console.log(`${name}: pricing already matches store.json, not resent.`);
         }
         if (typeof store.visibility === 'string') body.isPublic = store.visibility === 'public';
         try {
