@@ -88,5 +88,5 @@ Risk, stated plainly: four of the five are job feeds (18% newcomer success in th
 
 - **Temasek portfolio:** temasek.com.sg returned 403 to automated fetches, so Claude could not read the published list. On 9 Dec 2026 Johnathan confirmed in chat that he had checked with Temasek and they have no objection to this project. **Status: cleared by Johnathan.**
 - **Instahyre terms:** every terms URL (`/terms/`, `/terms-of-use/`, `/terms-and-conditions/`) returned 403 to automated readers on 9 Dec 2026, so the terms cannot be confirmed. **Status: dropped from the top 5.** #6 (Ad Transparency) takes the slot if its feasibility test passes; otherwise #7 (app listings).
-- **Ad Transparency:** run a 50-result HTTP-only feasibility test, record its cost and check that it triggers no block.
+- **Ad Transparency:** on 9 Dec 2026 the only HTTP route found is Google's undocumented internal RPC behind the public page, which is not an official public API. **Status: fails the hard data rule, dropped.** Slot 5 goes to #7 (app listing details from public Google Play and App Store pages).
 - **Pricing:** every price above is a proposal and can be reset after the 1,000-result cost test. No price goes below 2 times the measured cost.

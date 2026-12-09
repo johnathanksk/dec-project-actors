@@ -1,5 +1,23 @@
 # Dec Project Actors
 
-Paid data tools (Actors) on the Apify Store, billed per event. Source code for each Actor lives in `actors/<name>/`.
+Small, focused data tools (Actors) for the Apify platform, billed per result. Each one does one job, uses only public pages or official public APIs, respects robots.txt, and returns no personal data. The full source of every Actor is in this repository.
 
-How the project is run: see `RUNBOOK.md`. Everything Claude created is listed in `CREATED_BY_CLAUDE.md`.
+| Actor | What it does | Price | Run it |
+|---|---|---|---|
+| [Company Career Site Job Feed](actors/career-site-jobs) | Open jobs from Greenhouse, Lever, Ashby and Recruitee career sites | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
+| [Remote Job Aggregator](actors/remote-jobs) | Remote jobs from official public job feeds, deduplicated | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
+| [Workday Career Site Job Feed](actors/workday-jobs) | Open jobs from public Workday career sites | US$1.00 per 1,000 jobs | Run on Apify (link added after first publish) |
+| [Bulk URL Status and Redirect Chain Checker](actors/url-status-checker) | Status codes, redirect hops and problem flags for a list of URLs | US$0.60 per 1,000 URLs | Run on Apify (link added after first publish) |
+| [App Details from Google Play and the App Store](actors/app-listing-details) | Ratings, installs, versions and other listing facts for apps | See the Actor's README | Run on Apify (link added after first publish) |
+
+## Repository layout
+
+- `actors/<name>/`: one folder per Actor (TypeScript, Apify SDK), with its README, COMPLIANCE.md (data-source checks and test results) and store.json (pricing and visibility).
+- `.github/workflows/`: deploy, publish, daily stats and daily health checks.
+- `research/`: market research behind the choice of Actors.
+- `RUNBOOK.md`: how the project is operated.
+- `CREATED_BY_CLAUDE.md`: everything created by Claude, the AI assistant that builds and maintains these tools with the owner's approval.
+
+## Disclosure
+
+These tools are built and run by the repository owner with help from Claude.

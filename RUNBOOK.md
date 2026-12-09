@@ -1,6 +1,6 @@
 # RUNBOOK
 
-How a fresh Claude session (usually a cloud scheduled task) runs this business. Read this whole file, then `research/NICHES.md`, `CREATED_BY_CLAUDE.md` and the newest files in `stats/` and `reports/` before acting.
+How a fresh Claude session (usually a cloud scheduled task) runs this business. Read this whole file, then `research/NICHES.md`, `CREATED_BY_CLAUDE.md`, the newest stats on the `data` branch and the newest files in `reports/` before acting.
 
 ## Who and what
 
@@ -31,7 +31,7 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 
 ## Daily run
 
-1. Read the newest `stats/YYYY-MM-DD.json` (written by `stats.yml`). Note users, runs, failures and earnings per Actor.
+1. Read the newest daily stats file. `stats.yml` commits it to the `data` branch (not main, because main only accepts PRs): run `git fetch origin data` and `git show origin/data:stats/YYYY-MM-DD.json`, or `git ls-tree --name-only origin/data stats/` to list them. Note users, runs and failures per Actor. Earnings are not in the API data; Johnathan reads them in Apify Console.
 2. Look for open GitHub issues labelled `broken` (opened by `health.yml`). For each one: reproduce from the logs in the issue, fix the Actor's code on a branch, and link the issue in the PR. An Actor broken for 7 days without a merged fix gets an unpublish PR.
 3. Check `stats/` for Apify Store issues and messages, if the stats workflow recorded them. Store issues must be answered within 14 days: draft the reply in `support/<actor>/<issue-id>.md` in the PR, because a cloud session cannot post on Apify. **Apify staff requests must be answered within 3 business days**: put them at the top of the PR title and description, prefixed `URGENT APIFY STAFF:`.
 4. Then do the next unblocked item in "Work queue" below. Stop when the run's PR is a sensible size.
