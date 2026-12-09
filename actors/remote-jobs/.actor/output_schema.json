@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Remote jobs output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Remote jobs",
+      "description": "One record per remote job, deduplicated across sources.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

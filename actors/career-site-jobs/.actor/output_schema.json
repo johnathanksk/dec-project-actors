@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Career site jobs output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Jobs",
+      "description": "One record per open job from the requested company career sites.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "URL status output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "URL checks",
+      "description": "One record per input URL with status code, redirect hops and problem flags.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
