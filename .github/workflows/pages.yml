@@ -1,0 +1,61 @@
+# Weekly public data site on GitHub Pages: remote hiring snapshot and startup hiring tracker.
+# Aggregate counts only. History is kept on the "data" branch for week-over-week changes.
+name: pages
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore history from the data branch
+        run: |
+          mkdir -p history
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch origin data
+            for f in open-roles.json remote-hiring.json; do
+              git show "origin/data:history/$f" > "history/$f" 2>/dev/null || rm -f "history/$f"
+            done
+          fi
+      - name: Build this week's snapshots
+        run: node scripts/snapshot.mjs site history
+      - name: Save history to the data branch
+        run: |
+          cp -r history /tmp/history
+          cp -r site /tmp/site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git checkout -B data origin/data
+          else
+            git checkout --orphan data && git rm -rfq . && echo "Data written by workflows." > README.md && git add README.md
+          fi
+          mkdir -p history && cp /tmp/history/*.json history/
+          git add history && git commit -qm "history $(date -u +%F)" || echo "No change"
+          git push origin data
+          rm -rf site && cp -r /tmp/site site
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./site
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
