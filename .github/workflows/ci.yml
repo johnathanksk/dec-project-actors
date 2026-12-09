@@ -1,0 +1,37 @@
+# Checks every pull request before it can be merged: each Actor compiles, no secrets, no em dashes.
+name: ci
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Typecheck every Actor
+        run: |
+          for dir in actors/*/; do
+            if [ -f "$dir/package.json" ]; then
+              echo "Checking $dir"
+              (cd "$dir" && npm ci --silent --ignore-scripts && npx tsc --noEmit)
+            fi
+          done
+      - name: Validate JSON files
+        run: |
+          for f in $(git ls-files '*.json'); do node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" || { echo "Invalid JSON: $f"; exit 1; }; done
+      - name: No secrets committed
+        run: |
+          if git grep -n -I -E 'apify_api_[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}' -- . ':!research/store-snapshot-*.json'; then
+            echo "A token-like string is committed. Remove it and rotate the token."; exit 1
+          fi
+      - name: No em dashes in written files
+        run: |
+          dash=$(printf '\342\200\224')
+          if git grep -n -I -F "$dash" -- '*.md' '*.ts' '*.mjs' '*.yml' '*.json' ':!research/store-snapshot-*.json' ':!**/package-lock.json'; then
+            echo "Em dashes are not allowed in anything written for this project."; exit 1
+          fi
