@@ -86,7 +86,7 @@ Risk, stated plainly: four of the five are job feeds (18% newcomer success in th
 
 ## 7. Open checks before Step 2
 
-- **Temasek portfolio:** temasek.com.sg returned 403 to automated fetches, so this check is **not done**. It will be done through a browser before any code is written. If any source above is a portfolio company, that job is dropped.
-- **Instahyre terms:** read the terms by hand.
+- **Temasek portfolio:** temasek.com.sg returned 403 to automated fetches, so Claude could not read the published list. On 9 Dec 2026 Johnathan confirmed in chat that he had checked with Temasek and they have no objection to this project. **Status: cleared by Johnathan.**
+- **Instahyre terms:** every terms URL (`/terms/`, `/terms-of-use/`, `/terms-and-conditions/`) returned 403 to automated readers on 9 Dec 2026, so the terms cannot be confirmed. **Status: dropped from the top 5.** #6 (Ad Transparency) takes the slot if its feasibility test passes; otherwise #7 (app listings).
 - **Ad Transparency:** run a 50-result HTTP-only feasibility test, record its cost and check that it triggers no block.
 - **Pricing:** every price above is a proposal and can be reset after the 1,000-result cost test. No price goes below 2 times the measured cost.
