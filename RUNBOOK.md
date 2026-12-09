@@ -51,12 +51,12 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 | 20 Dec 2026 | 5 Actors live and passing health checks | Say so in the digest |
 | 10 Jan 2027 | At least 5 external users and at least 1 paying user | Swap the 2 weakest niches (once only) |
 | 31 Jan 2027 | At least 15 monthly users and at least US$10 January revenue | Stop building; maintenance only |
-| 7 Mar 2027 | February profit at least US$20 | Wind down |
+| 12 Mar 2027 (February earnings are invoiced on 11 March) | February profit at least US$20 | Wind down |
 | 30 Apr 2027 | April profit at least US$150 | Do not scale beyond 12 Actors |
 
 ## Pricing rules
 
-Pay-per-event: one result event plus an optional small start event. For the first 4 to 5 weeks, price at roughly 50% of the niche median, never below 2 times the measured cost. Plan a rise once an Actor has 10 monthly users. Apify allows at most one price change a month, with 14 days' notice.
+Pay-per-event: one result event plus an optional small start event. Never also define Apify's default per-dataset-item event (`apify-default-dataset-item`), or buyers are charged twice. Earnings have no API: they come from the Apify invoice email and a monthly screenshot Johnathan takes around the 11th. For the first 4 to 5 weeks, price at roughly 50% of the niche median, never below 2 times the measured cost. Plan a rise once an Actor has 10 monthly users. Apify allows at most one price change a month, with 14 days' notice.
 
 ## Work queue
 
