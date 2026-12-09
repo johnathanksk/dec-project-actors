@@ -1,16 +1,21 @@
-# App Details from Google Play and the App Store: ratings, installs, price, version
+# App Details from Google Play and the App Store
 
-App Details from Google Play and the App Store: give it a list of app IDs or store links and get one clean record per app with name, category, rating, rating count, installs, price, in-app purchases, ads, content rating, version, last update date and size. Costs US$0.70 per 1,000 apps.
+Paste app IDs or store links from either store. Get the listing facts back in one clean table.
 
-## What it does
+## Why people use it
 
-You give it a list of apps. It opens each app's public store page on Google Play or the Apple App Store and returns the listing facts as one structured record. Use it to track competitors' ratings and release cadence, enrich an app list for market research, check prices across countries, or feed a dashboard.
+- **Track competitors:** ratings, rating counts, release cadence.
+- **Enrich an app list** for market research or a pitch deck.
+- **Compare prices across countries** by switching the store country.
 
-- Works with **Google Play** and the **Apple App Store** in one run.
-- Accepts **package names, Apple ids or store links**, mixed in one list. Duplicates are removed.
-- Pick the **country** and **language** of the store.
-- Facts only: no reviews, no screenshots, no icons, no full description.
-- No login, no proxies, no browser.
+## What's nice about it
+
+- **Google Play and the App Store in the same run.** Mix package names, Apple ids and links freely.
+- Name, category, rating, rating count, installs, price, in-app purchases, ads, content rating, version, last update and size.
+- Pick the store **country** and **language**.
+- Facts only, no reviews or images, so the output stays small and easy to use.
+
+**US$0.70 per 1,000 apps.**
 
 ## Input
 
@@ -121,3 +126,7 @@ Pay per result: **US$0.70 per 1,000 apps** (US$0.0007 per app), plus US$0.002 pe
 - **"Varies with device":** for some Play apps the store shows no single version or minimum Android version; the Actor returns the store's own words.
 - **Blocks:** if a store refuses a request, shows a bot check or keeps asking us to slow down, that app gets an error record. The Actor never tries to get around a block. If every request in a run is refused, the run fails and nothing is charged.
 - Only public store pages are used, and each store's robots.txt is checked before every page.
+
+## Feedback
+
+If it saves you time, a quick rating on the Store page helps a lot. If something is off, open an issue on the Issues tab and I will take a look quickly.

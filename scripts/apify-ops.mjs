@@ -149,7 +149,8 @@ async function publish(names) {
         for (const [key, ev] of Object.entries(store.pricing?.events ?? {})) {
             events[key] = { eventTitle: ev.title, eventDescription: ev.description, eventPriceUsd: ev.priceUsd };
         }
-        const body = { title: store.title };
+        const actorJson = readJson(join('actors', name, '.actor', 'actor.json'));
+        const body = { title: store.title, description: actorJson.description };
         // Apify keeps pricing as a history: a change must resend the existing entries and append the new one.
         const existing = act.pricingInfos ?? [];
         const current = existing.at(-1);
@@ -170,7 +171,7 @@ async function publish(names) {
             const check = await api(`/acts/${act.id}`);
             const info = (check.pricingInfos ?? []).at(-1);
             const evs = Object.entries(info?.pricingPerEvent?.actorChargeEvents ?? {}).map(([k, v]) => `${k}=$${v.eventPriceUsd ?? '?'}`);
-            console.log(`${name}: stored model ${info?.pricingModel ?? 'none'}; events ${evs.join(', ') || 'none'}; public ${check.isPublic}`);
+            console.log(`${name}: stored model ${info?.pricingModel ?? 'none'}; events ${evs.join(', ') || 'none'}; public ${check.isPublic}; description ${check.description === actorJson.description ? 'matches' : 'DIFFERS'}`);
         } catch (e) {
             const msg = e.message.replace(TOKEN, '***');
             console.log(`${name}: API refused: ${msg}`);

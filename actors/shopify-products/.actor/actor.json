@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "shopify-products",
   "title": "Shopify Store Product Catalogue and Price Tracker",
-  "description": "Get every product from public Shopify stores with prices, sale status, stock status and variant counts. Track new products and price changes in competitor stores.",
+  "description": "Every product from any public Shopify store: prices, sales, stock and variants. Watch competitors and new launches without opening forty tabs.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,

@@ -1,17 +1,23 @@
-# Remote Job Aggregator: current remote jobs from several job boards in one clean list
+# Remote Job Aggregator (Remote OK, Jobicy, We Work Remotely)
 
-Get current remote job listings from Remote OK, Jobicy and We Work Remotely as one deduplicated list: title, company, where candidates may be based, tags, salary when published, posted date and a link back to the original listing. One record per job. Costs US$1.00 per 1,000 jobs.
+Three remote job boards, one clean list, duplicates already gone. Runs in under a minute.
 
-## What it does
+## Why people use it
 
-You give it a few search terms. It reads each job board's official public API or RSS feed, keeps the jobs that match, removes the same job posted on more than one board, and returns one record per job. Use it to feed a remote jobs newsletter or alert, study remote hiring by role or region, or track which companies hire remotely.
+- **Run a remote jobs newsletter or alert** without copy-pasting from three tabs.
+- **Study remote hiring** by role, region or salary.
+- **Spot which companies hire remotely** and how often.
 
-- Reads **Remote OK** (public API), **Jobicy** (public Jobs API) and **We Work Remotely** (public RSS feeds).
-- Matches **search terms** against the job title and tags. Use `*` for every job.
-- Filter by **candidate location** (for example `Anywhere`, `Europe`, `USA`) and by **age** in days.
-- **Deduplicates across boards** by company name plus job title.
-- Turn on **Only new jobs since last run** and schedule it to get just the new postings.
-- No login, no proxies, no browser. A run takes about 10 to 30 seconds.
+## What's nice about it
+
+- Reads **Remote OK**, **Jobicy** and **We Work Remotely** through their official public APIs and feeds.
+- Match on **search terms** (title and tags), or use `*` for everything.
+- Filter by **candidate region** (Anywhere, Europe, USA) and **posting age**.
+- **Deduplicated across boards**, so the same job never shows up twice.
+- **Only new jobs since last run** makes daily schedules painless.
+- Every record links back to the original posting, as the boards ask.
+
+**US$1.00 per 1,000 jobs.**
 
 ## Input
 
@@ -75,3 +81,7 @@ Pay per result: **US$1.00 per 1,000 jobs** (US$0.001 per job), plus US$0.002 per
 - Recruiter names, emails, phone numbers and company logos are never returned.
 - Deduplication uses company name plus title, so two genuinely different openings with the same title at the same company are returned once.
 - The Actor respects each site's robots.txt and waits at least 1 second between requests to the same site.
+
+## Feedback
+
+If it saves you time, a quick rating on the Store page helps a lot. If something is off, open an issue on the Issues tab and I will take a look quickly.

@@ -1,15 +1,21 @@
 # Bulk URL Status and Redirect Chain Checker
 
-Check a list of URLs in bulk and get, for each one, the HTTP status code, every redirect hop, the final URL, response time, content type and clear problem flags. One record per URL. Costs US$0.60 per 1,000 URLs.
+Paste a list of URLs. Get back the status code, every redirect hop and a short list of what's wrong. Nothing more, nothing less.
 
-## What it does
+## Why people use it
 
-You paste a list of URLs. For each URL the Actor follows the redirects itself, one hop at a time, and records every step. Use it to find broken links before a site launch, audit redirects after a migration, check backlinks or sitemap URLs, or monitor a set of pages on a schedule.
+- **Site migrations.** Confirm every old URL lands where it should, in one hop.
+- **Broken link audits** before a launch, not after a customer finds them.
+- **Backlink and sitemap checks** on a schedule.
 
-- **Full redirect chain:** every hop with its URL, status code and redirect target, not just the start and the end.
-- **Problem flags** you can filter on straight away: `broken`, `redirect-chain`, `redirect-loop`, `http-to-https`, `https-to-http`, `temporary-redirect`, `slow`, `robots-blocked`, `timeout`.
-- **Fast and light:** sends a HEAD request first and only falls back to GET when a server rejects HEAD. No browser.
-- Duplicate URLs are removed. Invalid URLs are reported back free of charge.
+## What's nice about it
+
+- **The full redirect chain**, hop by hop, not just start and finish.
+- **Flags you can filter on:** `broken`, `redirect-chain`, `redirect-loop`, `http-to-https`, `https-to-http`, `temporary-redirect`, `slow`, `robots-blocked`, `timeout`.
+- HEAD first, GET only when a server insists. Light on your sites, quick for you.
+- Duplicates removed. Invalid URLs come back free of charge.
+
+**US$0.60 per 1,000 URLs.**
 
 ## Input
 
@@ -97,3 +103,7 @@ Pay per result: **US$0.60 per 1,000 URLs checked** (US$0.0006 per URL), plus US$
 - Page content, cookies and headers are never stored. Only the content type and redirect targets are kept. GET requests read at most the first 64 KB of a page.
 - Only public `http://` and `https://` URLs. Private and local network addresses are not checked.
 - Some servers answer HEAD differently from GET. If you see unexpected results, run again with the method set to `GET`.
+
+## Feedback
+
+If it saves you time, a quick rating on the Store page helps a lot. If something is off, open an issue on the Issues tab and I will take a look quickly.

@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "career-site-jobs",
   "title": "Company Career Site Job Feed (Greenhouse, Lever, Ashby)",
-  "description": "Get every open job from company career sites on Greenhouse, Lever, Ashby and Recruitee as clean, structured records. Filter by title and location, and return only new jobs since your last run.",
+  "description": "Every open job from any company on Greenhouse, Lever, Ashby or Recruitee. Clean records, keyword filters and an only-new mode for daily alerts. Fast, cheap, no fuss.",
   "version": "1.0",
   "buildTag": "latest",
   "minMemoryMbytes": 256,
