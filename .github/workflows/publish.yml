@@ -1,16 +1,19 @@
-# Applies visibility, title and pricing from actors/<name>/store.json after a merge.
+# Applies visibility, title and pricing from actors/<name>/store.json.
+# Runs after deploy.yml succeeds on main, so the Actors exist before settings are applied.
 # If the API refuses something, it opens an issue with the exact console clicks.
 name: publish
 on:
-  push:
+  workflow_run:
+    workflows: [deploy]
+    types: [completed]
     branches: [main]
-    paths: ['actors/*/store.json']
   workflow_dispatch:
 permissions:
   contents: read
   issues: write
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,14 +22,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Apply store.json changes
+      - name: Apply store.json for the Actors that were just deployed
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             names=""
           else
-            names=$(git diff --name-only HEAD^ HEAD -- 'actors/*/store.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+            names=$(git diff --name-only HEAD^ HEAD -- actors | cut -d/ -f2 | sort -u | tr '\n' ' ')
           fi
           node scripts/apify-ops.mjs publish $names
       - name: Open an issue for manual steps
