@@ -19,6 +19,86 @@ Three remote job boards, one clean list, duplicates already gone. Runs in under 
 
 **US$1.00 per 1,000 jobs.**
 
+## Use cases
+
+- **Build a daily remote jobs newsletter.** Schedule it with *Only new jobs since last run* and send only the fresh ones.
+- **Find remote developer jobs open to candidates in Europe.** Search `developer`, location keyword `Europe`.
+- **Get remote marketing jobs posted this week.** Set *Posted within (days)* to 7.
+- **Export remote jobs with salaries to a spreadsheet.** `salaryText` is filled whenever the board publishes a salary.
+- **See which companies are hiring remotely right now**, and for which roles.
+- **Post new remote jobs to a team channel** through an Apify integration, with the source link kept.
+
+## Run it from your code
+
+Call the Actor through the Apify API and get the jobs back in the same request:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/orcaline~remote-jobs/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "searchTerms": ["engineer", "marketing"],
+    "postedWithinDays": 7,
+    "maxItems": 100
+  }'
+```
+
+JavaScript (`npm install apify-client`):
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+
+const input = {
+    searchTerms: ['engineer', 'marketing'],
+    postedWithinDays: 7,
+    maxItems: 100,
+};
+
+const run = await client.actor('orcaline/remote-jobs').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+items.forEach((job) => console.log(job.title, job.companyName, job.sourceUrl));
+```
+
+Python (`pip install apify-client`):
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_TOKEN")
+
+run = client.actor("orcaline/remote-jobs").call(run_input={
+    "searchTerms": ["engineer", "marketing"],
+    "postedWithinDays": 7,
+    "maxItems": 100,
+})
+
+for job in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(job["title"], job["companyName"], job["sourceUrl"])
+```
+
+It also works with Apify schedules, webhooks and [integrations](https://docs.apify.com/platform/integrations) such as Make, Zapier and n8n, and AI agents can call it through Apify's MCP server.
+
+## FAQ
+
+**How fresh is the data, and how often should I run it?**
+Each run reads the boards live. They refresh about hourly, so hourly or daily schedules make sense. Jobicy asks for at most one sync an hour, so if your account read it less than 60 minutes ago, the run skips Jobicy and uses the other two boards.
+
+**How does "Only new jobs since last run" work?**
+The Actor remembers the jobs it already returned for the same search terms and sources, in a store in your own Apify account. The next run skips them. Change the terms or sources and it starts fresh.
+
+**Can I publish these jobs on my own site?**
+Keep `source` and `sourceUrl` with every job. The boards ask anyone who shows their listings to credit them and link back, and those two fields do exactly that.
+
+**Do I need proxies or a login? What if a board is down?**
+No proxies, no login, no API keys. The Actor uses the boards' official public APIs and feeds. If one board fails or refuses access, it is logged and skipped, never worked around, and you still get jobs from the others.
+
+**What does a daily schedule cost?**
+US$0.002 per run plus US$0.001 per job returned. A daily run that returns 80 new jobs is about US$0.08, so roughly US$2.50 a month.
+
+**Is this public data? What about personal data?**
+Yes, these are public listings the boards publish for job seekers. No personal data is returned: no recruiter or poster names, emails or phone numbers, and the description snippet has emails and phone numbers stripped out. Company logos are not returned either.
+
 ## Input
 
 | Field | What to enter |

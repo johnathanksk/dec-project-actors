@@ -15,7 +15,90 @@ Point it at a few companies. Get every open job back as clean, structured data. 
 - Uses each board's official public API. No browser, no proxies, so a typical run finishes in under a minute.
 - Short description snippet included, with emails and phone numbers stripped out.
 
-**US$1.00 per 1,000 jobs.** With only-new mode on, watching 20 companies every morning usually costs a few dollars a year.
+**US$1.00 per 1,000 jobs.** With only-new mode on, watching 20 companies every morning costs about a dollar a month.
+
+## Use cases
+
+- **Get all open jobs from a Greenhouse board.** Add `greenhouse:<slug>` and leave the filters empty.
+- **Track who a competitor is hiring.** Filter by `engineer` or `sales` and see new roles every morning.
+- **Get daily alerts for new remote jobs at target companies.** Location keyword `Remote` plus *Only new jobs since last run*.
+- **Export Lever or Ashby job postings to a spreadsheet.** Download the dataset as CSV, Excel or JSON.
+- **Spot hiring signals for sales prospecting.** An account that opens five sales roles is worth a call.
+- **Power a niche job board** from dozens of company career pages in one run.
+
+## Run it from your code
+
+Call the Actor through the Apify API and get the jobs back in the same request:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/orcaline~career-site-jobs/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "companies": ["greenhouse:airbnb", "lever:palantir", "ashby:ramp"],
+    "titleKeywords": ["engineer"],
+    "maxItems": 100
+  }'
+```
+
+JavaScript (`npm install apify-client`):
+
+```javascript
+import { ApifyClient } from 'apify-client';
+
+const client = new ApifyClient({ token: 'YOUR_APIFY_TOKEN' });
+
+const input = {
+    companies: ['greenhouse:airbnb', 'lever:palantir', 'ashby:ramp'],
+    titleKeywords: ['engineer'],
+    maxItems: 100,
+};
+
+const run = await client.actor('orcaline/career-site-jobs').call(input);
+const { items } = await client.dataset(run.defaultDatasetId).listItems();
+items.forEach((job) => console.log(job.company, job.title, job.jobUrl));
+```
+
+Python (`pip install apify-client`):
+
+```python
+from apify_client import ApifyClient
+
+client = ApifyClient("YOUR_APIFY_TOKEN")
+
+run = client.actor("orcaline/career-site-jobs").call(run_input={
+    "companies": ["greenhouse:airbnb", "lever:palantir", "ashby:ramp"],
+    "titleKeywords": ["engineer"],
+    "maxItems": 100,
+})
+
+for job in client.dataset(run["defaultDatasetId"]).iterate_items():
+    print(job["company"], job["title"], job["jobUrl"])
+```
+
+It also works with Apify schedules, webhooks and [integrations](https://docs.apify.com/platform/integrations) such as Make, Zapier and n8n, and AI agents can call it through Apify's MCP server.
+
+## FAQ
+
+**How do I find a company's slug?**
+Open the company's careers page and look at the address: `boards.greenhouse.io/stripe` means `greenhouse:stripe`. Or skip the detective work and paste the whole careers URL.
+
+**How fresh is the data?**
+As fresh as the board itself. Every run reads the board's public API live, nothing is cached. `postedAt` shows when the job went up, where the board publishes it.
+
+**How does "Only new jobs since last run" work?**
+The Actor remembers the jobs it already returned for the same company list, in a store in your own Apify account. The next run skips them. Change the company list and it starts fresh.
+
+**Do I need proxies, a login or an API key from the job board?**
+No. The Actor uses each board's official public API with no key and no proxies. You only need your Apify token to call it from code.
+
+**What happens if a board refuses access or a slug is wrong?**
+That company is logged as a warning and skipped, and the run carries on with the others. A refusal is never retried or worked around, and each site's robots.txt is respected.
+
+**What does a daily schedule cost?**
+US$0.002 per run plus US$0.001 per job returned. A daily run that returns 30 new jobs is about US$0.03, so roughly US$1 a month.
+
+**Is this public data? What about personal data?**
+Yes, these are public job postings that companies publish to attract applicants. No personal data is returned: recruiter names, emails and phone numbers are never read, and the description snippet has emails and phone numbers stripped out.
 
 ## Input
 

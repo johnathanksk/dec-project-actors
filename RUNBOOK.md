@@ -82,6 +82,8 @@ Voice for all Store copy (set by Johnathan): calm, confident, a little playful, 
 - Content: a fortnightly dev.to draft built on real data from the Actors (for example a weekly remote-hiring snapshot), disclosing that Johnathan built the tools. Johnathan posts it.
 - Apify Ideas: look for requests that match an Actor and draft a reply for Johnathan.
 - The public GitHub README links to each Store page.
+- GitHub repo has 18 search topics and links to https://apify.com/orcaline (set 9 Dec 2026).
+- Data site (waiting for Johnathan to allow a public GitHub Pages site): `scripts/snapshot.mjs site history` builds a weekly remote hiring snapshot and a startup hiring tracker (aggregate counts only, sources credited, links to the Actors). Once he approves, add `.github/workflows/pages.yml` (weekly, Monday 01:00 UTC) that keeps history on the `data` branch and deploys with actions/deploy-pages.
 
 **Users**
 - The prefilled input must show value in one cheap run under a minute.
