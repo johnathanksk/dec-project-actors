@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "provider": { "type": "string", "description": "Job board platform: greenhouse, lever, ashby or recruitee" },
+      "company": { "type": "string", "description": "Company slug on that platform" },
+      "companyName": { "type": ["string", "null"] },
+      "jobId": { "type": "string" },
+      "title": { "type": "string" },
+      "department": { "type": ["string", "null"] },
+      "team": { "type": ["string", "null"] },
+      "location": { "type": ["string", "null"] },
+      "workplaceType": { "type": ["string", "null"], "description": "Remote, Hybrid or On-site when the board states it" },
+      "employmentType": { "type": ["string", "null"] },
+      "postedAt": { "type": ["string", "null"], "description": "ISO 8601" },
+      "updatedAt": { "type": ["string", "null"], "description": "ISO 8601" },
+      "jobUrl": { "type": ["string", "null"] },
+      "applyUrl": { "type": ["string", "null"] },
+      "descriptionSnippet": { "type": ["string", "null"], "description": "Up to 300 characters, emails and phone numbers removed" },
+      "scrapedAt": { "type": "string" }
+    },
+    "required": ["provider", "company", "jobId", "title", "scrapedAt"]
+  },
+  "views": {
+    "overview": {
+      "title": "Jobs",
+      "transformation": { "fields": ["companyName", "company", "title", "department", "location", "workplaceType", "postedAt", "jobUrl"] },
+      "display": {
+        "component": "table",
+        "properties": {
+          "jobUrl": { "label": "Job URL", "format": "link" },
+          "postedAt": { "label": "Posted", "format": "date" }
+        }
+      }
+    }
+  }
+}
