@@ -157,6 +157,11 @@ async function publish(names) {
         try {
             await api(`/acts/${act.id}`, { method: 'PUT', body });
             console.log(`${name}: applied title, pricing and visibility (${store.visibility}).`);
+            // Read the settings back so the log proves what Apify actually stored.
+            const check = await api(`/acts/${act.id}`);
+            const info = (check.pricingInfos ?? []).at(-1);
+            const evs = Object.entries(info?.pricingPerEvent?.actorChargeEvents ?? {}).map(([k, v]) => `${k}=$${v.eventPriceUsd ?? '?'}`);
+            console.log(`${name}: stored model ${info?.pricingModel ?? 'none'}; events ${evs.join(', ') || 'none'}; public ${check.isPublic}`);
         } catch (e) {
             const msg = e.message.replace(TOKEN, '***');
             console.log(`${name}: API refused: ${msg}`);
