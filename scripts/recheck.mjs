@@ -1,0 +1,11 @@
+import { readFileSync } from 'node:fs';
+const { items } = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+const young = items.filter(a => a.totalUsers > 0 && a.users90 / a.totalUsers >= 0.85);
+const pct = (arr, f) => (100 * arr.filter(f).length / arr.length).toFixed(1);
+console.log('actors', items.length, 'young', young.length);
+console.log('>=10:', pct(young, a => a.users30 >= 10), '>=30:', pct(young, a => a.users30 >= 30), '>=100:', pct(young, a => a.users30 >= 100));
+const cats = {};
+for (const a of young) for (const c of a.categories) (cats[c] ||= []).push(a);
+const rows = Object.entries(cats).filter(([, v]) => v.length >= 25).map(([c, v]) => [c, v.length, pct(v, a => a.users30 >= 10)]);
+rows.sort((a, b) => b[2] - a[2]);
+for (const r of rows) console.log(r.join('\t'));
