@@ -81,10 +81,9 @@ Update this list in each PR. Items move top to bottom. Blocked items say who the
 
 Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad Transparency, Workday and trending searches dropped (see `research/NICHES.md` section 8); 5 Actors built and tested locally (`career-site-jobs`, `remote-jobs`, `url-status-checker`, `shopify-products`, `app-listing-details`); the four workflows written.
 
-1. [waiting for Johnathan] Merge PR #1 (Step 1) and then the Step 2 PR.
-2. Done 9 Dec 2026: `APIFY_TOKEN` is in the repository secrets and the Apify username is `beefsprite`. Still with Johnathan: 2FA, Creator plan, US$50 spend alert, payout method (Wise recommended) and identity check in Apify Console.
-2a. Watch issue #11 (needs-johnathan). When Johnathan comments "done", run `gh workflow run publish.yml` and check the run applied pricing to all five Actors. Then open the publish PR (item 4) with, per Actor, the Store text and the exact Console clicks for first publication.
-3. After the token exists: merging the Step 2 PR triggers `deploy.yml`. Check the run in GitHub Actions. If it fails, fix it in a PR. Then run `health.yml` by hand (workflow_dispatch) and record the first real platform cost per 1,000 results in each `COMPLIANCE.md`; reprice in `store.json` if any cost is over half the price.
-4. Publish PR: set `"visibility": "public"` in each `store.json` and add the "Run on Apify" links (`https://apify.com/<username>/<name>`) to the root README. Johnathan merges; `publish.yml` applies it or opens an issue with console clicks. Target: all 5 live and passing health checks by 20 Dec 2026.
+1. Done 9 Dec 2026: Step 1 and Step 2 merged; Actors deployed and passing health checks on Apify; Johnathan finished billing (Wise) and identity checks; pay-per-event pricing stored on all five Actors (verified by read-back).
+2. [waiting for Johnathan] First Store publication of each Actor (issue #11 has the clicks). When he comments "published" on issue #11: set `"visibility": "public"` in each `store.json`, add "Run on Apify" links (`https://apify.com/beefsprite/<name>`) to the root README, merge through CI, and run `gh workflow run publish.yml` to confirm `public true` in the read-back. Then close issue #11.
+3. After publication: measure first platform cost per 1,000 results for url-status-checker and app-listing-details from a larger run, and record it in their COMPLIANCE.md.
+4. Start the weekly Store search rank checks for every Actor's buyerPhrases.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
 6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).
