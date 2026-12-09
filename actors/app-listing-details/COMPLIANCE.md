@@ -60,3 +60,7 @@ Paid apps were priced correctly (Minecraft US$6.99 on both stores, Nova Launcher
 - **Total: about US$0.06 per 1,000 typical, US$0.32 upper bound.**
 
 **Price:** niche median is about US$1.00 per 1,000. Twice the upper-bound cost is US$0.64, which is above the US$0.60 floor, so the price is rounded to **US$0.70 per 1,000** (US$0.0007 per app) plus US$0.002 per run start. The cost will be re-measured from the first platform run and recorded here.
+
+## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
+
+2 apps in 4 s, platform usage US$0.0001. Too small a sample to measure per-1,000 cost; the local estimate of US$0.06 to US$0.32 per 1,000 stands until a larger run is measured.

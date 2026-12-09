@@ -58,6 +58,22 @@ How a fresh Claude session (usually a cloud scheduled task) runs this business. 
 
 Pay-per-event: one result event plus an optional small start event. Never also define Apify's default per-dataset-item event (`apify-default-dataset-item`), or buyers are charged twice. Earnings have no API: they come from the Apify invoice email and a monthly screenshot Johnathan takes around the 11th. For the first 4 to 5 weeks, price at roughly 50% of the niche median, never below 2 times the measured cost. Plan a rise once an Actor has 10 monthly users. Apify allows at most one price change a month, with 14 days' notice.
 
+## Priorities (set by Johnathan, 9 Dec 2026)
+
+Monetisation comes before building. Work in this order, and do not start a lower item while a higher one has an unblocked task:
+
+1. **Get paid:** pricing applied, Actors published, payout path working. Anything blocking revenue is the top task.
+2. **Get users:** Store search rank for each Actor's buyer phrases, README first screens that say what it does, returns and costs, Google-indexable Store pages, the fortnightly dev.to draft, claim emails for Apify Ideas entries.
+3. **Convert and retain:** a prefilled input that shows value in one cheap run, fast clear errors, zero failed runs, answers to Store issues well inside 14 days. Great tools keep customers.
+4. **Raise revenue per user:** the planned price rise once an Actor has 10 monthly users, features buyers ask for, bundles of related outputs.
+5. **Only then** new Actors, and only from `research/NICHES.md` reserves that pass every hard rule.
+
+Every weekly digest names the single biggest lever on revenue for the coming week.
+
+## How to reach Johnathan
+
+Open a GitHub issue labelled `needs-johnathan` and mention `@johnathanksk` in the body. GitHub then emails him and pushes to the GitHub phone app. Each issue states exactly what to do, where, how many minutes it takes and what it costs. Use this only for things only he can do: payments, account creation, identity checks, first-time Store publication clicks, Apify staff requests, and anything over S$10. Batch requests into one issue per day at most. Never contact anyone else, never arrange meetings, and never send messages on his behalf.
+
 ## Work queue
 
 Update this list in each PR. Items move top to bottom. Blocked items say who they wait for.
@@ -66,6 +82,7 @@ Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad T
 
 1. [waiting for Johnathan] Merge PR #1 (Step 1) and then the Step 2 PR.
 2. Done 9 Dec 2026: `APIFY_TOKEN` is in the repository secrets and the Apify username is `beefsprite`. Still with Johnathan: 2FA, Creator plan, US$50 spend alert, payout method (Wise recommended) and identity check in Apify Console.
+2a. Watch issue #11 (needs-johnathan). When Johnathan comments "done", run `gh workflow run publish.yml` and check the run applied pricing to all five Actors. Then open the publish PR (item 4) with, per Actor, the Store text and the exact Console clicks for first publication.
 3. After the token exists: merging the Step 2 PR triggers `deploy.yml`. Check the run in GitHub Actions. If it fails, fix it in a PR. Then run `health.yml` by hand (workflow_dispatch) and record the first real platform cost per 1,000 results in each `COMPLIANCE.md`; reprice in `store.json` if any cost is over half the price.
 4. Publish PR: set `"visibility": "public"` in each `store.json` and add the "Run on Apify" links (`https://apify.com/<username>/<name>`) to the root README. Johnathan merges; `publish.yml` applies it or opens an issue with console clicks. Target: all 5 live and passing health checks by 20 Dec 2026.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).

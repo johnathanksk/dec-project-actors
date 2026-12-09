@@ -43,3 +43,7 @@ The Actor also re-checks robots.txt for every host at run time (`src/common.ts`,
 ## Jobicy hourly limit (added 9 Dec 2026)
 
 Jobicy's terms ask that syncs start at most once an hour. The Actor now enforces this in code: it stores the time of the last Jobicy read in the named key-value store `remote-jobs-state` (key `jobicy-last-sync`) and skips Jobicy if it was read less than 60 minutes earlier by the same account. Verified locally: a second run straight after the first logged the skip and returned 500 jobs from Remote OK and We Work Remotely.
+
+## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
+
+455 jobs in 54 s, platform usage US$0.0033, so about US$0.007 per 1,000 jobs including start-up. Price US$1.00 per 1,000 is about 140 times cost.

@@ -24,14 +24,20 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh label create broken --color B60205 --description "Health check failed" 2>/dev/null || true
+          mkdir -p /tmp/health
           node -e '
-            const f = JSON.parse(require("fs").readFileSync("health-failures.json", "utf8"));
-            for (const x of f) console.log(x.name + "\t" + x.problem.replace(/\s+/g, " "));
-          ' | while IFS=$'\t' read -r name problem; do
+            const fs = require("fs");
+            const f = JSON.parse(fs.readFileSync("health-failures.json", "utf8"));
+            for (const x of f) fs.writeFileSync("/tmp/health/" + x.name + ".md", "Daily health check on the prefilled input failed on " + new Date().toISOString().slice(0, 10) + ".\n\n" + x.problem + "\n");
+          '
+          for body in /tmp/health/*.md; do
+            [ -e "$body" ] || continue
+            name=$(basename "$body" .md)
             title="Health check failed: $name"
-            if gh issue list --label broken --state open --search "in:title \"$title\"" --json number --jq '.[0].number' | grep -q .; then
-              echo "Issue already open for $name"
+            existing=$(gh issue list --label broken --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+            if [ -n "$existing" ]; then
+              gh issue comment "$existing" --body-file "$body"
             else
-              gh issue create --title "$title" --label broken --body "Daily health check on the prefilled input failed on $(date -u +%F). $problem"
+              gh issue create --title "$title" --label broken --body-file "$body"
             fi
           done
