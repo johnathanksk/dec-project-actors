@@ -31,7 +31,7 @@ jobs:
           fi
       - name: No em dashes in written files
         run: |
-          dash=$(printf 'â')
+          dash=$(printf '\342\200\224')
           if git grep -n -I -F "$dash" -- '*.md' '*.ts' '*.mjs' '*.yml' '*.json' ':!research/store-snapshot-*.json' ':!**/package-lock.json'; then
             echo "Em dashes are not allowed in anything written for this project."; exit 1
           fi
