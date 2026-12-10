@@ -261,7 +261,54 @@ Source code: [github.com/johnathanksk/dec-project-actors](https://github.com/joh
 `);
 console.log(`wrote site for ${week}`);
 
+// ---------- Search engines: dataset markup, JSON downloads, stable URLs, sitemap ----------
+const SITE = 'https://johnathanksk.github.io/dec-project-actors';
+mkdirSync(join(siteDir, 'data'), { recursive: true });
+const liveRoles = roles.filter((r) => r.openRoles !== null).map(({ name, provider, openRoles }) => ({ company: name, board: provider, openRoles }));
+writeFileSync(join(siteDir, 'data', `open-roles-${week}.json`), JSON.stringify({ week, countedOn: new Date().toISOString().slice(0, 10), companies: liveRoles }, null, 1) + '\n');
+writeFileSync(join(siteDir, 'data', `remote-hiring-${week}.json`), JSON.stringify({ week, remoteJobsLast7Days: remote.length }, null, 1) + '\n');
+
+// schema.org Dataset markup makes the pages eligible for Google Dataset Search.
+const datasetLd = (name, description, path, file) => `<script type="application/ld+json">
+${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name,
+    description,
+    url: `${SITE}/${path}`,
+    temporalCoverage: `${new Date(since).toISOString().slice(0, 10)}/${new Date().toISOString().slice(0, 10)}`,
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    creator: { '@type': 'Person', name: 'Johnathan Khoo' },
+    keywords: ['job market', 'hiring', 'open roles', 'remote jobs', 'tech companies'],
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/data/${file}` }],
+}, null, 1)}
+</script>
+`;
+const withLd = (page, ld) => page.replace(/\n---\n\n/, `\n---\n\n${ld}\n`);
+const trackerLd = datasetLd(`Open roles at ${liveRoles.length} tech companies, ${week}`, `Weekly count of open roles at ${liveRoles.length} well-known tech companies from their public Greenhouse, Lever and Ashby job boards.`, `hiring-tracker/${week}.html`, `open-roles-${week}.json`);
+const remoteLd = datasetLd(`Remote hiring snapshot, ${week}`, `Remote jobs posted in the last 7 days across Remote OK, Jobicy and We Work Remotely, deduplicated, with skills, companies, regions and salary coverage.`, `remote-hiring/${week}.html`, `remote-hiring-${week}.json`);
+writeFileSync(join(siteDir, 'hiring-tracker', `${week}.md`), withLd(tPage, trackerLd));
+writeFileSync(join(siteDir, 'remote-hiring', `${week}.md`), withLd(rPage, remoteLd));
+// Stable "latest" URLs that keep their search ranking week after week.
+writeFileSync(join(siteDir, 'hiring-tracker', 'index.md'), withLd(tPage, trackerLd).replace('[All snapshots](../)', `[All snapshots](../) · permanent link to this week: [${week}](${week}.html)`));
+writeFileSync(join(siteDir, 'remote-hiring', 'index.md'), withLd(rPage, remoteLd).replace('[All snapshots](../)', `[All snapshots](../) · permanent link to this week: [${week}](${week}.html)`));
+writeFileSync(join(siteDir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
 writeFileSync(join(siteDir, '_config.yml'), `title: Open hiring data
 description: Free weekly snapshots of remote hiring and startup open roles, built from public job boards.
 theme: jekyll-theme-cayman
+url: https://johnathanksk.github.io
+baseurl: /dec-project-actors
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
 `);
+
+// IndexNow: a public verification file so search engines accept our "pages changed" pings. Not a secret.
+export const INDEXNOW_KEY = '14d01e98da18513d0093b0d1236dc2b5';
+writeFileSync(join(siteDir, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
+writeFileSync(join(siteDir, 'indexnow-urls.json'), JSON.stringify([
+    `${SITE}/`, `${SITE}/hiring-tracker/`, `${SITE}/remote-hiring/`,
+    `${SITE}/hiring-tracker/${week}.html`, `${SITE}/remote-hiring/${week}.html`,
+]));
