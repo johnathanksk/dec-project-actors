@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "fetchedAt": "2026-12-11T11:48:44.565Z",
+  "fetchedAt": "2026-12-11T16:37:24.451Z",
   "actors": {
     "app-listing-details": {
       "deployed": true,
@@ -83,6 +83,6 @@
       "reviewCount": 0
     }
   },
-  "accountUsageUsd": 0.1661882119332597,
+  "accountUsageUsd": 0.1662356868259741,
   "earningsNote": "Developer earnings are not available from this API call. Read them in Apify Console > Development > Insights, or add them when an endpoint is confirmed."
 }

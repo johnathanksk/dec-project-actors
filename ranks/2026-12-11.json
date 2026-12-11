@@ -1,0 +1,1325 @@
+{
+ "date": "2026-12-11",
+ "actors": {
+  "app-listing-details": {
+   "ranks": {
+    "app store scraper": null,
+    "google play app details": null,
+    "app metadata api": null,
+    "google play scraper": null,
+    "app store app details": null,
+    "App Store & Google Play Scraper": null
+   },
+   "leaders": {
+    "app store scraper": [
+     {
+      "id": "epctex/appstore-scraper",
+      "title": "App Store Scraper",
+      "users30": 92,
+      "rating": 4.998832892862304,
+      "reviews": 10,
+      "description": "App Store scraper: search by keyword, or look up apps by App Store ID, bundle ID or developer ID. First 50 free, then $0.10/1,000 (search) or $0.40/1,000 for direct lookups, 45 fields per app. Reviews"
+     },
+     {
+      "id": "thewolves/appstore-reviews-scraper",
+      "title": "App Store Reviews Scraper API | $0.10/1K Reviews",
+      "users30": 644,
+      "rating": 4.979383365719433,
+      "reviews": 10,
+      "description": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by"
+     },
+     {
+      "id": "wulfcare/app-store-scraper",
+      "title": "App Store Scraper: Reviews, App Details, Search & Charts",
+      "users30": 279,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Pr"
+     },
+     {
+      "id": "automation-lab/apple-app-store-scraper",
+      "title": "Apple App Store Scraper - iOS Apps, App Store Reviews & Charts",
+      "users30": 311,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape iOS App Store apps, reviews, search results and top charts from many countries and keywords in one run. Reviews with no 500 cap, developer replies, star/date filters and critical-first sort. 30"
+     },
+     {
+      "id": "sourabhbgp/apple-app-store-scraper",
+      "title": "Apple App Store: Reviews, Apps, Charts & IAPs Scraper",
+      "users30": 50,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Apple App Store data in 10 modes: app reviews (thousands per app per country), app details with ratings histogram, top charts, In-App Purchases, App Store events, similar apps, country availability ma"
+     }
+    ],
+    "google play app details": [
+     {
+      "id": "solidcode/google-play-apps-scraper",
+      "title": "Google Play Apps Scraper",
+      "users30": 180,
+      "rating": 0,
+      "reviews": 0,
+      "description": "[💰 $0.50 / 1K] Extract Google Play app metadata — title, developer, ratings, installs, price, screenshots, description, version, contact info. Search by keyword, fetch details, find similar apps, bro"
+     },
+     {
+      "id": "automation-lab/google-play-scraper",
+      "title": "Google Play Store Scraper",
+      "users30": 358,
+      "rating": 5,
+      "reviews": 3,
+      "description": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ "
+     },
+     {
+      "id": "brilliant_gum/google-play-app-store-scraper",
+      "title": "Google Play & App Store Scraper — Reviews, Charts, Ratings",
+      "users30": 10,
+      "rating": 1,
+      "reviews": 1,
+      "description": "Scrape Google Play & Apple App Store: app details, reviews, top charts, search results & developer portfolios. 50+ fields, 45 countries, both platforms in one run. No browser needed."
+     },
+     {
+      "id": "code-node-tools/app-reviews-scraper",
+      "title": "App Reviews Scraper: Google Play & App Store Review Extractor",
+      "users30": 27,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape and filter reviews from Google Play and the App Store by rating, keyword, date, and developer reply status. Find competitor complaints, feature requests, and sentiment trends in minutes. Suppor"
+     },
+     {
+      "id": "curious_coder/google-play-scraper",
+      "title": "Google Play Scraper",
+      "users30": 190,
+      "rating": 4.6479262387126,
+      "reviews": 12,
+      "description": "Scrape google play store to get apps, details, developers, categories and reviews. \nIf you are looking for a reliable google play reviews scraper you should give this tool a try"
+     }
+    ],
+    "app metadata api": [
+     {
+      "id": "solidcode/google-play-apps-scraper",
+      "title": "Google Play Apps Scraper",
+      "users30": 180,
+      "rating": 0,
+      "reviews": 0,
+      "description": "[💰 $0.50 / 1K] Extract Google Play app metadata — title, developer, ratings, installs, price, screenshots, description, version, contact info. Search by keyword, fetch details, find similar apps, bro"
+     },
+     {
+      "id": "alwaysprimedev/shopify-app-store-scraper",
+      "title": "Shopify App Store Scraper",
+      "users30": 68,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape the Shopify App Store for app metadata, pricing tiers, ratings, reviews, and Built-for-Shopify badges. Designed for delta-tracking — daily price drops, rating shifts, and badge wins."
+     },
+     {
+      "id": "code-node-tools/google-play-reviews-scraper",
+      "title": "Google Play Store Reviews Scraper API | App Review Extraction",
+      "users30": 119,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competit"
+     },
+     {
+      "id": "appdata-labs/google-play-app-details",
+      "title": "Google Play App Details Scraper - Android App Metadata API",
+      "users30": 1,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Get the complete Google Play listing for any Android app: install counts, the full star-rating histogram, price, in-app purchase range, ad support, developer contact, version, release notes, content r"
+     },
+     {
+      "id": "omao/app-store",
+      "title": "App Store Scraper — Search & App Metadata (iTunes API)",
+      "users30": 2,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Search the Apple App Store or look up apps by ID and get clean JSON: title, developer, price, rating, rating count, version, genres, description, screenshots and more. Powered by Apple's public iTunes"
+     }
+    ],
+    "google play scraper": [
+     {
+      "id": "curious_coder/google-play-scraper",
+      "title": "Google Play Scraper",
+      "users30": 190,
+      "rating": 4.6479262387126,
+      "reviews": 12,
+      "description": "Scrape google play store to get apps, details, developers, categories and reviews. \nIf you are looking for a reliable google play reviews scraper you should give this tool a try"
+     },
+     {
+      "id": "thewolves/google-play-reviews-scraper",
+      "title": "Google Play Reviews: Brand Monitoring & Sentiment",
+      "users30": 621,
+      "rating": 5,
+      "reviews": 7,
+      "description": "Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, developer replies, feature ratings and app versions by package ID or URL. Filter by country and l"
+     },
+     {
+      "id": "automation-lab/google-play-scraper",
+      "title": "Google Play Store Scraper",
+      "users30": 358,
+      "rating": 5,
+      "reviews": 3,
+      "description": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ "
+     },
+     {
+      "id": "epctex/google-play-scraper",
+      "title": "Google Play Data Extractor",
+      "users30": 55,
+      "rating": 5,
+      "reviews": 11,
+      "description": "Get valuable info & reviews from Google Play! Access title, price, ratings, download rates, screenshots, released date, version number & developer details for any region or language. Unlimited & light"
+     },
+     {
+      "id": "neatrat/google-play-store-reviews-scraper",
+      "title": "Google Play Store Reviews Scraper",
+      "users30": 433,
+      "rating": 4.944879510201109,
+      "reviews": 9,
+      "description": "🌟 Scrape thousands of Google Play Store reviews with advanced filters. Fast, clean, and customizable."
+     }
+    ],
+    "app store app details": [
+     {
+      "id": "automation-lab/apple-app-store-scraper",
+      "title": "Apple App Store Scraper - iOS Apps, App Store Reviews & Charts",
+      "users30": 311,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape iOS App Store apps, reviews, search results and top charts from many countries and keywords in one run. Reviews with no 500 cap, developer replies, star/date filters and critical-first sort. 30"
+     },
+     {
+      "id": "wulfcare/app-store-scraper",
+      "title": "App Store Scraper: Reviews, App Details, Search & Charts",
+      "users30": 279,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Pr"
+     },
+     {
+      "id": "sourabhbgp/apple-app-store-scraper",
+      "title": "Apple App Store: Reviews, Apps, Charts & IAPs Scraper",
+      "users30": 50,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Apple App Store data in 10 modes: app reviews (thousands per app per country), app details with ratings histogram, top charts, In-App Purchases, App Store events, similar apps, country availability ma"
+     },
+     {
+      "id": "brilliant_gum/google-play-app-store-scraper",
+      "title": "Google Play & App Store Scraper — Reviews, Charts, Ratings",
+      "users30": 10,
+      "rating": 1,
+      "reviews": 1,
+      "description": "Scrape Google Play & Apple App Store: app details, reviews, top charts, search results & developer portfolios. 50+ fields, 45 countries, both platforms in one run. No browser needed."
+     },
+     {
+      "id": "code-node-tools/app-reviews-scraper",
+      "title": "App Reviews Scraper: Google Play & App Store Review Extractor",
+      "users30": 27,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape and filter reviews from Google Play and the App Store by rating, keyword, date, and developer reply status. Find competitor complaints, feature requests, and sentiment trends in minutes. Suppor"
+     }
+    ],
+    "App Store & Google Play Scraper": [
+     {
+      "id": "petersutarik/aso-keyword-intel",
+      "title": "App Store & Google Play ASO keyword rank tracker + popularity",
+      "users30": 134,
+      "rating": 5,
+      "reviews": 1,
+      "description": "ASO keyword research for the App Store and Google Play: track keyword rankings for your app and competitors, get autocomplete suggestions, and Apple's own Search Popularity plus difficulty for every k"
+     },
+     {
+      "id": "code-node-tools/app-reviews-scraper",
+      "title": "App Reviews Scraper: Google Play & App Store Review Extractor",
+      "users30": 27,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape and filter reviews from Google Play and the App Store by rating, keyword, date, and developer reply status. Find competitor complaints, feature requests, and sentiment trends in minutes. Suppor"
+     },
+     {
+      "id": "curious_coder/google-play-scraper",
+      "title": "Google Play Scraper",
+      "users30": 190,
+      "rating": 4.6479262387126,
+      "reviews": 12,
+      "description": "Scrape google play store to get apps, details, developers, categories and reviews. \nIf you are looking for a reliable google play reviews scraper you should give this tool a try"
+     },
+     {
+      "id": "automation-lab/google-play-scraper",
+      "title": "Google Play Store Scraper",
+      "users30": 358,
+      "rating": 5,
+      "reviews": 3,
+      "description": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ "
+     },
+     {
+      "id": "epctex/google-play-scraper",
+      "title": "Google Play Data Extractor",
+      "users30": 55,
+      "rating": 5,
+      "reviews": 11,
+      "description": "Get valuable info & reviews from Google Play! Access title, price, ratings, download rates, screenshots, released date, version number & developer details for any region or language. Unlimited & light"
+     }
+    ]
+   }
+  },
+  "career-site-jobs": {
+   "ranks": {
+    "greenhouse jobs": null,
+    "lever jobs scraper": null,
+    "ashby jobs": null,
+    "company career page jobs": null,
+    "ats job listings": null,
+    "Career Site Jobs Scraper": null
+   },
+   "leaders": {
+    "greenhouse jobs": [
+     {
+      "id": "fantastic-jobs/greenhouse-jobs-api",
+      "title": "Greenhouse Jobs API",
+      "users30": 102,
+      "rating": 3,
+      "reviews": 1,
+      "description": "The perfect Greenhouse Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs"
+     },
+     {
+      "id": "jobo.world/greenhouse-jobs-scraper-api",
+      "title": "Greenhouse Jobs Scraper & API",
+      "users30": 31,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Search 220,000+ live Greenhouse jobs from tech companies like Airbnb, Stripe and Anthropic. Filter by title, location, salary, skills and company. Career sites checked daily for new and expired listin"
+     },
+     {
+      "id": "automation-lab/greenhouse-jobs-scraper",
+      "title": "Greenhouse Jobs Scraper — Salaries & Descriptions",
+      "users30": 25,
+      "rating": 4,
+      "reviews": 1,
+      "description": "Scrape open jobs from any company on Greenhouse ATS (Stripe, Anthropic, Airbnb, Figma…) with published salary ranges, HTML and plain-text descriptions, departments, remote flag and application questio"
+     },
+     {
+      "id": "lergassy/greenhouse-jobs-scraper",
+      "title": "Greenhouse Jobs Scraper",
+      "users30": 16,
+      "rating": 0,
+      "reviews": 0,
+      "description": "[$1.60/1K jobs] Scrape every open job from any company's Greenhouse board: title, department, location, remote flag, salary range when posted, date, full description, apply link, emails. Filter by tit"
+     },
+     {
+      "id": "factpipe/ats-jobs-feed",
+      "title": "Jobs Feed API — Workday, Greenhouse, Lever & Ashby Jobs",
+      "users30": 259,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Job listings API: 450,000+ job postings from 16,000+ companies on Workday, Greenhouse, Lever, Ashby, Personio, Teamtailor, Workable, Recruitee, JazzHR & Pinpoint. Salary, seniority & remote filters. $"
+     }
+    ],
+    "lever jobs scraper": [
+     {
+      "id": "curious_coder/linkedin-jobs-scraper",
+      "title": "Linkedin Jobs Scraper",
+      "users30": 11814,
+      "rating": 4.401571074503878,
+      "reviews": 146,
+      "description": "Scrape Linkedin jobs from jobs search results using search URLs or filters. Get full job details, job poster and company details."
+     },
+     {
+      "id": "valig/glassdoor-jobs-scraper",
+      "title": "Glassdoor Jobs Scraper",
+      "users30": 1267,
+      "rating": 4.349914955323345,
+      "reviews": 2,
+      "description": "$0.4/1K jobs | Scrape Glassdoor jobs with filters for role, location, date, rating & Easy Apply. Get clean, structured data"
+     },
+     {
+      "id": "lergassy/lever-jobs-scraper",
+      "title": "Lever Jobs Scraper & API — Job Boards, Remote Jobs, Salaries",
+      "users30": 18,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Lever jobs scraper and Lever postings API alternative: every open job from any company's jobs.lever.co board in one request. Title, team, locations, country, remote / hybrid / on-site, commitment, sal"
+     },
+     {
+      "id": "jobo.world/lever-jobs-scraper-api",
+      "title": "Lever Jobs Scraper & API",
+      "users30": 9,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Search 75,000+ live Lever jobs from VC-backed startups and scale-ups like Zoox, Shield AI and Mendix. Filter by title, location, salary, skills and company. Career sites checked daily for new and expi"
+     },
+     {
+      "id": "blackfalcondata/bayt-scraper",
+      "title": "Bayt Jobs Scraper — MENA Salary, Skills & Contacts",
+      "users30": 269,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape bayt.com — the leading Middle East job board across UAE · Saudi Arabia · Qatar · Egypt & 9 more countries · 60+ structured fields · native & USD salaries · contact extraction. Incremental mode "
+     }
+    ],
+    "ashby jobs": [
+     {
+      "id": "factpipe/ats-jobs-feed",
+      "title": "Jobs Feed API — Workday, Greenhouse, Lever & Ashby Jobs",
+      "users30": 259,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Job listings API: 450,000+ job postings from 16,000+ companies on Workday, Greenhouse, Lever, Ashby, Personio, Teamtailor, Workable, Recruitee, JazzHR & Pinpoint. Salary, seniority & remote filters. $"
+     },
+     {
+      "id": "yugenox/ats-jobs-search",
+      "title": "Greenhouse, Lever & Ashby Jobs Scraper — Salaries, No Login",
+      "users30": 216,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Live job search across 12,000+ company career sites on Greenhouse, Lever and Ashby. Filter by keyword, location, remote, salary and posting date, or pull every open job from the companies you name. Sa"
+     },
+     {
+      "id": "fantastic-jobs/ashby-jobs-api",
+      "title": "Ashby Jobs API",
+      "users30": 71,
+      "rating": 0,
+      "reviews": 0,
+      "description": "The perfect Ashby Job Scraper API! Direct postings from thousands of company career sites. Enriched with AI and LinkedIn company data, with up to 60 fields per job! Powered by Fantastic.jobs"
+     },
+     {
+      "id": "jobo.world/ashby-jobs-scraper-api",
+      "title": "Ashby Jobs Scraper & API",
+      "users30": 8,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Search 70,000+ live Ashby jobs from AI and high-growth startups like OpenAI, Notion and Ramp. Filter by title, location, salary, skills and company. Career sites checked daily for new and expired list"
+     },
+     {
+      "id": "bovi/greenhouse-lever-ashby-job-scraper",
+      "title": "Greenhouse, Lever & Ashby Job Scraper API | $1.50/1K",
+      "users30": 59,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape public Greenhouse, Lever, and Ashby jobs into structured records with titles, locations, salary, and application links. Run with company slugs or preset lists; no buyer login or API key. Pricin"
+     }
+    ],
+    "company career page jobs": [
+     {
+      "id": "hirebase/job-search",
+      "title": "Job Search Scraper - Career Pages + LinkedIn Jobs",
+      "users30": 184,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Search 6.5M+ live jobs in one API: straight from company career pages across 120+ ATS platforms (Greenhouse, Workday, Lever and more), plus LinkedIn postings for companies without a career page. Filte"
+     },
+     {
+      "id": "glitchbound/ats-jobs-scraper",
+      "title": "Company Career Page Jobs Scraper: Job Openings, Name or Domain",
+      "users30": 41,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Company job openings with salary, by company name or domain, or only new jobs since your last run: Disney, Pfizer, FedEx, CVS Health, Starbucks, UnitedHealth, Abbott, Citi, Sony. Job postings API and "
+     },
+     {
+      "id": "openclawai/career-site-ats-jobs-scraper",
+      "title": "Career Site & ATS Jobs Scraper: Company Careers Jobs, Workday",
+      "users30": 73,
+      "rating": 5,
+      "reviews": 3,
+      "description": "Company careers jobs from career pages, career sites and ATS: paste a careers page URL or just the company name and get every open job as JSON: title, location, remote flag, salary, department, posted"
+     },
+     {
+      "id": "conserving_celerytop/live-career-page-jobs-api",
+      "title": "Career Page Jobs Scraper: Company Name or Domain, 22 ATS",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape career page jobs from any ATS: give a company name, website or job board link and get every open job, read live from Greenhouse, Lever, Ashby, Workday and 18 more boards. 1 company = up to 1,00"
+     },
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     }
+    ],
+    "ats job listings": [
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "blackfalcondata/seek-scraper",
+      "title": "SEEK Job Scraper — Australia & New Zealand Job Listings",
+      "users30": 265,
+      "rating": 4.999999999999999,
+      "reviews": 3,
+      "description": "Scrape SEEK job listings from seek.com.au and seek.co.nz. Turn on incremental mode and scheduled runs return only new or changed jobs, so you never pay twice for the same listing. Get salary ranges, c"
+     },
+     {
+      "id": "bovi/seek-jobs-scraper",
+      "title": "Seek Jobs Scraper — Australia & NZ Job Listings, Salary",
+      "users30": 177,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Collect job postings from Seek.com.au and Seek.co.nz and return structured records with title, company, location, salary, work type, seniority, and listing URL. Run with searchQueries and siteKey; no "
+     },
+     {
+      "id": "blackfalcondata/jobstreet-scraper",
+      "title": "JobStreet Scraper — MY, SG, ID & PH Job Listings",
+      "users30": 113,
+      "rating": 5,
+      "reviews": 2,
+      "description": "Scrape JobStreet Malaysia, Singapore, Indonesia & the Philippines (SEEK platform). Salary, full descriptions, company intelligence (logo, reviews, perks), and optional applicant-demand signals to find"
+     },
+     {
+      "id": "blackfalcondata/hellowork-scraper",
+      "title": "Hellowork Job Scraper [Just 💰$1] — France Job Listings",
+      "users30": 191,
+      "rating": 5,
+      "reviews": 1,
+      "description": "💰 $1 per 1,000 jobs. Scrape hellowork.com — a major France job board with salary ranges · structured location data · direct employer details per listing. Incremental mode tracks new and changed listi"
+     }
+    ],
+    "Career Site Jobs Scraper": [
+     {
+      "id": "jobo.world/ats-jobs-api",
+      "title": "Career Site Jobs API",
+      "users30": 390,
+      "rating": 4.576716092276142,
+      "reviews": 3,
+      "description": "Formerly ATS Jobs API. Search 7 million+ live jobs straight from employer career sites on 200+ ATS platforms in one call: Greenhouse, Lever, Ashby, Workday, iCIMS, SuccessFactors and more. Filter by t"
+     },
+     {
+      "id": "glitchbound/workday-jobs-scraper",
+      "title": "Workday Jobs Scraper: Any Workday Careers Site, By Name",
+      "users30": 125,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Workday scraper and Workday API: job postings and salary ranges by company name (3,190 myworkdayjobs employers) or URL: any university or medical center. Plus 87,000 companies on Greenhouse, Lever, As"
+     },
+     {
+      "id": "openclawai/career-site-ats-jobs-scraper",
+      "title": "Career Site & ATS Jobs Scraper: Company Careers Jobs, Workday",
+      "users30": 73,
+      "rating": 5,
+      "reviews": 3,
+      "description": "Company careers jobs from career pages, career sites and ATS: paste a careers page URL or just the company name and get every open job as JSON: title, location, remote flag, salary, department, posted"
+     },
+     {
+      "id": "jtpalms/ats-jobs-index",
+      "title": "Career Site Jobs: ATS Job Postings API for Greenhouse, Lever",
+      "users30": 105,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Job postings from 18,000+ company career sites, read from the official job-board APIs of Greenhouse, Ashby, Lever, Workable and other ATS platforms, refreshed about twice a day. Filter by keyword, loc"
+     },
+     {
+      "id": "santamaria-automations/career-site-jobs-scraper",
+      "title": "Career Site Jobs Scraper: 42 ATS & Job Sites",
+      "users30": 20,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape jobs straight from employer career pages and ATS: Workday, Greenhouse, Lever, SuccessFactors, iCIMS, Taleo, SmartRecruiters and more (42 systems). Title, company, location, department, apply UR"
+     }
+    ]
+   }
+  },
+  "remote-jobs": {
+   "ranks": {
+    "remote jobs scraper": null,
+    "remote job listings api": null,
+    "remote job aggregator": null,
+    "work from home jobs data": null,
+    "remote jobs feed": null,
+    "Remote Jobs Scraper": null
+   },
+   "leaders": {
+    "remote jobs scraper": [
+     {
+      "id": "memo23/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper & Aggregator — RemoteOK + 6 Boards · Emails",
+      "users30": 218,
+      "rating": 4.999999999999999,
+      "reviews": 2,
+      "description": "Remote jobs scraper & aggregator: 2,000–3,000 live remote jobs per run across 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated with salar"
+     },
+     {
+      "id": "curious_coder/linkedin-jobs-scraper",
+      "title": "Linkedin Jobs Scraper",
+      "users30": 11814,
+      "rating": 4.401571074503878,
+      "reviews": 146,
+      "description": "Scrape Linkedin jobs from jobs search results using search URLs or filters. Get full job details, job poster and company details."
+     },
+     {
+      "id": "inlifeprojects/himalayas-jobs-scraper",
+      "title": "Himalayas Remote Jobs Scraper",
+      "users30": 196,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and"
+     },
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "flash_scraper/remote-job-aggregator",
+      "title": "Remote Jobs Scraper",
+      "users30": 18,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Remote job scraper, remote job board scraper, remote jobs API: RemoteOK, WeWorkRemotely, remote job sites, no API key. Remote job search: remote jobs worldwide, remote work, remote developer jobs, wor"
+     }
+    ],
+    "remote job listings api": [
+     {
+      "id": "openclawai/job-board-scraper",
+      "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
+      "users30": 1624,
+      "rating": 5,
+      "reviews": 8,
+      "description": "Jobs API & job listings scraper: LinkedIn jobs, Indeed API, Glassdoor jobs, remote jobs, ZipRecruiter & more job boards in one run. A LinkedIn jobs scraper, Indeed scraper and Glassdoor scraper in one"
+     },
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "memo23/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper & Aggregator — RemoteOK + 6 Boards · Emails",
+      "users30": 218,
+      "rating": 4.999999999999999,
+      "reviews": 2,
+      "description": "Remote jobs scraper & aggregator: 2,000–3,000 live remote jobs per run across 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated with salar"
+     },
+     {
+      "id": "factpipe/ats-jobs-feed",
+      "title": "Jobs Feed API — Workday, Greenhouse, Lever & Ashby Jobs",
+      "users30": 259,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Job listings API: 450,000+ job postings from 16,000+ companies on Workday, Greenhouse, Lever, Ashby, Personio, Teamtailor, Workable, Recruitee, JazzHR & Pinpoint. Salary, seniority & remote filters. $"
+     },
+     {
+      "id": "inlifeprojects/himalayas-jobs-scraper",
+      "title": "Himalayas Remote Jobs Scraper",
+      "users30": 196,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and"
+     }
+    ],
+    "remote job aggregator": [
+     {
+      "id": "openclawai/job-board-scraper",
+      "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
+      "users30": 1624,
+      "rating": 5,
+      "reviews": 8,
+      "description": "Jobs API & job listings scraper: LinkedIn jobs, Indeed API, Glassdoor jobs, remote jobs, ZipRecruiter & more job boards in one run. A LinkedIn jobs scraper, Indeed scraper and Glassdoor scraper in one"
+     },
+     {
+      "id": "memo23/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper & Aggregator — RemoteOK + 6 Boards · Emails",
+      "users30": 218,
+      "rating": 4.999999999999999,
+      "reviews": 2,
+      "description": "Remote jobs scraper & aggregator: 2,000–3,000 live remote jobs per run across 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated with salar"
+     },
+     {
+      "id": "iettiu/remote-jobs-scraper",
+      "title": "🌍 Remote Jobs Scraper — Work From Home Jobs, Salary USD",
+      "users30": 92,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape remote jobs from six public boards — WeWorkRemotely, RemoteOK, Remotive, Jobicy, Himalayas, Arbeitnow — plus 582 company career pages on Greenhouse and Ashby that no other remote-jobs scraper r"
+     },
+     {
+      "id": "benthepythondev/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper: Worldwide vs US-only Filter, 7 Boards",
+      "users30": 188,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Remote jobs from seven boards, each tagged worldwide, region-restricted or hybrid, with the employer's sentence as proof. Set eligibleFrom to your country to keep only jobs you can apply to. Duplicate"
+     },
+     {
+      "id": "flash_scraper/remote-job-aggregator",
+      "title": "Remote Jobs Scraper",
+      "users30": 18,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Remote job scraper, remote job board scraper, remote jobs API: RemoteOK, WeWorkRemotely, remote job sites, no API key. Remote job search: remote jobs worldwide, remote work, remote developer jobs, wor"
+     }
+    ],
+    "work from home jobs data": [
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "iettiu/remote-jobs-scraper",
+      "title": "🌍 Remote Jobs Scraper — Work From Home Jobs, Salary USD",
+      "users30": 92,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape remote jobs from six public boards — WeWorkRemotely, RemoteOK, Remotive, Jobicy, Himalayas, Arbeitnow — plus 582 company career pages on Greenhouse and Ashby that no other remote-jobs scraper r"
+     },
+     {
+      "id": "flash_scraper/remote-job-aggregator",
+      "title": "Remote Jobs Scraper",
+      "users30": 18,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Remote job scraper, remote job board scraper, remote jobs API: RemoteOK, WeWorkRemotely, remote job sites, no API key. Remote job search: remote jobs worldwide, remote work, remote developer jobs, wor"
+     },
+     {
+      "id": "automation-lab/internshala-scraper",
+      "title": "Internshala Scraper: Internships, Fresher Jobs & Applicants",
+      "users30": 40,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Scrape Internshala internships and fresher jobs: title, company, stipend or salary as numbers, skills, location, work from home, plus applicants, openings, deadline, perks and company hiring history. "
+     },
+     {
+      "id": "memo23/stepstone-search-cheerio-ppr",
+      "title": "StepStone Scraper — Jobs, Salaries & Emails ($1/1K, No Login)",
+      "users30": 299,
+      "rating": 5,
+      "reviews": 9,
+      "description": "StepStone scraper ($1/1K results, no login): search jobs by keyword or URL across StepStone Germany, Austria & Belgium (plus Totaljobs/CWJobs). Clean rows with job title, company, salary, location, sk"
+     }
+    ],
+    "remote jobs feed": [
+     {
+      "id": "openclawai/job-board-scraper",
+      "title": "Jobs API, Job Scraper: LinkedIn Jobs, Indeed, Glassdoor Scraper",
+      "users30": 1624,
+      "rating": 5,
+      "reviews": 8,
+      "description": "Jobs API & job listings scraper: LinkedIn jobs, Indeed API, Glassdoor jobs, remote jobs, ZipRecruiter & more job boards in one run. A LinkedIn jobs scraper, Indeed scraper and Glassdoor scraper in one"
+     },
+     {
+      "id": "memo23/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper & Aggregator — RemoteOK + 6 Boards · Emails",
+      "users30": 218,
+      "rating": 4.999999999999999,
+      "reviews": 2,
+      "description": "Remote jobs scraper & aggregator: 2,000–3,000 live remote jobs per run across 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated with salar"
+     },
+     {
+      "id": "inlifeprojects/himalayas-jobs-scraper",
+      "title": "Himalayas Remote Jobs Scraper",
+      "users30": 196,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and"
+     },
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "factpipe/ats-jobs-feed",
+      "title": "Jobs Feed API — Workday, Greenhouse, Lever & Ashby Jobs",
+      "users30": 259,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Job listings API: 450,000+ job postings from 16,000+ companies on Workday, Greenhouse, Lever, Ashby, Personio, Teamtailor, Workable, Recruitee, JazzHR & Pinpoint. Salary, seniority & remote filters. $"
+     }
+    ],
+    "Remote Jobs Scraper": [
+     {
+      "id": "memo23/remote-jobs-aggregator",
+      "title": "Remote Jobs Scraper & Aggregator — RemoteOK + 6 Boards · Emails",
+      "users30": 218,
+      "rating": 4.999999999999999,
+      "reviews": 2,
+      "description": "Remote jobs scraper & aggregator: 2,000–3,000 live remote jobs per run across 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated with salar"
+     },
+     {
+      "id": "curious_coder/linkedin-jobs-scraper",
+      "title": "Linkedin Jobs Scraper",
+      "users30": 11814,
+      "rating": 4.401571074503878,
+      "reviews": 146,
+      "description": "Scrape Linkedin jobs from jobs search results using search URLs or filters. Get full job details, job poster and company details."
+     },
+     {
+      "id": "inlifeprojects/himalayas-jobs-scraper",
+      "title": "Himalayas Remote Jobs Scraper",
+      "users30": 196,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape remote job listings from Himalayas.app public API. Filter by keyword, seniority, employment type, country, and worldwide availability. Returns structured job data with salary, company info, and"
+     },
+     {
+      "id": "hirebase/remote-jobs",
+      "title": "Remote Jobs Scraper - Work From Home Job Listings",
+      "users30": 240,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape 230,000+ live remote job listings directly from company career pages across 120+ ATS platforms. No job-board reposts, no expired or ghost jobs. Filter by keyword, title, category, salary, exper"
+     },
+     {
+      "id": "flash_scraper/remote-job-aggregator",
+      "title": "Remote Jobs Scraper",
+      "users30": 18,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Remote job scraper, remote job board scraper, remote jobs API: RemoteOK, WeWorkRemotely, remote job sites, no API key. Remote job search: remote jobs worldwide, remote work, remote developer jobs, wor"
+     }
+    ]
+   }
+  },
+  "shopify-products": {
+   "ranks": {
+    "shopify scraper": null,
+    "shopify products": null,
+    "shopify price tracker": null,
+    "competitor price monitoring shopify": null,
+    "shopify store catalog": null,
+    "Shopify Product & Price Scraper": null
+   },
+   "leaders": {
+    "shopify scraper": [
+     {
+      "id": "autofacts/shopify",
+      "title": "Shopify Scraper - Products, Prices, Stock & Inventory",
+      "users30": 188,
+      "rating": 4.19900189029621,
+      "reviews": 6,
+      "description": "A Shopify product scraper for any public Shopify store: every variant's price, SKU and stock status, with barcodes, real inventory counts, videos and subscription plans where available. Crawl a whole "
+     },
+     {
+      "id": "flash_scraper/shopify-store-scraper",
+      "title": "Shopify Scraper",
+      "users30": 1,
+      "rating": 5,
+      "reviews": 2,
+      "description": "Shopify product scraper, Shopify catalog scraper and Shopify products API: export a store's product data, prices, SKUs and stock from its Shopify products JSON feed. Find Shopify stores by niche. Shop"
+     },
+     {
+      "id": "dami_studio/shopify-products-scraper",
+      "title": "Shopify Scraper",
+      "users30": 5,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Shopify scraper for a store's whole catalogue. Each product row has the title, link, vendor, type, tags, description, lowest and highest price and stock flag, with every variant's SKU, price and compa"
+     },
+     {
+      "id": "automation-lab/shopify-scraper",
+      "title": "Shopify Scraper - Products, Prices, Stock & Reviews",
+      "users30": 5,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape any Shopify store, collection or product URL: prices, variants, SKUs, barcodes, stock counts, images, collections and reviews (Yotpo, Judge.me, Stamped, Okendo). No API key. Runs with invalid i"
+     },
+     {
+      "id": "webdatalabs/shopify-product-scraper",
+      "title": "Shopify Product Scraper",
+      "users30": 9,
+      "rating": 5,
+      "reviews": 2,
+      "description": "Extract full product catalogues from any Shopify store with a public products.json feed: titles, prices, compare-at prices, discounts, price ranges, currency, every variant with SKU, options and in-st"
+     }
+    ],
+    "shopify products": [
+     {
+      "id": "trovevault/shopify-products-scraper",
+      "title": "Shopify Products Scraper",
+      "users30": 185,
+      "rating": 5,
+      "reviews": 8,
+      "description": "Scrape full catalogues from specific Shopify stores or search across millions of Shopify stores globally by keyword with no API keys or proxies. Extract prices, real inventory counts when public, vari"
+     },
+     {
+      "id": "clearpath/shop-by-shopify-product-scraper",
+      "title": "Shopify Product Search - All Stores, Any Keyword",
+      "users30": 44,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Shopify product scraper: search products across all Shopify stores via the Shop app. No store URL needed — just a keyword. Extract prices, variants, reviews, ratings, images, and sales volume. Filter "
+     },
+     {
+      "id": "autofacts/shopify",
+      "title": "Shopify Scraper - Products, Prices, Stock & Inventory",
+      "users30": 188,
+      "rating": 4.19900189029621,
+      "reviews": 6,
+      "description": "A Shopify product scraper for any public Shopify store: every variant's price, SKU and stock status, with barcodes, real inventory counts, videos and subscription plans where available. Crawl a whole "
+     },
+     {
+      "id": "makework36/shopify-products-scraper",
+      "title": "Shopify Products Scraper - Catalog, Prices, SKU & Variants",
+      "users30": 8,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape any Shopify store catalog via public /products.json. Title, SKU, price, variants, images, vendor, tags. No auth, no proxy, $5/1K products."
+     },
+     {
+      "id": "bovi/shopify-products-scraper",
+      "title": "Shopify Products Scraper — No Auth | $0.9/1K",
+      "users30": 8,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Collect public Shopify product or variant records from a store's /products.json catalog. Get title, price, SKU, availability, and images. Run with store URLs and no Shopify login or API key. Pricing: "
+     }
+    ],
+    "shopify price tracker": [
+     {
+      "id": "piotrv1001/aliexpress-listings-scraper",
+      "title": "AliExpress Search Scraper | Price Tracker & Best Sellers",
+      "users30": 294,
+      "rating": 4.9505430478717045,
+      "reviews": 4,
+      "description": "Search AliExpress by keyword or paste search URLs and get product listings with price, original price, discount, rating and sales volume, in your ship-to country and currency. For AliExpress price tra"
+     },
+     {
+      "id": "s_actors/home-depot-scraper",
+      "title": "Home Depot Scraper: Inventory, Clearance & Price Tracker",
+      "users30": 88,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Home Depot products with the price, clearance price and units on the shelf in each store near a ZIP code. Check stock of any item in nearby stores (a BrickSeek alternative) and get only-changes"
+     },
+     {
+      "id": "lergassy/shopee-price-tracker",
+      "title": "Shopee Price Tracker",
+      "users30": 29,
+      "rating": 0,
+      "reviews": 0,
+      "description": "[$0.40/1K products] Track Shopee products and prices in 11 marketplaces by product URL or search: current price, original price, discount, and the change since your last run — previous price, % change"
+     },
+     {
+      "id": "lergassy/flight-price-tracker",
+      "title": "Flight Price Tracker — fares, price level & history",
+      "users30": 25,
+      "rating": 5.000000000000001,
+      "reviews": 2,
+      "description": "[$0.20/1K rows] Track flight prices on many routes in one run: a list of routes and dates in, one summary row per route out with the lowest fare, Googles low/typical/high verdict, typical price band a"
+     },
+     {
+      "id": "sian.agency/dewu-poizon-price-tracker",
+      "title": "Dewu (Poizon) Price Tracker — China Resale Prices by Style Code",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Track live Dewu (Poizon) resale prices by manufacturer style code or SPU id. Lowest ask, price floor and ceiling, official retail, full size run, per-SKU detail and every product image. Style codes ma"
+     }
+    ],
+    "competitor price monitoring shopify": [
+     {
+      "id": "burbn/google-shopping-scraper",
+      "title": "Google Shopping Scraper",
+      "users30": 112,
+      "rating": 5,
+      "reviews": 2,
+      "description": "Scrape Google Shopping products by keyword and extract prices, ratings, reviews, seller/store info, offers, shipping & more. Ideal for price monitoring, competitor research, and e-commerce market anal"
+     },
+     {
+      "id": "zen-studio/yandex-market-scraper-parser",
+      "title": "Yandex Market Scraper (Парсер Яндекс Маркет) - Product Data",
+      "users30": 78,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Парсер Яндекс Маркет — extract product data from Russia's largest marketplace. Prices, ratings, reviews, specs, seller info, images, and stock levels. Filter by price, category, brand, and region. For"
+     },
+     {
+      "id": "scrapesage/temu-scraper",
+      "title": "Product Search Scraper for Temu - Prices, Sellers & Deals",
+      "users30": 27,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Temu search results into product data: product ID, title, price and discount, units sold, seller, category, image and URL. Bulk terms or URL import, price filters, CSV/JSON/Excel export. For pr"
+     },
+     {
+      "id": "igolaizola/amazon-search",
+      "title": "Amazon Product Search Scraper ($0.5/1K)",
+      "users30": 41,
+      "rating": 3,
+      "reviews": 1,
+      "description": "$0.5/1K 💸 Scrape Amazon search results for product titles, ASINs, prices, images, and URLs. Export clean Amazon product data to JSON, CSV or Excel for price monitoring, competitor research, ecommerce"
+     },
+     {
+      "id": "sian.agency/google-shopping-price-scraper",
+      "title": "Google Shopping Price Tracker — Offers & Price History",
+      "users30": 9,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Track Google Shopping prices across every retailer. Product search, cross-store offers, full price history, reviews and deals in one actor — clean JSON, pay per result. Built for price monitoring, com"
+     }
+    ],
+    "shopify store catalog": [
+     {
+      "id": "clearpath/shopify-store-leads",
+      "title": "Shopify Store Leads Scraper - Emails, Phones & Ratings",
+      "users30": 210,
+      "rating": 3.3153048726828622,
+      "reviews": 5,
+      "description": "Scrape Shopify store leads by keyword or category. Extract emails, phone numbers, addresses, ratings, and social links. Find storeleads for B2B outreach, supplier discovery, and market research."
+     },
+     {
+      "id": "autofacts/shopify",
+      "title": "Shopify Scraper - Products, Prices, Stock & Inventory",
+      "users30": 188,
+      "rating": 4.19900189029621,
+      "reviews": 6,
+      "description": "A Shopify product scraper for any public Shopify store: every variant's price, SKU and stock status, with barcodes, real inventory counts, videos and subscription plans where available. Crawl a whole "
+     },
+     {
+      "id": "apivault_labs/shopify-store-analyzer",
+      "title": "Shopify Store Analyzer — No Login, Apps, Emails & Phones",
+      "users30": 56,
+      "rating": 5,
+      "reviews": 2,
+      "description": "Analyze public Shopify catalog and app signals; revenue and sales estimates are labeled assumptions. No login. Bulk export: JSON, CSV, Excel and API. PPE: from $4/1K store analyses; start fee, usage e"
+     },
+     {
+      "id": "pnda/shopify-woocommerce-stores",
+      "title": "WooCommerce & Shopify Stores List: Ecommerce Store Leads",
+      "users30": 244,
+      "rating": 5,
+      "reviews": 4,
+      "description": "Shopify stores list and WooCommerce store leads: one ecommerce leads database of 7.8M stores (3.57M Shopify, 4.29M WooCommerce stores) with emails, phones and socials. Filter by country, niche, follow"
+     },
+     {
+      "id": "insanedev/shopify-store-list",
+      "title": "Shopify Store Leads Database — 2.5M Stores, Emails & Apps",
+      "users30": 205,
+      "rating": 5,
+      "reviews": 1,
+      "description": "Shopify store scraper and finder: list Shopify stores by country, niche, app or theme from 2.5M stores, with new stores added every week. Each lead has public emails, phones, socials, apps, theme and "
+     }
+    ],
+    "Shopify Product & Price Scraper": [
+     {
+      "id": "autofacts/shopify",
+      "title": "Shopify Scraper - Products, Prices, Stock & Inventory",
+      "users30": 188,
+      "rating": 4.19900189029621,
+      "reviews": 6,
+      "description": "A Shopify product scraper for any public Shopify store: every variant's price, SKU and stock status, with barcodes, real inventory counts, videos and subscription plans where available. Crawl a whole "
+     },
+     {
+      "id": "memo23/blinkit-scraper",
+      "title": "Blinkit Product & Price Scraper Multi-City Stock & Delivery ETA",
+      "users30": 39,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Blinkit product data by keyword or by pasting product/category/search URLs — across any delivery location in India. Each row: name, brand, variant, MRP + selling price, discount, live stock, me"
+     },
+     {
+      "id": "trovevault/shopify-products-scraper",
+      "title": "Shopify Products Scraper",
+      "users30": 185,
+      "rating": 5,
+      "reviews": 8,
+      "description": "Scrape full catalogues from specific Shopify stores or search across millions of Shopify stores globally by keyword with no API keys or proxies. Extract prices, real inventory counts when public, vari"
+     },
+     {
+      "id": "automation-lab/google-shopping-scraper",
+      "title": "Google Shopping Scraper — Product Prices & Merchants",
+      "users30": 310,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Google Shopping API alternative: compare product prices across merchants by country. Get prices, discounts, new/used/refurbished condition, ratings, delivery, product IDs and links, with working sort,"
+     },
+     {
+      "id": "scrapesage/flipkart-scraper",
+      "title": "Flipkart Scraper - Products, Prices, Specs & Reviews",
+      "users30": 82,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Scrape Flipkart by keyword, category or URL: selling price, MRP, discount, best bank-offer price, rating histogram, full specifications, variants, images, stock, warranty, reviews and seller leads. Fi"
+     }
+    ]
+   }
+  },
+  "url-status-checker": {
+   "ranks": {
+    "bulk url status checker": null,
+    "redirect checker": null,
+    "broken link checker": null,
+    "http status code checker": null,
+    "redirect chain checker": null,
+    "Bulk URL Status & Redirect Checker": 87
+   },
+   "leaders": {
+    "bulk url status checker": [
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "logiover/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker – Broken Link & Redirect Audit",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk HTTP status code checker and broken link checker. Trace redirect chains, find 404s, export to CSV/JSON. No browser, no login."
+     },
+     {
+      "id": "fetch_cat/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 0,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check large URL lists for status codes, redirects, broken links, response timing, headers, titles, canonical URLs, and robots meta."
+     },
+     {
+      "id": "jtpalms/url-status-checker",
+      "title": "URL Status Checker: Bulk HTTP Status Code & Redirect Checker",
+      "users30": 22,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk URL status and HTTP status code checker. For each URL: final status, every redirect hop, response time, content type and size, page title, canonical, meta robots, X-Robots-Tag, HSTS, server, and "
+     },
+     {
+      "id": "pvalyou/website-liveness-check",
+      "title": "Website Status Checker & Bulk Domain Check: Live, Parked, Dead",
+      "users30": 27,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk domain check, one verdict per domain with the evidence: live, stale, placeholder, redirected, parked, expired or dead, a 0 to 100 score and the reason. Plus WHOIS registration, domain age and exp"
+     }
+    ],
+    "redirect checker": [
+     {
+      "id": "jtpalms/url-status-checker",
+      "title": "URL Status Checker: Bulk HTTP Status Code & Redirect Checker",
+      "users30": 22,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk URL status and HTTP status code checker. For each URL: final status, every redirect hop, response time, content type and size, page title, canonical, meta robots, X-Robots-Tag, HSTS, server, and "
+     },
+     {
+      "id": "khadinakbar/broken-link-checker",
+      "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+      "users30": 40,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check links from a website crawl, URL list, or sitemap at $0.001 per link. Receive HTTP status, redirect chains, response timing, source pages, anchor text, and diagnostic classes for SEO quality assu"
+     },
+     {
+      "id": "scrapesignal_labs/bulk-url-status-checker",
+      "title": "Bulk URL Status & Redirect Checker — $0.10/1K",
+      "users30": 3,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check thousands of URLs for HTTP status, availability, response time, redirects, final destination, content type, content length, server, cache, robots, and retry headers."
+     },
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "jungle_synthesizer/ssl-security-headers-checker",
+      "title": "Security Headers & SSL Checker, URL Status & Redirect Checker",
+      "users30": 0,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk site-health probe: TLS certificate, security-header grading of CSP, HSTS and X-Frame-Options, A-F grade, redirect chain, TTFB, HTTP/2 + HTTP/3, IPv6 reachability. Built for devops, security, and "
+     }
+    ],
+    "broken link checker": [
+     {
+      "id": "khadinakbar/broken-link-checker",
+      "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+      "users30": 40,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check links from a website crawl, URL list, or sitemap at $0.001 per link. Receive HTTP status, redirect chains, response timing, source pages, anchor text, and diagnostic classes for SEO quality assu"
+     },
+     {
+      "id": "logiover/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker – Broken Link & Redirect Audit",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk HTTP status code checker and broken link checker. Trace redirect chains, find 404s, export to CSV/JSON. No browser, no login."
+     },
+     {
+      "id": "parseforge/broken-link-checker",
+      "title": "Broken Link Checker",
+      "users30": 3,
+      "rating": 2.7479263596407746,
+      "reviews": 3,
+      "description": "Check a list of URLs for broken links, redirects, and slow pages. Returns status codes, response times, and error details for each URL."
+     },
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "trakk/ahrefs-seo-scraper",
+      "title": "Ahrefs Scraper — Backlinks, Traffic, Keywords & AI Visibility",
+      "users30": 568,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Ahrefs SEO data for websites, keywords and brands: DR, backlinks, broken links, organic traffic and long history, competitors, Google SERP and AI visibility. Bulk CSV/JSON imports, country/category ra"
+     }
+    ],
+    "http status code checker": [
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "thenetaji/http-request-scraper",
+      "title": "HTTP Request Scraper — Bulk URLs, No Charge For Blocks",
+      "users30": 135,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Send GET, POST, PUT, PATCH, DELETE, HEAD or OPTIONS to any public URL and get back the status, headers, cookies and full body. Runs through managed datacenter and residential proxies behind a real bro"
+     },
+     {
+      "id": "logiover/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker – Broken Link & Redirect Audit",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk HTTP status code checker and broken link checker. Trace redirect chains, find 404s, export to CSV/JSON. No browser, no login."
+     },
+     {
+      "id": "dltik/http-status-checker",
+      "title": "HTTP Status Code Checker - Bulk URLs & Redirect Chains",
+      "users30": 15,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk-check HTTP status codes and full redirect chains for any list of URLs. For each URL: final status, every redirect hop (status + Location), response time, content-type and server. Pure HTTP, reads"
+     },
+     {
+      "id": "jtpalms/url-status-checker",
+      "title": "URL Status Checker: Bulk HTTP Status Code & Redirect Checker",
+      "users30": 22,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk URL status and HTTP status code checker. For each URL: final status, every redirect hop, response time, content type and size, page title, canonical, meta robots, X-Robots-Tag, HSTS, server, and "
+     }
+    ],
+    "redirect chain checker": [
+     {
+      "id": "q_services/redirect-chain-checker",
+      "title": "Redirect Chain Checker",
+      "users30": 8,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check URL redirect chains, final URLs, status codes, loops and too-long redirects in bulk."
+     },
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "khadinakbar/broken-link-checker",
+      "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+      "users30": 40,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check links from a website crawl, URL list, or sitemap at $0.001 per link. Receive HTTP status, redirect chains, response timing, source pages, anchor text, and diagnostic classes for SEO quality assu"
+     },
+     {
+      "id": "memo23/apify-indeed-cheerio-ppr",
+      "title": "Indeed Scraper — Indeed Jobs API, Salaries & Emails (No Login)",
+      "users30": 223,
+      "rating": 4.405346525635122,
+      "reviews": 7,
+      "description": "Indeed scraper & Indeed jobs API — search by keyword or URL with no login. Extract salaries, GPS coordinates, full descriptions, resolved external/ATS apply URLs, employer firmographics (CEO, revenue,"
+     },
+     {
+      "id": "mighty_monk/redirect-chain-checker",
+      "title": "Redirect Chain Checker",
+      "users30": 6,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Analyze HTTP redirect chains for any URL. Returns full redirect path, final URL, status codes, and loop detection. Perfect for SEO audits and affiliate link checks."
+     }
+    ],
+    "Bulk URL Status & Redirect Checker": [
+     {
+      "id": "automation-lab/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker",
+      "users30": 103,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk check URLs, URL lists and sitemaps for HTTP status codes, redirect chains, broken links (404, 5xx, timeouts), canonical tags, robots meta and response times. Up to 10,000 URLs per run, optional p"
+     },
+     {
+      "id": "jtpalms/url-status-checker",
+      "title": "URL Status Checker: Bulk HTTP Status Code & Redirect Checker",
+      "users30": 22,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk URL status and HTTP status code checker. For each URL: final status, every redirect hop, response time, content type and size, page title, canonical, meta robots, X-Robots-Tag, HSTS, server, and "
+     },
+     {
+      "id": "khadinakbar/broken-link-checker",
+      "title": "Broken Link Checker — Find 404s, Dead Links & Redirect Issues",
+      "users30": 40,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Check links from a website crawl, URL list, or sitemap at $0.001 per link. Receive HTTP status, redirect chains, response timing, source pages, anchor text, and diagnostic classes for SEO quality assu"
+     },
+     {
+      "id": "logiover/bulk-url-status-checker",
+      "title": "Bulk URL Status Checker – Broken Link & Redirect Audit",
+      "users30": 17,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk HTTP status code checker and broken link checker. Trace redirect chains, find 404s, export to CSV/JSON. No browser, no login."
+     },
+     {
+      "id": "dltik/http-status-checker",
+      "title": "HTTP Status Code Checker - Bulk URLs & Redirect Chains",
+      "users30": 15,
+      "rating": 0,
+      "reviews": 0,
+      "description": "Bulk-check HTTP status codes and full redirect chains for any list of URLs. For each URL: final status, every redirect hop (status + Location), response time, content-type and server. Pure HTTP, reads"
+     }
+    ]
+   }
+  }
+ }
+}
