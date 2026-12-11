@@ -59,3 +59,15 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  ping:
+    # Tell IndexNow search engines (Bing and partners) the stable pages changed. The key is public by design.
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: IndexNow ping
+        run: |
+          base="https://johnathanksk.github.io/dec-project-actors"
+          key="14d01e98da18513d0093b0d1236dc2b5"
+          body=$(printf '{"host":"johnathanksk.github.io","key":"%s","keyLocation":"%s/%s.txt","urlList":["%s/","%s/hiring-tracker/","%s/remote-hiring/"]}' "$key" "$base" "$key" "$base" "$base" "$base")
+          code=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d "$body")
+          echo "IndexNow response: $code (200 or 202 means accepted)"
