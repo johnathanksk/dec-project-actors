@@ -29,6 +29,8 @@ jobs:
           fi
       - name: Build this week's snapshots
         run: node scripts/snapshot.mjs site history
+      - name: Add the hand-written guides
+        run: cp -r site-static/. site/
       - name: Save history to the data branch
         run: |
           cp -r history /tmp/history
@@ -68,6 +70,9 @@ jobs:
         run: |
           base="https://johnathanksk.github.io/dec-project-actors"
           key="14d01e98da18513d0093b0d1236dc2b5"
-          body=$(printf '{"host":"johnathanksk.github.io","key":"%s","keyLocation":"%s/%s.txt","urlList":["%s/","%s/hiring-tracker/","%s/remote-hiring/"]}' "$key" "$base" "$key" "$base" "$base" "$base")
+          sleep 30
+          urls=$(curl -s "$base/sitemap.xml" | grep -o "<loc>[^<]*" | sed "s/<loc>//" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.stringify(s.trim().split(/\s+/).filter(Boolean).slice(0,10000))))')
+          echo "Submitting $(echo "$urls" | grep -o http | wc -l) URLs"
+          body=$(printf '{"host":"johnathanksk.github.io","key":"%s","keyLocation":"%s/%s.txt","urlList":%s}' "$key" "$base" "$key" "$urls")
           code=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d "$body")
           echo "IndexNow response: $code (200 or 202 means accepted)"

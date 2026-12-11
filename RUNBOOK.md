@@ -112,11 +112,17 @@ The checks alone are not a day's work. After them, do the item for today (UTC we
 - **Monday:** weekly digest day (the weekly task). Refresh `marketing/LAUNCH_KIT.md` with the new snapshot numbers.
 - **Tuesday:** read the newest `ranks/` file. For the Actor with the worst visibility, improve one thing: the first description line, the SEO description, or a README FAQ answer that matches a buyer phrase. One change, logged in `research/LISTINGS.md` with the date.
 - **Wednesday:** product quality. Pick one Actor and add one small, useful improvement buyers in its niche expect (for example a missing filter or output field seen on leaders' listings), with a test run recorded in its COMPLIANCE.md.
-- **Thursday:** data site. Add one new section or page to `scripts/snapshot.mjs` that answers a real search question (for example "which companies hire remote engineers in Europe") using data we already collect. Aggregate counts only.
+- **Thursday:** data site. First, add 5 more companies to `COMPANIES` in `scripts/snapshot.mjs` (verify each board returns jobs; skip crypto, trading and Temasek portfolio companies); each one becomes a new "Is <company> hiring?" page. Then Add one new section or page to `scripts/snapshot.mjs` that answers a real search question (for example "which companies hire remote engineers in Europe") using data we already collect. Aggregate counts only.
 - **Friday:** research. Compare the `leaders` (top 5 per buyer phrase) in this week's and last week's `ranks/` files on the `data` branch, note what changed (titles, first lines, users, reviews), and write one concrete idea into the Work queue.
 - **Saturday and Sunday:** quiet unless something is broken.
 
 Every change goes through a PR and the `ci` check, merged by you unless it is on Johnathan's list.
+
+## First-users deadline (set by Johnathan, 11 Dec 2026)
+
+Johnathan wants first users without asking friends. On **18 Dec 2026** (the daily run that day), read the newest stats file: if every Actor still has `totalUsers` of 1 or less (Johnathan only), open one needs-johnathan issue titled "18 Dec: no external users yet" that says so plainly, lists what was tried (search-traffic pages, guides, IndexNow, Store copy) and their results (pages indexed if known, Store ranks), and says he planned to ask friends at this point. If any Actor has external users, report the count in the digest instead and do not open the issue.
+
+Search-traffic assets: guides in `site-static/guides/` (one per Actor, honest and useful, then the Actor as the no-code option) and one generated page per tracked company in `site/companies/`. Every Monday deploy pings IndexNow with every sitemap URL.
 
 ## How to reach Johnathan
 

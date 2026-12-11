@@ -156,12 +156,28 @@ const COMPANIES = [
 
 async function openRoles() {
     const out = [];
+    const top = (arr, n = 6) => count(arr.map((x) => (x ?? '').trim()).filter(Boolean)).slice(0, n);
     for (const [p, slug, name] of COMPANIES) {
-        let n = null;
-        if (p === 'greenhouse') n = (await polite(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs`))?.jobs?.length ?? null;
-        if (p === 'lever') { const d = await polite(`https://api.lever.co/v0/postings/${slug}?mode=json`); n = Array.isArray(d) ? d.length : null; }
-        if (p === 'ashby') n = (await polite(`https://api.ashbyhq.com/posting-api/job-board/${slug}`))?.jobs?.filter((j) => j.isListed !== false).length ?? null;
-        out.push({ name, slug, provider: p, openRoles: n });
+        let jobs = null;
+        if (p === 'greenhouse') {
+            const d = await polite(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`);
+            jobs = d?.jobs?.map((j) => ({ location: j.location?.name, team: j.departments?.[0]?.name, remote: /remote/i.test(j.location?.name ?? '') })) ?? null;
+        }
+        if (p === 'lever') {
+            const d = await polite(`https://api.lever.co/v0/postings/${slug}?mode=json`);
+            jobs = Array.isArray(d) ? d.map((j) => ({ location: j.categories?.location, team: j.categories?.department ?? j.categories?.team, remote: j.workplaceType === 'remote' || /remote/i.test(j.categories?.location ?? '') })) : null;
+        }
+        if (p === 'ashby') {
+            const d = await polite(`https://api.ashbyhq.com/posting-api/job-board/${slug}`);
+            jobs = d?.jobs?.filter((j) => j.isListed !== false).map((j) => ({ location: j.location, team: j.department, remote: !!j.isRemote || /remote/i.test(j.location ?? '') })) ?? null;
+        }
+        out.push({
+            name, slug, provider: p,
+            openRoles: jobs ? jobs.length : null,
+            remoteRoles: jobs ? jobs.filter((j) => j.remote).length : null,
+            topLocations: jobs ? top(jobs.map((j) => j.location)) : [],
+            topTeams: jobs ? top(jobs.map((j) => j.team)) : [],
+        });
     }
     return out;
 }
@@ -191,7 +207,7 @@ ${movers.length ? `## Biggest moves since last week\n\n${movers.map(([r, d]) => 
 
 | Company | Open roles | Change vs last week | Board |
 |---|---|---|---|
-${live.map((r) => `| ${r.name} | ${r.openRoles} | ${delta(r)} | ${r.provider} |`).join('\n')}
+${live.map((r) => `| [${r.name}](../companies/${r.slug}.html) | ${r.openRoles} | ${delta(r)} | ${r.provider} |`).join('\n')}
 
 ## Track any company yourself
 
@@ -242,6 +258,11 @@ Free weekly snapshots built from public job boards. Aggregate counts only, no pe
 
 - [Remote hiring snapshot, ${week}](remote-hiring/${week}.html): ${remote.length} remote jobs posted this week, top skills, companies, regions and salaries.
 - [Startup hiring tracker, ${week}](hiring-tracker/${week}.html): open roles at ${roles.filter((r) => r.openRoles !== null).length} well-known tech companies, week over week.
+
+## Explore
+
+- [Which tech companies are hiring?](companies/): one page per company with locations, teams, remote share and weekly trend.
+- [Guides](guides/): how to get public job-board, remote job, Shopify, URL and app store data.
 
 ## Archive
 
@@ -312,3 +333,68 @@ writeFileSync(join(siteDir, 'indexnow-urls.json'), JSON.stringify([
     `${SITE}/`, `${SITE}/hiring-tracker/`, `${SITE}/remote-hiring/`,
     `${SITE}/hiring-tracker/${week}.html`, `${SITE}/remote-hiring/${week}.html`,
 ]));
+
+// ---------- Per-company pages: "is <company> hiring" answered with real weekly data ----------
+mkdirSync(join(siteDir, 'companies'), { recursive: true });
+const boardName = { greenhouse: 'Greenhouse', lever: 'Lever', ashby: 'Ashby' };
+const companyRows = roles.filter((r) => r.openRoles !== null).sort((a, b) => b.openRoles - a.openRoles);
+for (const r of companyRows) {
+    const past = Object.keys(history).sort().map((w) => [w, (history[w].find((x) => x.slug === r.slug) ?? {}).openRoles]).filter(([, n]) => typeof n === 'number');
+    const prevN = past.length > 1 ? past.at(-2)[1] : null;
+    const change = prevN === null ? 'First week tracked; change appears next week.' : r.openRoles === prevN ? 'No change from last week.' : `${r.openRoles > prevN ? 'Up' : 'Down'} ${Math.abs(r.openRoles - prevN)} from last week (${prevN}).`;
+    const remotePct = r.openRoles ? Math.round((100 * (r.remoteRoles ?? 0)) / r.openRoles) : 0;
+    const t = (rows, head) => rows.length ? `| ${head} | Open roles |\n|---|---|\n` + rows.map(([k, v]) => `| ${k.replace(/\|/g, '/')} | ${v} |`).join('\n') : '_Not published on this board._';
+    const ld = datasetLd(`${r.name} open roles, ${week}`, `Weekly count of open roles at ${r.name} from its public ${boardName[r.provider]} job board, with locations, teams and remote share.`, `companies/${r.slug}.html`, `open-roles-${week}.json`);
+    writeFileSync(join(siteDir, 'companies', `${r.slug}.md`), `---
+title: "Is ${r.name} hiring? ${r.openRoles} open roles this week"
+description: "${r.name} has ${r.openRoles} open roles on its ${boardName[r.provider]} job board this week (${week}): top locations, teams and remote share, updated every Monday."
+---
+
+${ld}
+# Is ${r.name} hiring? ${r.openRoles} open roles this week
+
+**${r.openRoles} open roles** on ${r.name}'s public ${boardName[r.provider]} job board, counted on ${new Date().toISOString().slice(0, 10)}. ${change}
+
+**Remote:** ${r.remoteRoles ?? 0} of ${r.openRoles} roles (${remotePct}%) mention remote work.
+
+## Where the roles are
+
+${t(r.topLocations, 'Location')}
+
+## Which teams are hiring
+
+${t(r.topTeams, 'Team')}
+
+## Week by week
+
+| Week | Open roles |
+|---|---|
+${past.map(([w, n]) => `| ${w} | ${n} |`).join('\n')}
+
+## Get ${r.name}'s new jobs automatically
+
+The [Career Site Jobs Scraper](${STORE}/career-site-jobs) returns every ${r.name} job as a clean record (title, team, location, link) and can send only the new ones each day. Use \`${r.provider}:${r.slug}\` as the input. About US$1 per 1,000 jobs.
+
+[All companies](./) · [Startup hiring tracker](../hiring-tracker/) · [Remote hiring snapshot](../remote-hiring/)
+`);
+}
+writeFileSync(join(siteDir, 'companies', 'index.md'), `---
+title: "Which tech companies are hiring? Open roles at ${companyRows.length} companies"
+description: "Open roles this week at ${companyRows.length} well-known tech companies, each with its own page: locations, teams, remote share and weekly trend."
+---
+
+# Which tech companies are hiring?
+
+Open roles this week (${week}) at ${companyRows.length} companies, from their public job boards. Click a company for locations, teams, remote share and its weekly trend.
+
+| Company | Open roles | Remote |
+|---|---|---|
+${companyRows.map((r) => `| [${r.name}](${r.slug}.html) | ${r.openRoles} | ${r.openRoles ? Math.round((100 * (r.remoteRoles ?? 0)) / r.openRoles) : 0}% |`).join('\n')}
+
+[Home](../)
+`);
+writeFileSync(join(siteDir, 'indexnow-urls.json'), JSON.stringify([
+    `${SITE}/`, `${SITE}/hiring-tracker/`, `${SITE}/remote-hiring/`, `${SITE}/companies/`,
+    ...companyRows.map((r) => `${SITE}/companies/${r.slug}.html`),
+]));
+console.log(`wrote ${companyRows.length} company pages`);
