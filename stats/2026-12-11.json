@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-11T11:48:44.565Z",
+  "actors": {
+    "app-listing-details": {
+      "deployed": true,
+      "isPublic": true,
+      "totalUsers": 1,
+      "users7Days": 0,
+      "users30Days": 0,
+      "users90Days": 0,
+      "totalRuns": 5,
+      "runsLast24h": 1,
+      "runsLast24hByStatus": {
+        "SUCCEEDED": 1
+      },
+      "ownRunsNote": "Runs listed are runs visible to the owner account, including health checks.",
+      "reviewRating": 0,
+      "reviewCount": 0
+    },
+    "career-site-jobs": {
+      "deployed": true,
+      "isPublic": true,
+      "totalUsers": 1,
+      "users7Days": 0,
+      "users30Days": 0,
+      "users90Days": 0,
+      "totalRuns": 5,
+      "runsLast24h": 1,
+      "runsLast24hByStatus": {
+        "SUCCEEDED": 1
+      },
+      "ownRunsNote": "Runs listed are runs visible to the owner account, including health checks.",
+      "reviewRating": 0,
+      "reviewCount": 0
+    },
+    "remote-jobs": {
+      "deployed": true,
+      "isPublic": true,
+      "totalUsers": 1,
+      "users7Days": 0,
+      "users30Days": 0,
+      "users90Days": 0,
+      "totalRuns": 5,
+      "runsLast24h": 1,
+      "runsLast24hByStatus": {
+        "SUCCEEDED": 1
+      },
+      "ownRunsNote": "Runs listed are runs visible to the owner account, including health checks.",
+      "reviewRating": 0,
+      "reviewCount": 0
+    },
+    "shopify-products": {
+      "deployed": true,
+      "isPublic": true,
+      "totalUsers": 1,
+      "users7Days": 0,
+      "users30Days": 0,
+      "users90Days": 0,
+      "totalRuns": 5,
+      "runsLast24h": 1,
+      "runsLast24hByStatus": {
+        "SUCCEEDED": 1
+      },
+      "ownRunsNote": "Runs listed are runs visible to the owner account, including health checks.",
+      "reviewRating": 0,
+      "reviewCount": 0
+    },
+    "url-status-checker": {
+      "deployed": true,
+      "isPublic": true,
+      "totalUsers": 1,
+      "users7Days": 0,
+      "users30Days": 0,
+      "users90Days": 0,
+      "totalRuns": 5,
+      "runsLast24h": 1,
+      "runsLast24hByStatus": {
+        "SUCCEEDED": 1
+      },
+      "ownRunsNote": "Runs listed are runs visible to the owner account, including health checks.",
+      "reviewRating": 0,
+      "reviewCount": 0
+    }
+  },
+  "accountUsageUsd": 0.1661882119332597,
+  "earningsNote": "Developer earnings are not available from this API call. Read them in Apify Console > Development > Insights, or add them when an endpoint is confirmed."
+}
