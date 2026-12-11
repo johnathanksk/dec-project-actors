@@ -4,43 +4,43 @@
    "name": "Airbnb",
    "slug": "airbnb",
    "provider": "greenhouse",
-   "openRoles": 177
+   "openRoles": 178
   },
   {
    "name": "Stripe",
    "slug": "stripe",
    "provider": "greenhouse",
-   "openRoles": 727
+   "openRoles": 731
   },
   {
    "name": "Discord",
    "slug": "discord",
    "provider": "greenhouse",
-   "openRoles": 30
+   "openRoles": 28
   },
   {
    "name": "Figma",
    "slug": "figma",
    "provider": "greenhouse",
-   "openRoles": 150
+   "openRoles": 147
   },
   {
    "name": "Dropbox",
    "slug": "dropbox",
    "provider": "greenhouse",
-   "openRoles": 98
+   "openRoles": 93
   },
   {
    "name": "Reddit",
    "slug": "reddit",
    "provider": "greenhouse",
-   "openRoles": 177
+   "openRoles": 181
   },
   {
    "name": "Pinterest",
    "slug": "pinterest",
    "provider": "greenhouse",
-   "openRoles": 131
+   "openRoles": 130
   },
   {
    "name": "Duolingo",
@@ -52,13 +52,13 @@
    "name": "GitLab",
    "slug": "gitlab",
    "provider": "greenhouse",
-   "openRoles": 231
+   "openRoles": 228
   },
   {
    "name": "Databricks",
    "slug": "databricks",
    "provider": "greenhouse",
-   "openRoles": 810
+   "openRoles": 803
   },
   {
    "name": "Cloudflare",
@@ -76,13 +76,13 @@
    "name": "Lyft",
    "slug": "lyft",
    "provider": "greenhouse",
-   "openRoles": 143
+   "openRoles": 145
   },
   {
    "name": "Instacart",
    "slug": "instacart",
    "provider": "greenhouse",
-   "openRoles": 111
+   "openRoles": 109
   },
   {
    "name": "Asana",
@@ -100,19 +100,19 @@
    "name": "Anthropic",
    "slug": "anthropic",
    "provider": "greenhouse",
-   "openRoles": 708
+   "openRoles": 714
   },
   {
    "name": "Brex",
    "slug": "brex",
    "provider": "greenhouse",
-   "openRoles": 278
+   "openRoles": 285
   },
   {
    "name": "Gusto",
    "slug": "gusto",
    "provider": "greenhouse",
-   "openRoles": 84
+   "openRoles": 85
   },
   {
    "name": "Vercel",
@@ -148,7 +148,7 @@
    "name": "Ramp",
    "slug": "ramp",
    "provider": "ashby",
-   "openRoles": 184
+   "openRoles": 185
   },
   {
    "name": "OpenAI",
@@ -196,7 +196,7 @@
    "name": "ClickHouse",
    "slug": "clickhouse",
    "provider": "ashby",
-   "openRoles": 211
+   "openRoles": 213
   }
  ]
 }
