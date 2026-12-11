@@ -35,3 +35,5 @@ Future items created by GitHub Actions on Claude's behalf (the five Apify Actors
 | 2026-12-10 | research/LISTINGS.md | file |
 | 2026-12-10 | marketing/LAUNCH_KIT.md | file |
 | 2026-12-11 | scripts/ranks.mjs | file |
+| 2026-12-11 | site-static/guides/ (5 guides and an index) | files |
+| 2026-12-11 | Generated company pages on the data site | website pages |
