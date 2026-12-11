@@ -4,199 +4,1896 @@
    "name": "Airbnb",
    "slug": "airbnb",
    "provider": "greenhouse",
-   "openRoles": 178
+   "openRoles": 178,
+   "remoteRoles": 18,
+   "topLocations": [
+    [
+     "United States",
+     38
+    ],
+    [
+     "San Francisco, CA",
+     14
+    ],
+    [
+     "Paris, France",
+     12
+    ],
+    [
+     "San Francisco, United States",
+     9
+    ],
+    [
+     "Remote - USA",
+     8
+    ],
+    [
+     "London, United Kingdom",
+     8
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     49
+    ],
+    [
+     "Geos",
+     25
+    ],
+    [
+     "Business Operations",
+     20
+    ],
+    [
+     "CS",
+     19
+    ],
+    [
+     "Public Policy & Communications",
+     11
+    ],
+    [
+     "Intern",
+     9
+    ]
+   ]
   },
   {
    "name": "Stripe",
    "slug": "stripe",
    "provider": "greenhouse",
-   "openRoles": 731
+   "openRoles": 731,
+   "remoteRoles": 115,
+   "topLocations": [
+    [
+     "Dublin",
+     62
+    ],
+    [
+     "Singapore",
+     51
+    ],
+    [
+     "London",
+     31
+    ],
+    [
+     "Bengaluru",
+     31
+    ],
+    [
+     "Toronto",
+     20
+    ],
+    [
+     "N/A",
+     20
+    ]
+   ],
+   "topTeams": [
+    [
+     "1185 Account Executives (EMEA)",
+     41
+    ],
+    [
+     "1195 Account Executives (APAC)",
+     25
+    ],
+    [
+     "5112 General University",
+     25
+    ],
+    [
+     "1340 Customer Success Management",
+     16
+    ],
+    [
+     "8811 Product Design",
+     16
+    ],
+    [
+     "1642 Product Sales - MaaS",
+     14
+    ]
+   ]
   },
   {
    "name": "Discord",
    "slug": "discord",
    "provider": "greenhouse",
-   "openRoles": 28
+   "openRoles": 28,
+   "remoteRoles": 5,
+   "topLocations": [
+    [
+     "San Francisco Bay Area",
+     15
+    ],
+    [
+     "San Francisco Bay Area or Remote (U.S.)",
+     2
+    ],
+    [
+     "Los Angeles Metropolitan Area or New York City Metropolitan Area",
+     1
+    ],
+    [
+     "San Francisco Bay Area, Los Angeles",
+     1
+    ],
+    [
+     "Australia",
+     1
+    ],
+    [
+     "San Francisco Bay Area, New York, Washington, D.C.",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Trust & Safety",
+     4
+    ],
+    [
+     "Advertising Solutions",
+     3
+    ],
+    [
+     "Product Design",
+     3
+    ],
+    [
+     "Developers",
+     3
+    ],
+    [
+     "Legal",
+     2
+    ],
+    [
+     "Data Science & Engineering",
+     2
+    ]
+   ]
   },
   {
    "name": "Figma",
    "slug": "figma",
    "provider": "greenhouse",
-   "openRoles": 147
+   "openRoles": 147,
+   "remoteRoles": 0,
+   "topLocations": [
+    [
+     "San Francisco, CA • New York, NY • United States",
+     76
+    ],
+    [
+     "London, England",
+     17
+    ],
+    [
+     "San Francisco, CA • New York, NY",
+     9
+    ],
+    [
+     "Berlin, Germany",
+     7
+    ],
+    [
+     "São Paulo, Brazil",
+     5
+    ],
+    [
+     "Seoul, South Korea",
+     5
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     47
+    ],
+    [
+     "Engineering",
+     28
+    ],
+    [
+     "Marketing",
+     12
+    ],
+    [
+     "Figma Weave",
+     11
+    ],
+    [
+     "Design",
+     11
+    ],
+    [
+     "Customer Operations and Support",
+     8
+    ]
+   ]
   },
   {
    "name": "Dropbox",
    "slug": "dropbox",
    "provider": "greenhouse",
-   "openRoles": 93
+   "openRoles": 93,
+   "remoteRoles": 93,
+   "topLocations": [
+    [
+     "Remote - US: Select locations",
+     30
+    ],
+    [
+     "Remote - Canada: Select locations",
+     30
+    ],
+    [
+     "Remote - Mexico",
+     11
+    ],
+    [
+     "Remote - US: All locations",
+     8
+    ],
+    [
+     "Remote - US: San Francisco, CA",
+     3
+    ],
+    [
+     "Remote - Ireland",
+     3
+    ]
+   ],
+   "topTeams": [
+    [
+     "CorpEng (Sub Team)",
+     16
+    ],
+    [
+     "Security (Sub Team)",
+     10
+    ],
+    [
+     "Accounting (Sub Team)",
+     7
+    ],
+    [
+     "Agent Cloud (Sub Team)",
+     6
+    ],
+    [
+     "EPD",
+     5
+    ],
+    [
+     "Design Portfolio (Sub Team)",
+     4
+    ]
+   ]
   },
   {
    "name": "Reddit",
    "slug": "reddit",
    "provider": "greenhouse",
-   "openRoles": 181
+   "openRoles": 181,
+   "remoteRoles": 113,
+   "topLocations": [
+    [
+     "Remote - United States",
+     95
+    ],
+    [
+     "New York City, NY",
+     20
+    ],
+    [
+     "San Francisco, CA",
+     13
+    ],
+    [
+     "London, United Kingdom",
+     8
+    ],
+    [
+     "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+     8
+    ],
+    [
+     "Remote - United Kingdom",
+     5
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     66
+    ],
+    [
+     "Ads Product & Engineering",
+     30
+    ],
+    [
+     "Infrastructure",
+     14
+    ],
+    [
+     "Consumer Engineering",
+     13
+    ],
+    [
+     "Data Science",
+     11
+    ],
+    [
+     "ML & Search",
+     10
+    ]
+   ]
   },
   {
    "name": "Pinterest",
    "slug": "pinterest",
    "provider": "greenhouse",
-   "openRoles": 130
+   "openRoles": 130,
+   "remoteRoles": 63,
+   "topLocations": [
+    [
+     "San Francisco, CA, US; Remote, US",
+     39
+    ],
+    [
+     "Toronto, ON, CA",
+     10
+    ],
+    [
+     "Singapore, SG",
+     7
+    ],
+    [
+     "Dublin, IE",
+     5
+    ],
+    [
+     "San Francisco, CA, US; Palo Alto, CA, US",
+     5
+    ],
+    [
+     "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US",
+     5
+    ]
+   ],
+   "topTeams": [
+    [
+     "EPD Ads and Ads Product",
+     19
+    ],
+    [
+     "Consumer Engineering",
+     18
+    ],
+    [
+     "Data Engineering",
+     13
+    ],
+    [
+     "North America Enterprise Sales",
+     9
+    ],
+    [
+     "University Engineering",
+     9
+    ],
+    [
+     "Oversight Engineering",
+     8
+    ]
+   ]
   },
   {
    "name": "Duolingo",
    "slug": "duolingo",
    "provider": "greenhouse",
-   "openRoles": 62
+   "openRoles": 62,
+   "remoteRoles": 1,
+   "topLocations": [
+    [
+     "New York, NY; Pittsburgh, PA",
+     28
+    ],
+    [
+     "New York, NY",
+     10
+    ],
+    [
+     "Pittsburgh, PA",
+     10
+    ],
+    [
+     "Beijing, China",
+     7
+    ],
+    [
+     "Tokyo, Japan",
+     2
+    ],
+    [
+     "Bangalore, India",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Software Engineering",
+     14
+    ],
+    [
+     "Product Management",
+     8
+    ],
+    [
+     "Marketing and Communications",
+     7
+    ],
+    [
+     "University",
+     6
+    ],
+    [
+     "Learning Experience",
+     4
+    ],
+    [
+     "Product Design",
+     4
+    ]
+   ]
   },
   {
    "name": "GitLab",
    "slug": "gitlab",
    "provider": "greenhouse",
-   "openRoles": 228
+   "openRoles": 228,
+   "remoteRoles": 218,
+   "topLocations": [
+    [
+     "Remote, United States",
+     73
+    ],
+    [
+     "Remote, Canada; Remote, United States",
+     23
+    ],
+    [
+     "Remote, United Kingdom",
+     19
+    ],
+    [
+     "Remote, Canada",
+     11
+    ],
+    [
+     "Bangalore, India",
+     10
+    ],
+    [
+     "Remote, Poland",
+     7
+    ]
+   ],
+   "topTeams": [
+    [
+     "SA",
+     21
+    ],
+    [
+     "Talent Acquisition",
+     18
+    ],
+    [
+     "AMER - Enterprise",
+     15
+    ],
+    [
+     "Consulting Delivery",
+     14
+    ],
+    [
+     "Platforms Engineering",
+     10
+    ],
+    [
+     "Customer Success",
+     10
+    ]
+   ]
   },
   {
    "name": "Databricks",
    "slug": "databricks",
    "provider": "greenhouse",
-   "openRoles": 803
+   "openRoles": 803,
+   "remoteRoles": 83,
+   "topLocations": [
+    [
+     "United States",
+     73
+    ],
+    [
+     "San Francisco, California",
+     46
+    ],
+    [
+     "London, United Kingdom",
+     45
+    ],
+    [
+     "Mountain View, California",
+     34
+    ],
+    [
+     "Tokyo, Japan",
+     31
+    ],
+    [
+     "Singapore",
+     31
+    ]
+   ],
+   "topTeams": [
+    [
+     "Field Engineering - Other",
+     103
+    ],
+    [
+     "Professional Services Operations",
+     93
+    ],
+    [
+     "Enterprise Sales",
+     91
+    ],
+    [
+     "Engineering - Pipeline",
+     88
+    ],
+    [
+     "Field Engineering - FE Direct Enterprise",
+     31
+    ],
+    [
+     "Product",
+     30
+    ]
+   ]
   },
   {
    "name": "Cloudflare",
    "slug": "cloudflare",
    "provider": "greenhouse",
-   "openRoles": 551
+   "openRoles": 551,
+   "remoteRoles": 2,
+   "topLocations": [
+    [
+     "Hybrid",
+     404
+    ],
+    [
+     "Distributed",
+     76
+    ],
+    [
+     "In-Office",
+     60
+    ],
+    [
+     "Distributed; Hybrid",
+     5
+    ],
+    [
+     "Hybrid; In-Office",
+     3
+    ],
+    [
+     "Remote Mexico",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Field Sales",
+     84
+    ],
+    [
+     "Solution Engineering",
+     80
+    ],
+    [
+     "Engineering",
+     69
+    ],
+    [
+     "Mid Market",
+     44
+    ],
+    [
+     "Emerging Technology and Incubation",
+     35
+    ],
+    [
+     "Developer Relations",
+     30
+    ]
+   ]
   },
   {
    "name": "Twitch",
    "slug": "twitch",
    "provider": "greenhouse",
-   "openRoles": 50
+   "openRoles": 50,
+   "remoteRoles": 0,
+   "topLocations": [
+    [
+     "San Francisco, CA",
+     22
+    ],
+    [
+     "Seattle, WA",
+     13
+    ],
+    [
+     "New York City",
+     6
+    ],
+    [
+     "Irvine, CA",
+     6
+    ],
+    [
+     "Los Angeles, CA",
+     3
+    ]
+   ],
+   "topTeams": [
+    [
+     "Community Growth",
+     16
+    ],
+    [
+     "Marketing",
+     15
+    ],
+    [
+     "Platforms & Services",
+     4
+    ],
+    [
+     "Customer Trust",
+     3
+    ],
+    [
+     "Finance",
+     3
+    ],
+    [
+     "Partnerships",
+     3
+    ]
+   ]
   },
   {
    "name": "Lyft",
    "slug": "lyft",
    "provider": "greenhouse",
-   "openRoles": 145
+   "openRoles": 145,
+   "remoteRoles": 0,
+   "topLocations": [
+    [
+     "Toronto, Canada",
+     47
+    ],
+    [
+     "San Francisco, CA",
+     27
+    ],
+    [
+     "Nashville, TN",
+     22
+    ],
+    [
+     "New York, NY",
+     12
+    ],
+    [
+     "Montreal, Canada",
+     12
+    ],
+    [
+     "Longueuil, Canada",
+     6
+    ]
+   ],
+   "topTeams": [
+    [
+     "Early Talent",
+     17
+    ],
+    [
+     "AV & Fleet Operations",
+     12
+    ],
+    [
+     "Global Growth Tech",
+     8
+    ],
+    [
+     "Lyft Business",
+     7
+    ],
+    [
+     "Growth",
+     6
+    ],
+    [
+     "Legal",
+     6
+    ]
+   ]
   },
   {
    "name": "Instacart",
    "slug": "instacart",
    "provider": "greenhouse",
-   "openRoles": 109
+   "openRoles": 109,
+   "remoteRoles": 107,
+   "topLocations": [
+    [
+     "United States - Remote",
+     61
+    ],
+    [
+     "Canada - Remote (ON, AB, BC, or NS Only)",
+     45
+    ],
+    [
+     "Boston, MA",
+     1
+    ],
+    [
+     "Chicago, IL",
+     1
+    ],
+    [
+     "(Canada - Remote (ON, AB, BC, or NS Only))",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Ad Sales",
+     16
+    ],
+    [
+     "Software Engineering",
+     16
+    ],
+    [
+     "Retail Business Development",
+     13
+    ],
+    [
+     "Product Management",
+     8
+    ],
+    [
+     "Marketing",
+     7
+    ],
+    [
+     "Legal",
+     6
+    ]
+   ]
   },
   {
    "name": "Asana",
    "slug": "asana",
    "provider": "greenhouse",
-   "openRoles": 116
+   "openRoles": 116,
+   "remoteRoles": 3,
+   "topLocations": [
+    [
+     "Vancouver, BC",
+     27
+    ],
+    [
+     "Warsaw",
+     25
+    ],
+    [
+     "San Francisco",
+     22
+    ],
+    [
+     "Chicago",
+     12
+    ],
+    [
+     "Reykjavík",
+     6
+    ],
+    [
+     "New York City",
+     6
+    ]
+   ],
+   "topTeams": [
+    [
+     "Product Engineering",
+     15
+    ],
+    [
+     "Foundations Engineering",
+     9
+    ],
+    [
+     "Product Management",
+     9
+    ],
+    [
+     "Professional Services & Paid Support",
+     8
+    ],
+    [
+     "Product Design",
+     8
+    ],
+    [
+     "People Operations",
+     6
+    ]
+   ]
   },
   {
    "name": "Airtable",
    "slug": "airtable",
    "provider": "greenhouse",
-   "openRoles": 11
+   "openRoles": 11,
+   "remoteRoles": 5,
+   "topLocations": [
+    [
+     "Remote - US",
+     5
+    ],
+    [
+     "London, United Kingdom",
+     3
+    ],
+    [
+     "Austin, TX",
+     2
+    ],
+    [
+     "London-UK",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     5
+    ],
+    [
+     "Customer Success & Services",
+     3
+    ],
+    [
+     "Marketing",
+     2
+    ],
+    [
+     "Solutions Consulting",
+     1
+    ]
+   ]
   },
   {
    "name": "Anthropic",
    "slug": "anthropic",
    "provider": "greenhouse",
-   "openRoles": 714
+   "openRoles": 714,
+   "remoteRoles": 62,
+   "topLocations": [
+    [
+     "San Francisco, CA | New York City, NY",
+     177
+    ],
+    [
+     "San Francisco, CA",
+     83
+    ],
+    [
+     "San Francisco, CA | New York City, NY | Seattle, WA",
+     74
+    ],
+    [
+     "London, UK",
+     46
+    ],
+    [
+     "San Francisco, CA | Seattle, WA",
+     23
+    ],
+    [
+     "New York City, NY; San Francisco, CA; Seattle, WA",
+     22
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     148
+    ],
+    [
+     "Applied AI",
+     80
+    ],
+    [
+     "AI Research & Engineering",
+     75
+    ],
+    [
+     "Engineering & Design - Product",
+     58
+    ],
+    [
+     "Security",
+     54
+    ],
+    [
+     "Finance",
+     52
+    ]
+   ]
   },
   {
    "name": "Brex",
    "slug": "brex",
    "provider": "greenhouse",
-   "openRoles": 285
+   "openRoles": 285,
+   "remoteRoles": 0,
+   "topLocations": [
+    [
+     "San Francisco, California, United States",
+     89
+    ],
+    [
+     "New York, New York, United States",
+     82
+    ],
+    [
+     "Seattle, Washington, United States",
+     63
+    ],
+    [
+     "Vancouver, British Columbia, Canada",
+     38
+    ],
+    [
+     "São Paulo, São Paulo, Brazil",
+     12
+    ],
+    [
+     "New York, New York, United States; San Francisco, California, United States; United States",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     93
+    ],
+    [
+     "Engineering",
+     68
+    ],
+    [
+     "People",
+     30
+    ],
+    [
+     "Finance",
+     19
+    ],
+    [
+     "Marketing",
+     18
+    ],
+    [
+     "Design",
+     17
+    ]
+   ]
   },
   {
    "name": "Gusto",
    "slug": "gusto",
    "provider": "greenhouse",
-   "openRoles": 85
+   "openRoles": 85,
+   "remoteRoles": 18,
+   "topLocations": [
+    [
+     "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+     24
+    ],
+    [
+     "San Francisco, CA - Hybrid",
+     21
+    ],
+    [
+     "Atlanta, GA - Remote; Denver, CO - Hybrid",
+     10
+    ],
+    [
+     "Denver, CO - Hybrid",
+     5
+    ],
+    [
+     "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+     5
+    ],
+    [
+     "Denver, CO - Hybrid; New York, NY - Hybrid",
+     4
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     24
+    ],
+    [
+     "Sales",
+     15
+    ],
+    [
+     "Customer Experience",
+     8
+    ],
+    [
+     "People",
+     7
+    ],
+    [
+     "Product Management",
+     7
+    ],
+    [
+     "Legal & Compliance",
+     5
+    ]
+   ]
   },
   {
    "name": "Vercel",
    "slug": "vercel",
    "provider": "greenhouse",
-   "openRoles": 78
+   "openRoles": 78,
+   "remoteRoles": 4,
+   "topLocations": [
+    [
+     "Hybrid - San Francisco",
+     24
+    ],
+    [
+     "Hybrid - San Francisco, New York City, Austin",
+     19
+    ],
+    [
+     "Hybrid - San Francisco, New York City",
+     14
+    ],
+    [
+     "Hybrid - London",
+     5
+    ],
+    [
+     "Hybrid - New York City",
+     5
+    ],
+    [
+     "Hybrid - London, Berlin",
+     4
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     15
+    ],
+    [
+     "Account Executive",
+     13
+    ],
+    [
+     "Marketing",
+     6
+    ],
+    [
+     "Partnerships",
+     5
+    ],
+    [
+     "Professional Services",
+     5
+    ],
+    [
+     "Product",
+     5
+    ]
+   ]
   },
   {
    "name": "Checkr",
    "slug": "checkr",
    "provider": "greenhouse",
-   "openRoles": 36
+   "openRoles": 36,
+   "remoteRoles": 3,
+   "topLocations": [
+    [
+     "San Francisco, California, United States",
+     13
+    ],
+    [
+     "Denver, Colorado, United States; San Francisco, California, United States",
+     13
+    ],
+    [
+     "Denver, Colorado, United States",
+     3
+    ],
+    [
+     "Atlanta, Georgia, United States; Chicago, Illinois, United States; Dallas, Texas, United States",
+     2
+    ],
+    [
+     "Remote, United States",
+     2
+    ],
+    [
+     "Nashville, Tennessee, United States",
+     2
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     8
+    ],
+    [
+     "Finance",
+     5
+    ],
+    [
+     "Sales",
+     4
+    ],
+    [
+     "Product",
+     4
+    ],
+    [
+     "Marketing",
+     4
+    ],
+    [
+     "Operations",
+     3
+    ]
+   ]
   },
   {
    "name": "Flexport",
    "slug": "flexport",
    "provider": "greenhouse",
-   "openRoles": 226
+   "openRoles": 226,
+   "remoteRoles": 7,
+   "topLocations": [
+    [
+     "Amsterdam, Netherlands",
+     23
+    ],
+    [
+     "San Francisco, California, United States",
+     21
+    ],
+    [
+     "Chicago, Illinois, United States",
+     13
+    ],
+    [
+     "Shanghai, China",
+     11
+    ],
+    [
+     "Los Angeles, California, United States",
+     11
+    ],
+    [
+     "New York City, New York, United States",
+     9
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     33
+    ],
+    [
+     "Global Operations",
+     21
+    ],
+    [
+     "Sales, Enterprise",
+     13
+    ],
+    [
+     "Account Management",
+     13
+    ],
+    [
+     "Fulfillment",
+     13
+    ],
+    [
+     "Customs",
+     12
+    ]
+   ]
   },
   {
    "name": "Palantir",
    "slug": "palantir",
    "provider": "lever",
-   "openRoles": 309
+   "openRoles": 309,
+   "remoteRoles": 1,
+   "topLocations": [
+    [
+     "New York, NY",
+     104
+    ],
+    [
+     "Washington, D.C.",
+     71
+    ],
+    [
+     "London, United Kingdom",
+     42
+    ],
+    [
+     "Palo Alto, CA",
+     28
+    ],
+    [
+     "Seattle, WA",
+     11
+    ],
+    [
+     "Denver, CO",
+     9
+    ]
+   ],
+   "topTeams": [
+    [
+     "Dev",
+     94
+    ],
+    [
+     "Delta",
+     54
+    ],
+    [
+     "Echo",
+     25
+    ],
+    [
+     "Legal",
+     21
+    ],
+    [
+     "Information Security",
+     19
+    ],
+    [
+     "Finance",
+     17
+    ]
+   ]
   },
   {
    "name": "Match Group",
    "slug": "matchgroup",
    "provider": "lever",
-   "openRoles": 73
+   "openRoles": 73,
+   "remoteRoles": 0,
+   "topLocations": [
+    [
+     "Los Angeles, California",
+     17
+    ],
+    [
+     "New York, New York",
+     16
+    ],
+    [
+     "Tokyo",
+     10
+    ],
+    [
+     "Seoul, South Korea",
+     5
+    ],
+    [
+     "Palo Alto, California",
+     4
+    ],
+    [
+     "Dallas, Texas",
+     4
+    ]
+   ],
+   "topTeams": [
+    [
+     "Tinder",
+     29
+    ],
+    [
+     "Match Group",
+     17
+    ],
+    [
+     "Hinge",
+     14
+    ],
+    [
+     "Eureka",
+     9
+    ],
+    [
+     "Hyperconnect",
+     2
+    ],
+    [
+     "Match Media",
+     1
+    ]
+   ]
   },
   {
    "name": "Ramp",
    "slug": "ramp",
    "provider": "ashby",
-   "openRoles": 185
+   "openRoles": 185,
+   "remoteRoles": 169,
+   "topLocations": [
+    [
+     "New York, NY (HQ)",
+     137
+    ],
+    [
+     "Remote (US)",
+     22
+    ],
+    [
+     "San Francisco, CA",
+     9
+    ],
+    [
+     "London, UK",
+     9
+    ],
+    [
+     "Toronto, ON",
+     5
+    ],
+    [
+     "Remote (Canada)",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     90
+    ],
+    [
+     "Engineering",
+     38
+    ],
+    [
+     "Marketing",
+     13
+    ],
+    [
+     "People & Talent",
+     12
+    ],
+    [
+     "Design",
+     6
+    ],
+    [
+     "Customer Experience",
+     5
+    ]
+   ]
   },
   {
    "name": "OpenAI",
    "slug": "openai",
    "provider": "ashby",
-   "openRoles": 904
+   "openRoles": 904,
+   "remoteRoles": 662,
+   "topLocations": [
+    [
+     "San Francisco",
+     576
+    ],
+    [
+     "Singapore",
+     46
+    ],
+    [
+     "New York City",
+     43
+    ],
+    [
+     "London, UK",
+     42
+    ],
+    [
+     "Tokyo, Japan",
+     33
+    ],
+    [
+     "US - Remote",
+     25
+    ]
+   ],
+   "topTeams": [
+    [
+     "Go To Market",
+     237
+    ],
+    [
+     "Applied AI",
+     124
+    ],
+    [
+     "Scaling",
+     91
+    ],
+    [
+     "Research",
+     71
+    ],
+    [
+     "User Operations",
+     54
+    ],
+    [
+     "Forward Deployed Engineering",
+     41
+    ]
+   ]
   },
   {
    "name": "Notion",
    "slug": "notion",
    "provider": "ashby",
-   "openRoles": 172
+   "openRoles": 172,
+   "remoteRoles": 105,
+   "topLocations": [
+    [
+     "San Francisco, California",
+     68
+    ],
+    [
+     "Dublin, Ireland",
+     32
+    ],
+    [
+     "Tokyo, Japan",
+     23
+    ],
+    [
+     "New York, New York",
+     21
+    ],
+    [
+     "Singapore",
+     8
+    ],
+    [
+     "Seoul, South Korea",
+     6
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales",
+     69
+    ],
+    [
+     "Outcomes Architect",
+     18
+    ],
+    [
+     "Engineering",
+     17
+    ],
+    [
+     "People",
+     16
+    ],
+    [
+     "Marketing",
+     10
+    ],
+    [
+     "Revenue Operations & Strategy",
+     10
+    ]
+   ]
   },
   {
    "name": "Linear",
    "slug": "linear",
    "provider": "ashby",
-   "openRoles": 31
+   "openRoles": 30,
+   "remoteRoles": 30,
+   "topLocations": [
+    [
+     "North America",
+     15
+    ],
+    [
+     "Europe",
+     8
+    ],
+    [
+     "Singapore",
+     5
+    ],
+    [
+     "London",
+     1
+    ],
+    [
+     "Australia",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "GTM",
+     16
+    ],
+    [
+     "Product",
+     13
+    ],
+    [
+     "Operations",
+     1
+    ]
+   ]
   },
   {
    "name": "Replit",
    "slug": "replit",
    "provider": "ashby",
-   "openRoles": 36
+   "openRoles": 36,
+   "remoteRoles": 36,
+   "topLocations": [
+    [
+     "Foster City, CA",
+     30
+    ],
+    [
+     "Hybrid - Japan",
+     2
+    ],
+    [
+     "Remote - United Kingdom",
+     1
+    ],
+    [
+     "London Office",
+     1
+    ],
+    [
+     "Remote - US",
+     1
+    ],
+    [
+     "Remote",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     19
+    ],
+    [
+     "GTM",
+     5
+    ],
+    [
+     "Corporate Affairs",
+     4
+    ],
+    [
+     "G&A",
+     4
+    ],
+    [
+     "User Operations",
+     2
+    ],
+    [
+     "Brand & Creative",
+     2
+    ]
+   ]
   },
   {
    "name": "Perplexity",
    "slug": "perplexity",
    "provider": "ashby",
-   "openRoles": 146
+   "openRoles": 146,
+   "remoteRoles": 72,
+   "topLocations": [
+    [
+     "San Francisco",
+     115
+    ],
+    [
+     "Belgrade",
+     12
+    ],
+    [
+     "London",
+     10
+    ],
+    [
+     "New York City",
+     8
+    ],
+    [
+     "Remote (United States)",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Search",
+     17
+    ],
+    [
+     "AI Research & Systems",
+     16
+    ],
+    [
+     "Marketing & Communications",
+     14
+    ],
+    [
+     "Platform & Infrastructure",
+     14
+    ],
+    [
+     "Sales",
+     14
+    ],
+    [
+     "AI Products",
+     12
+    ]
+   ]
   },
   {
    "name": "Supabase",
    "slug": "supabase",
    "provider": "ashby",
-   "openRoles": 80
+   "openRoles": 80,
+   "remoteRoles": 79,
+   "topLocations": [
+    [
+     "Remote, Global",
+     44
+    ],
+    [
+     "Remote, AMER",
+     13
+    ],
+    [
+     "Remote, APAC",
+     9
+    ],
+    [
+     "Remote, EMEA",
+     6
+    ],
+    [
+     "Remote, San Francisco, CA, US",
+     2
+    ],
+    [
+     "Remote, Japan",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     35
+    ],
+    [
+     "Support",
+     10
+    ],
+    [
+     "Marketing",
+     8
+    ],
+    [
+     "Operations",
+     7
+    ],
+    [
+     "Product",
+     6
+    ],
+    [
+     "Success",
+     5
+    ]
+   ]
   },
   {
    "name": "PostHog",
    "slug": "posthog",
    "provider": "ashby",
-   "openRoles": 11
+   "openRoles": 11,
+   "remoteRoles": 11,
+   "topLocations": [
+    [
+     "Remote",
+     6
+    ],
+    [
+     "Remote (US)",
+     3
+    ],
+    [
+     "Remote (EMEA)",
+     1
+    ],
+    [
+     "Hybrid (UK)",
+     1
+    ]
+   ],
+   "topTeams": [
+    [
+     "Sales & Customer Success",
+     2
+    ],
+    [
+     "Engineering",
+     2
+    ],
+    [
+     "Finance",
+     2
+    ],
+    [
+     "Marketing",
+     2
+    ],
+    [
+     "Support Engineering",
+     1
+    ],
+    [
+     "People & Ops",
+     1
+    ]
+   ]
   },
   {
    "name": "ClickHouse",
    "slug": "clickhouse",
    "provider": "ashby",
-   "openRoles": 213
+   "openRoles": 213,
+   "remoteRoles": 187,
+   "topLocations": [
+    [
+     "United States",
+     63
+    ],
+    [
+     "Germany",
+     17
+    ],
+    [
+     "Singapore",
+     17
+    ],
+    [
+     "The Netherlands",
+     12
+    ],
+    [
+     "Canada",
+     10
+    ],
+    [
+     "EMEA",
+     10
+    ]
+   ],
+   "topTeams": [
+    [
+     "Engineering",
+     104
+    ],
+    [
+     "Go-To-Market",
+     40
+    ],
+    [
+     "Support Services",
+     23
+    ],
+    [
+     "Product",
+     17
+    ],
+    [
+     "Marketing",
+     12
+    ],
+    [
+     "Security",
+     6
+    ]
+   ]
   }
  ]
 }
