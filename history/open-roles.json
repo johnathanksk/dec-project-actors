@@ -4,43 +4,43 @@
    "name": "Airbnb",
    "slug": "airbnb",
    "provider": "greenhouse",
-   "openRoles": 185
+   "openRoles": 177
   },
   {
    "name": "Stripe",
    "slug": "stripe",
    "provider": "greenhouse",
-   "openRoles": 737
+   "openRoles": 727
   },
   {
    "name": "Discord",
    "slug": "discord",
    "provider": "greenhouse",
-   "openRoles": 29
+   "openRoles": 30
   },
   {
    "name": "Figma",
    "slug": "figma",
    "provider": "greenhouse",
-   "openRoles": 147
+   "openRoles": 150
   },
   {
    "name": "Dropbox",
    "slug": "dropbox",
    "provider": "greenhouse",
-   "openRoles": 85
+   "openRoles": 98
   },
   {
    "name": "Reddit",
    "slug": "reddit",
    "provider": "greenhouse",
-   "openRoles": 172
+   "openRoles": 177
   },
   {
    "name": "Pinterest",
    "slug": "pinterest",
    "provider": "greenhouse",
-   "openRoles": 137
+   "openRoles": 131
   },
   {
    "name": "Duolingo",
@@ -52,19 +52,19 @@
    "name": "GitLab",
    "slug": "gitlab",
    "provider": "greenhouse",
-   "openRoles": 236
+   "openRoles": 231
   },
   {
    "name": "Databricks",
    "slug": "databricks",
    "provider": "greenhouse",
-   "openRoles": 820
+   "openRoles": 810
   },
   {
    "name": "Cloudflare",
    "slug": "cloudflare",
    "provider": "greenhouse",
-   "openRoles": 542
+   "openRoles": 551
   },
   {
    "name": "Twitch",
@@ -76,61 +76,61 @@
    "name": "Lyft",
    "slug": "lyft",
    "provider": "greenhouse",
-   "openRoles": 139
+   "openRoles": 143
   },
   {
    "name": "Instacart",
    "slug": "instacart",
    "provider": "greenhouse",
-   "openRoles": 106
+   "openRoles": 111
   },
   {
    "name": "Asana",
    "slug": "asana",
    "provider": "greenhouse",
-   "openRoles": 106
+   "openRoles": 116
   },
   {
    "name": "Airtable",
    "slug": "airtable",
    "provider": "greenhouse",
-   "openRoles": 9
+   "openRoles": 11
   },
   {
    "name": "Anthropic",
    "slug": "anthropic",
    "provider": "greenhouse",
-   "openRoles": 681
+   "openRoles": 708
   },
   {
    "name": "Brex",
    "slug": "brex",
    "provider": "greenhouse",
-   "openRoles": 264
+   "openRoles": 278
   },
   {
    "name": "Gusto",
    "slug": "gusto",
    "provider": "greenhouse",
-   "openRoles": 80
+   "openRoles": 84
   },
   {
    "name": "Vercel",
    "slug": "vercel",
    "provider": "greenhouse",
-   "openRoles": 81
+   "openRoles": 78
   },
   {
    "name": "Checkr",
    "slug": "checkr",
    "provider": "greenhouse",
-   "openRoles": 35
+   "openRoles": 36
   },
   {
    "name": "Flexport",
    "slug": "flexport",
    "provider": "greenhouse",
-   "openRoles": 221
+   "openRoles": 226
   },
   {
    "name": "Palantir",
@@ -142,19 +142,19 @@
    "name": "Match Group",
    "slug": "matchgroup",
    "provider": "lever",
-   "openRoles": 74
+   "openRoles": 73
   },
   {
    "name": "Ramp",
    "slug": "ramp",
    "provider": "ashby",
-   "openRoles": 187
+   "openRoles": 184
   },
   {
    "name": "OpenAI",
    "slug": "openai",
    "provider": "ashby",
-   "openRoles": 883
+   "openRoles": 904
   },
   {
    "name": "Notion",
@@ -172,7 +172,7 @@
    "name": "Replit",
    "slug": "replit",
    "provider": "ashby",
-   "openRoles": 37
+   "openRoles": 36
   },
   {
    "name": "Perplexity",
@@ -184,7 +184,7 @@
    "name": "Supabase",
    "slug": "supabase",
    "provider": "ashby",
-   "openRoles": 79
+   "openRoles": 80
   },
   {
    "name": "PostHog",
@@ -196,7 +196,7 @@
    "name": "ClickHouse",
    "slug": "clickhouse",
    "provider": "ashby",
-   "openRoles": 210
+   "openRoles": 211
   }
  ]
 }
