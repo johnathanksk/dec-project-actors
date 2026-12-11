@@ -99,11 +99,24 @@ Voice for all Store copy (set by Johnathan): calm, confident, a little playful, 
 
 Store search hides new low-usage Actors in crowded categories until they have real usage, so the first users must come from outside search. Work these in order every week and record results in the digest:
 
-1. **Track visibility:** weekly, the rank of each Actor for its `buyerPhrases` and for its exact title. The first appearance in the top 100 is the signal that Apify has started showing it.
+1. **Track visibility:** `stats.yml` saves ranks daily to `ranks/<date>.json` on the `data` branch (the cloud environment cannot reach api.apify.com, so read ranks from there), the rank of each Actor for its `buyerPhrases` and for its exact title. The first appearance in the top 100 is the signal that Apify has started showing it.
 2. **Owned channels that bring users in:** the weekly data site (live), the public GitHub repo with topics, and the Run on Apify links. Add one new data page per month if a clear search question exists (for example "companies hiring remote engineers in Europe").
 3. **Johnathan's channels, highest leverage but his choice:** refresh `marketing/LAUNCH_KIT.md` every Monday with that week's numbers. Never create accounts or post on his behalf (platform terms and CAPTCHAs make bot accounts a ban risk). each weekly digest includes one ready-to-post item (a dev.to post, a short LinkedIn or X post, or an answer to a real public question) built on that week's data, with the exact link to use. Never post for him.
 4. **Copy experiments:** change one thing per Actor at most every 2 weeks (title wording, first description line, SEO fields), log the change and date in `research/LISTINGS.md`, and compare ranks and users two weeks later. Keep titles 3 to 5 words with "Scraper" or "API", put the price in the first description line, keep SEO titles to 60 characters and SEO descriptions to 160.
 5. **Product edges that win reviews:** fix every failed run the same day, answer every Store issue within 2 days, and add small features users ask for. Never fake, buy or trade reviews.
+
+## Daily growth rotation (do one per run, after the checks)
+
+The checks alone are not a day's work. After them, do the item for today (UTC weekday) unless something is broken:
+
+- **Monday:** weekly digest day (the weekly task). Refresh `marketing/LAUNCH_KIT.md` with the new snapshot numbers.
+- **Tuesday:** read the newest `ranks/` file. For the Actor with the worst visibility, improve one thing: the first description line, the SEO description, or a README FAQ answer that matches a buyer phrase. One change, logged in `research/LISTINGS.md` with the date.
+- **Wednesday:** product quality. Pick one Actor and add one small, useful improvement buyers in its niche expect (for example a missing filter or output field seen on leaders' listings), with a test run recorded in its COMPLIANCE.md.
+- **Thursday:** data site. Add one new section or page to `scripts/snapshot.mjs` that answers a real search question (for example "which companies hire remote engineers in Europe") using data we already collect. Aggregate counts only.
+- **Friday:** research. Compare the `leaders` (top 5 per buyer phrase) in this week's and last week's `ranks/` files on the `data` branch, note what changed (titles, first lines, users, reviews), and write one concrete idea into the Work queue.
+- **Saturday and Sunday:** quiet unless something is broken.
+
+Every change goes through a PR and the `ci` check, merged by you unless it is on Johnathan's list.
 
 ## How to reach Johnathan
 

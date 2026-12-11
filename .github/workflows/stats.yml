@@ -18,6 +18,8 @@ jobs:
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: node scripts/apify-ops.mjs stats
+      - name: Store search ranks (public API, no token)
+        run: node scripts/ranks.mjs /tmp/ranks.json
       - name: Commit to the data branch
         run: |
           f=$(ls stats/*.json | tail -1)
@@ -30,6 +32,6 @@ jobs:
           else
             git checkout --orphan data && git rm -rfq . && echo "Daily stats written by stats.yml." > README.md && git add README.md
           fi
-          mkdir -p stats && cp /tmp/today.json "stats/$(basename "$f")"
-          git add stats && git commit -qm "stats $(basename "$f" .json)" || echo "No change"
+          mkdir -p stats ranks && cp /tmp/today.json "stats/$(basename "$f")" && cp /tmp/ranks.json "ranks/$(basename "$f")"
+          git add stats ranks && git commit -qm "stats $(basename "$f" .json)" || echo "No change"
           git push origin data
