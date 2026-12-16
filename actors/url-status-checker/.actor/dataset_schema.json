@@ -26,7 +26,7 @@
       "flags": {
         "type": "array",
         "items": { "type": "string" },
-        "description": "broken, redirect-chain, redirect-loop, http-to-https, https-to-http, temporary-redirect, slow, robots-blocked, timeout"
+        "description": "broken, redirect-chain, cross-domain-redirect, redirect-loop, http-to-https, https-to-http, temporary-redirect, slow, robots-blocked, timeout"
       },
       "error": { "type": ["string", "null"], "description": "For example invalid-url, timeout, redirect-loop, too-many-redirects or network-error: ENOTFOUND" },
       "robotsBlocked": { "type": "boolean", "description": "True when robots.txt disallows the URL (or a redirect target), so it was not requested" },

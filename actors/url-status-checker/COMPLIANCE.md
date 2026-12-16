@@ -40,3 +40,7 @@ There is no fixed source. The Actor only requests URLs the user supplies, plus t
 ## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
 
 3 URLs in 5 s, platform usage US$0.0001. Too small a sample to measure per-1,000 cost; the local 1,000-URL estimate of about US$0.015 stands until a larger run is measured.
+
+## Update 16 Dec 2026: cross-domain-redirect flag
+
+Added the `cross-domain-redirect` flag (chain ends on a different site than it started on, leading `www.` ignored). It is computed from hops already fetched, so no extra requests, no new data and no cost change. Local test with a test server: `http://localhost:8123/a` 301 to `http://127.0.0.1:8123/b` got the flag; the direct 200 URL got no flags. `npx tsc --noEmit` passed. Needs `deploy.yml` after merge to go live.
