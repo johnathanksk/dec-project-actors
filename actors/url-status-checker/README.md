@@ -13,7 +13,7 @@ Paste a list of URLs. Get back the status code, every redirect hop and a short l
 ## What's nice about it
 
 - **The full redirect chain**, hop by hop, not just start and finish.
-- **Flags you can filter on:** `broken`, `redirect-chain`, `redirect-loop`, `http-to-https`, `https-to-http`, `temporary-redirect`, `slow`, `robots-blocked`, `timeout`.
+- **Flags you can filter on:** `broken`, `redirect-chain`, `cross-domain-redirect`, `redirect-loop`, `http-to-https`, `https-to-http`, `temporary-redirect`, `slow`, `robots-blocked`, `timeout`.
 - HEAD first, GET only when a server insists. Light on your sites, quick for you.
 - Duplicates removed. Invalid URLs come back free of charge.
 
@@ -178,6 +178,7 @@ One record per input URL. This is `http://github.com`, which redirects once to H
 |---|---|
 | `broken` | Final status is 4xx or 5xx, or the request failed (network error, timeout, loop, too many redirects) |
 | `redirect-chain` | More than one redirect before the final page |
+| `cross-domain-redirect` | The chain ends on a different site than it started on (a leading `www.` is ignored) |
 | `redirect-loop` | A redirect points back to a URL already visited in the chain |
 | `http-to-https` | A hop moves from HTTP to HTTPS |
 | `https-to-http` | A hop moves from HTTPS down to HTTP |

@@ -129,6 +129,9 @@ export async function checkUrl(inputUrl: string, startUrl: string, method: Metho
     const hopCount = hops.filter((h) => isRedirect(h.statusCode) && h.location).length;
     if (hopCount > 1) flags.add('redirect-chain');
     if (robotsBlocked) flags.add('robots-blocked');
+    // Flag chains that leave the starting site (a www or subdomain-free match counts as the same site).
+    const siteOf = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+    if (hops.length > 1 && siteOf(hops[hops.length - 1].url) !== siteOf(startUrl)) flags.add('cross-domain-redirect');
     if ((finalStatusCode !== null && finalStatusCode >= 400) || (error && !NOT_BROKEN_ERRORS.has(error))) flags.add('broken');
     if (requested && totalMs > SLOW_MS) flags.add('slow');
     // After a loop or too many redirects the chain ends on the last 3xx actually received.
@@ -138,7 +141,7 @@ export async function checkUrl(inputUrl: string, startUrl: string, method: Metho
         finalStatusCode = last.statusCode;
     }
     const ok = !error && !robotsBlocked && finalStatusCode !== null && finalStatusCode >= 200 && finalStatusCode < 300;
-    const order = ['broken', 'timeout', 'redirect-loop', 'redirect-chain', 'temporary-redirect', 'http-to-https', 'https-to-http', 'slow', 'robots-blocked'];
+    const order = ['broken', 'timeout', 'redirect-loop', 'redirect-chain', 'cross-domain-redirect', 'temporary-redirect', 'http-to-https', 'https-to-http', 'slow', 'robots-blocked'];
 
     return {
         inputUrl,
