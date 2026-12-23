@@ -44,6 +44,13 @@
       "editor": "stringList",
       "default": []
     },
+    "excludeKeywords": {
+      "title": "Exclude keywords",
+      "type": "array",
+      "description": "Drop jobs whose title or tags contain any of these words, for example \"senior\", \"intern\" or \"manager\". Applied after the search terms.",
+      "editor": "stringList",
+      "default": []
+    },
     "postedWithinDays": {
       "title": "Posted within (days)",
       "type": "integer",

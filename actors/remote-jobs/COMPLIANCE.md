@@ -47,3 +47,7 @@ Jobicy's terms ask that syncs start at most once an hour. The Actor now enforces
 ## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
 
 455 jobs in 54 s, platform usage US$0.0033, so about US$0.007 per 1,000 jobs including start-up. Price US$1.00 per 1,000 is about 140 times cost.
+
+## excludeKeywords filter (added 23 Dec 2026)
+
+New optional input `excludeKeywords`: drops jobs whose title or tags contain any listed word (case-insensitive substring). Default empty, so existing runs behave as before. Pricing and sources are unchanged. Checks: `npx tsc --noEmit` passes and the input schema parses. A live run was not possible from the cloud session (job board hosts are not reachable here), so the first Apify health run after deploy is the functional test.
