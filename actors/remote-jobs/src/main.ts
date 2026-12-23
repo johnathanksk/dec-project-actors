@@ -9,6 +9,7 @@ interface Input {
     searchTerms: string[];
     sources?: Source[];
     locationKeywords?: string[];
+    excludeKeywords?: string[];
     postedWithinDays?: number;
     includeDescriptionSnippet?: boolean;
     maxItems?: number;
@@ -147,6 +148,7 @@ try {
         }
     }
     if (!sources.length) throw new Error('Jobicy was read less than an hour ago and is the only source selected. Try again later or add other sources.');
+    const excl = (input.excludeKeywords ?? []).filter((s) => typeof s === 'string' && s.trim()).map((s) => s.trim().toLowerCase());
     const locKw = (input.locationKeywords ?? []).filter(Boolean);
     const days = Math.max(1, Math.min(input.postedWithinDays ?? 30, 365));
     const since = new Date(Date.now() - days * 86_400_000).toISOString();
@@ -172,6 +174,7 @@ try {
             s.fetched += batch.length;
             for (const job of batch) {
                 if (!job.title || !matchesAny([job.title, ...job.tags], terms) || !matchesAny([job.location], locKw)) continue;
+                if (excl.length && [job.title, ...job.tags].some((x) => excl.some((w) => x.toLowerCase().includes(w)))) continue;
                 if (job.postedAt && job.postedAt < since) continue;
                 const key = `${norm(job.companyName)}|${norm(job.title)}`;
                 if (runKeys.has(key)) { duplicates++; continue; }

@@ -108,6 +108,7 @@ Yes, these are public listings the boards publish for job seekers. No personal d
 | Search terms (required) | One per line, for example `engineer`, `marketing`. Use `*` for all jobs |
 | Sources | Optional. Any of `remoteok`, `jobicy`, `weworkremotely`. Default: all |
 | Location keywords | Optional. For example `Anywhere`, `Worldwide`, `Europe`, `USA` |
+| Exclude keywords | Optional. Drops jobs whose title or tags contain a word, for example `senior`, `intern`, `manager` |
 | Posted within (days) | Default 30 |
 | Include a short description snippet | On by default. First 300 characters, emails and phone numbers removed |
 | Maximum jobs | Default 500, up to 10,000 |
