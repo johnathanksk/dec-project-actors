@@ -25,3 +25,13 @@ Source: public Store API, top 40 results for 2 to 6 buyer searches per niche, so
 Each Actor also got an SEO title (60 characters or fewer) and an SEO description (160 or fewer) in `store.json`, applied by `publish.yml`, and a first description line in the leaders' pattern with the price in it.
 
 Considered and rejected: "first N results free per run". Our core use is small daily only-new runs, so that would make most real usage free. Instead, each README says what is true: a test run costs under a cent.
+
+## Friday rank comparison, 17 Dec vs 24 Dec 2026
+
+Source: `ranks/2026-12-17.json` and `ranks/2026-12-24.json` on the `data` branch.
+
+- **Visibility:** still none of 25 buyer phrases in the top 100 for any Actor. Only url-status-checker shows for its exact title: rank 84, now 74.
+- **Leaders:** the top 5 lists barely changed. Monthly users moved by a few to a few dozen. Biggest swings: App Store Scraper (wulfcare) +89 to 428, Shopify Store Leads -55, Indeed Cheerio -33. No new leader with a fresh title pattern.
+- **Pattern:** the one listing that climbs for us is the one whose slug and title match a phrase buyers type ("bulk url status"). Our other four slugs (career-site-jobs, remote-jobs, shopify-products, app-listing-details) match few typed phrases.
+- **Idea for the next Tuesday copy experiment (29 Dec):** career-site-jobs. Leaders for "greenhouse jobs" and "ashby jobs" put the ATS name in the first words of the first line. Move "Greenhouse, Lever, Ashby" to the start of the first description line and the SEO description, keep the title. Log it here, compare ranks on 12 Jan.
+- **No change made today.** The last copy change was 10 Dec, so one is allowed; it waits for Tuesday per the rotation.

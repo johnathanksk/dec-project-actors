@@ -140,3 +140,4 @@ Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad T
 4. Start the weekly Store search rank checks for every Actor's buyerPhrases.
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
 6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).
+7. Next copy experiment (idea from 25 Dec rank comparison, see `research/LISTINGS.md`): on Tuesday 29 Dec, move the ATS names to the start of the career-site-jobs first description line and SEO description. Compare ranks on 12 Jan.
