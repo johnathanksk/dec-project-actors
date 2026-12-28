@@ -1,11 +1,11 @@
-# Launch kit (week of 10 Dec 2026)
+# Launch kit (refreshed 28 Dec 2026)
 
-Ready to paste. Post from your own accounts, one platform a day is plenty. Every post says you built the tools. Numbers are from the 2026-W50 snapshots and stay true for this week.
+Ready to paste. Post from your own accounts, one platform a day is plenty. Every post says you built the tools. Totals and company counts are from the 2026-W52 snapshots. The remote shares (7% anywhere, about half US only, 1% with a salary) were measured in W50 and have not been re-measured, so check the latest remote page before posting.
 
 **Links**
 - Data site: https://johnathanksk.github.io/dec-project-actors/
-- Startup hiring tracker: https://johnathanksk.github.io/dec-project-actors/hiring-tracker/2026-W50.html
-- Remote hiring snapshot: https://johnathanksk.github.io/dec-project-actors/remote-hiring/2026-W50.html
+- Startup hiring tracker: https://johnathanksk.github.io/dec-project-actors/hiring-tracker/2026-W52.html
+- Remote hiring snapshot: https://johnathanksk.github.io/dec-project-actors/remote-hiring/2026-W52.html
 - Career Site Jobs Scraper: https://apify.com/orcaline/career-site-jobs
 - Remote Jobs Scraper: https://apify.com/orcaline/remote-jobs
 - Bulk URL Status & Redirect Checker: https://apify.com/orcaline/url-status-checker
@@ -24,10 +24,10 @@ Ready to paste. Post from your own accounts, one platform a day is plenty. Every
 
 > Spent a few evenings building a small thing: a weekly tracker of open roles at 33 well-known tech companies, pulled straight from their public job boards.
 >
-> This week: 7,063 open roles in total.
-> OpenAI 883. Databricks 820. Stripe 737. Anthropic 681. Cloudflare 543.
+> This week: 7,068 open roles in total.
+> OpenAI 905. Databricks 745. Stripe 738. Anthropic 723. Cloudflare 561.
 >
-> Also counted every remote job posted on three big remote boards in the last 7 days: 1,858. Only 7% are truly "work from anywhere". About half are US-only. And just 1% publish a salary.
+> Also counted every remote job posted on three big remote boards in the last 7 days: 1,739. Only 7% are truly "work from anywhere". About half are US-only. And just 1% publish a salary.
 >
 > It rebuilds itself every Monday. Free to read, no sign-up:
 > https://johnathanksk.github.io/dec-project-actors/
@@ -36,11 +36,11 @@ Ready to paste. Post from your own accounts, one platform a day is plenty. Every
 
 ## 2. X / Twitter (thread)
 
-1/ Built a weekly tracker of open roles at 33 tech companies, straight from their public job boards. This week: 7,063 roles.
+1/ Built a weekly tracker of open roles at 33 tech companies, straight from their public job boards. This week: 7,068 roles.
 
-2/ Top five: OpenAI 883, Databricks 820, Stripe 737, Anthropic 681, Cloudflare 543.
+2/ Top five: OpenAI 905, Databricks 745, Stripe 738, Anthropic 723, Cloudflare 561.
 
-3/ Remote side: 1,858 remote jobs posted in 7 days across three boards. 7% are truly anywhere. About half are US-only. 1% show a salary.
+3/ Remote side: 1,739 remote jobs posted in 7 days across three boards. 7% are truly anywhere. About half are US-only. 1% show a salary.
 
 4/ Updates every Monday, free: https://johnathanksk.github.io/dec-project-actors/
 
@@ -54,9 +54,9 @@ Check the rules first. Suggested places to look: r/SideProject, r/webscraping (o
 
 Title: I built a free weekly tracker of open roles at 33 tech companies (from their public job boards)
 
-> Weekend-sized project that grew a bit. Every Monday a script counts open roles at 33 companies straight from their Greenhouse, Lever and Ashby boards, and posts the numbers with week-over-week change. This week: 7,063 roles, OpenAI leading with 883.
+> Weekend-sized project that grew a bit. Every Monday a script counts open roles at 33 companies straight from their Greenhouse, Lever and Ashby boards, and posts the numbers with week-over-week change. This week: 7,068 roles, OpenAI leading with 905.
 >
-> It also does a remote hiring snapshot: 1,858 remote jobs posted in the last 7 days across Remote OK, Jobicy and We Work Remotely. Only 7% are open to anywhere, and 1% show a salary.
+> It also does a remote hiring snapshot: 1,739 remote jobs posted in the last 7 days across Remote OK, Jobicy and We Work Remotely. Only 7% are open to anywhere, and 1% show a salary.
 >
 > Site (free, no sign-up): https://johnathanksk.github.io/dec-project-actors/
 > Code (open source): https://github.com/johnathanksk/dec-project-actors
@@ -67,7 +67,7 @@ Title: I built a free weekly tracker of open roles at 33 tech companies (from th
 
 Title: I counted every remote job posted on 3 big boards last week. Only 7% were truly "work from anywhere".
 
-> 1,858 remote jobs posted in 7 days (Remote OK, Jobicy, We Work Remotely, duplicates removed).
+> 1,739 remote jobs posted in 7 days (Remote OK, Jobicy, We Work Remotely, duplicates removed).
 > - US only: about 48%
 > - Europe and UK: 21%
 > - Anywhere: 7%
@@ -88,19 +88,19 @@ First comment:
 
 > I wanted a clean feed of open jobs for a handful of companies without scraping HTML, so I built this on the public job-board APIs that Greenhouse, Lever, Ashby and Recruitee already expose. It respects robots.txt, waits between requests, and drops recruiter contact details.
 >
-> As a demo, a weekly page counts open roles at 33 companies: https://johnathanksk.github.io/dec-project-actors/ (7,063 this week).
+> As a demo, a weekly page counts open roles at 33 companies: https://johnathanksk.github.io/dec-project-actors/ (7,068 this week).
 >
 > It is also on Apify for people who want it hosted, but the code runs locally with Node. Feedback welcome.
 
 ## 5. dev.to (or Medium) article
 
-Title: I counted 7,063 open roles at 33 tech companies using their public job-board APIs
+Title: I counted 7,068 open roles at 33 tech companies using their public job-board APIs
 
 Outline (each section 2 to 4 short paragraphs):
 1. The question: who is actually hiring right now, without a jobs site in the middle?
 2. The trick: Greenhouse, Lever and Ashby all have public job-board APIs. One GET request per company.
 3. This week's numbers: the top 10 table from the tracker page.
-4. Remote work reality check: 1,858 jobs, 7% anywhere, 1% with salary.
+4. Remote work reality check: 1,739 jobs, 7% anywhere, 1% with salary.
 5. Being polite: robots.txt, rate limits, no personal data.
 6. Try it: code on GitHub, hosted version on Apify (disclose you built it).
 
@@ -108,9 +108,9 @@ Outline (each section 2 to 4 short paragraphs):
 
 Slides:
 1. "Who's hiring in tech right now?"
-2. "7,063 open roles at 33 companies"
-3. "OpenAI 883 / Databricks 820 / Stripe 737 / Anthropic 681"
-4. "Remote jobs last week: 1,858"
+2. "7,068 open roles at 33 companies"
+3. "OpenAI 905 / Databricks 745 / Stripe 738 / Anthropic 723"
+4. "Remote jobs last week: 1,739"
 5. "Truly work-from-anywhere: 7%"
 6. "Free weekly tracker, link in bio"
 
