@@ -41,3 +41,4 @@ Future items created by GitHub Actions on Claude's behalf (the five Apify Actors
 | 2026-12-21 | reports/2026-52.md | file |
 | 2026-12-21 | drafts/devto-2026-52.md | file |
 | 2026-12-28 | reports/2026-53.md | file |
+| 2026-12-28 | marketing/LAUNCH_KIT.md refreshed with W52 numbers (edit of existing file) | file |
