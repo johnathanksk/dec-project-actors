@@ -35,3 +35,7 @@ Source: `ranks/2026-12-17.json` and `ranks/2026-12-24.json` on the `data` branch
 - **Pattern:** the one listing that climbs for us is the one whose slug and title match a phrase buyers type ("bulk url status"). Our other four slugs (career-site-jobs, remote-jobs, shopify-products, app-listing-details) match few typed phrases.
 - **Idea for the next Tuesday copy experiment (29 Dec):** career-site-jobs. Leaders for "greenhouse jobs" and "ashby jobs" put the ATS name in the first words of the first line. Move "Greenhouse, Lever, Ashby" to the start of the first description line and the SEO description, keep the title. Log it here, compare ranks on 12 Jan.
 - **No change made today.** The last copy change was 10 Dec, so one is allowed; it waits for Tuesday per the rotation.
+
+## Copy experiment, 29 Dec 2026
+
+career-site-jobs: moved "Greenhouse, Lever, Ashby and Recruitee" to the start of the first description line (actor.json, README first line) and of the SEO description (store.json). Title and price unchanged. Compare ranks and users on 12 Jan 2027.
