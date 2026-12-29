@@ -1,6 +1,6 @@
 # Career Site Jobs Scraper
 
-Track open jobs at the companies you pick, straight from their Greenhouse, Lever, Ashby and Recruitee career sites. Title and location filters, only-new mode for daily alerts. $1 per 1,000 jobs.
+Greenhouse, Lever, Ashby and Recruitee jobs scraper: track open jobs at the companies you pick, straight from their career sites. Title and location filters, only-new mode for daily alerts. $1 per 1,000 jobs.
 
 Point it at a few companies. Get every open job back as clean, structured data. That's the whole trick. A test run with the example input costs about 5 cents.
 
