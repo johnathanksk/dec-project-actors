@@ -27,6 +27,18 @@
       "description": "Adds each variant's title, SKU, price and availability to the product record.",
       "default": false
     },
+    "onlyOnSale": {
+      "title": "Only products on sale",
+      "type": "boolean",
+      "description": "Return only products with a compare-at price above the current price. Output also has discountPercent.",
+      "default": false
+    },
+    "onlyInStock": {
+      "title": "Only products in stock",
+      "type": "boolean",
+      "description": "Return only products with at least one available variant.",
+      "default": false
+    },
     "maxItems": {
       "title": "Maximum products in total",
       "type": "integer",

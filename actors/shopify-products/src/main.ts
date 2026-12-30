@@ -8,6 +8,8 @@ interface Input {
     maxItems?: number;
     onlyNewSinceLastRun?: boolean;
     includeVariants?: boolean;
+    onlyOnSale?: boolean;
+    onlyInStock?: boolean;
 }
 
 type R = Record<string, any>;
@@ -50,6 +52,7 @@ function toRecord(store: string, p: R, includeVariants: boolean) {
         maxPrice: prices.length ? Math.max(...prices) : null,
         compareAtMinPrice: minCompare,
         onSale: minPrice !== null && minCompare !== null && minCompare > minPrice,
+        discountPercent: minPrice !== null && minCompare !== null && minCompare > minPrice ? Math.round((1 - minPrice / minCompare) * 1000) / 10 : null,
         variantCount: variants.length,
         availableVariantCount: available,
         inStock: available > 0,
@@ -75,6 +78,8 @@ try {
     const perStore = Math.max(1, Math.min(input.maxProductsPerStore ?? 1000, 25_000));
     const maxItems = Math.max(1, Math.min(input.maxItems ?? 1000, 100_000));
     const includeVariants = input.includeVariants === true;
+    const onlyOnSale = input.onlyOnSale === true;
+    const onlyInStock = input.onlyInStock === true;
     const seen = input.onlyNewSinceLastRun ? await openSeenState('shopify-products-state', [...stores].sort()) : null;
 
     let pushed = 0;
@@ -91,7 +96,9 @@ try {
             for (const p of products) {
                 const key = `${store}:${p.id}`;
                 if (seen?.has(key)) continue;
-                const res = await Actor.pushData(toRecord(store, p, includeVariants), 'product');
+                const record = toRecord(store, p, includeVariants);
+                if ((onlyOnSale && !record.onSale) || (onlyInStock && !record.inStock)) continue;
+                const res = await Actor.pushData(record, 'product');
                 seen?.add(key);
                 pushed++;
                 storeCount++;

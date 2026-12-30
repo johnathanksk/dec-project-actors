@@ -108,6 +108,8 @@ Yes, it is the same catalogue any shopper sees on the store. The output holds pr
 | Include variant details | Off by default |
 | Maximum products in total | Default 1,000 |
 | Only new products since last run | Off by default |
+| Only products on sale | Off by default. Keeps products whose compare-at price is above the price. |
+| Only products in stock | Off by default. Keeps products with at least one available variant. |
 
 Example input:
 
@@ -137,6 +139,7 @@ One record per product:
   "maxPrice": 54.99,
   "compareAtMinPrice": 24.99,
   "onSale": true,
+  "discountPercent": 20,
   "variantCount": 4,
   "availableVariantCount": 3,
   "inStock": true,

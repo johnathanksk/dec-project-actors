@@ -35,3 +35,7 @@ Each store's public storefront catalogue at `https://<store>/products.json?limit
 ## First platform run (9 Dec 2026, Apify, 256 MB, health check on prefilled input)
 
 992 products in 130 s, platform usage US$0.0048, so about US$0.005 per 1,000 products including start-up. Price US$1.00 per 1,000 is about 200 times cost.
+
+## Filters and discount field (30 Dec 2026)
+
+Added `onlyOnSale`, `onlyInStock` (both default off) and a `discountPercent` output field. They only filter or derive from data already fetched, so no extra requests. Typecheck passes. A live run from the cloud session was not possible: every store's `products.json` was skipped by the robots.txt check there, which the Actor treats as a refusal. The first Apify health run after merge is the live test; check its dataset for `discountPercent`.
