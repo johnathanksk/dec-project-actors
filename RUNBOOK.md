@@ -141,3 +141,4 @@ Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad T
 5. Step 4: check the current Apify affiliate and Fair Share terms, and draft claim emails for matching Apify Ideas entries (Johnathan sends them).
 6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).
 7. Done 29 Dec 2026: career-site-jobs copy experiment (see `research/LISTINGS.md`). Next: on 12 Jan 2027 compare ranks and users for career-site-jobs against the 28 Dec baseline, then pick the next Tuesday experiment.
+8. Done 30 Dec 2026: shopify-products filters (onlyOnSale, onlyInStock) and discountPercent field (see its COMPLIANCE.md). Next Wednesday: pick another Actor.
