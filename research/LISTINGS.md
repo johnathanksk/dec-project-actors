@@ -39,3 +39,14 @@ Source: `ranks/2026-12-17.json` and `ranks/2026-12-24.json` on the `data` branch
 ## Copy experiment, 29 Dec 2026
 
 career-site-jobs: moved "Greenhouse, Lever, Ashby and Recruitee" to the start of the first description line (actor.json, README first line) and of the SEO description (store.json). Title and price unchanged. Compare ranks and users on 12 Jan 2027.
+
+## Friday rank comparison, 24 Dec vs 31 Dec 2026
+
+Source: `ranks/2026-12-24.json` and `ranks/2026-12-31.json` on the `data` branch.
+
+- **Visibility:** still none of 25 buyer phrases in the top 100 for any Actor. url-status-checker is the only one showing for its exact title: rank 68, up from 74 (84 on 10 Dec). Slow, steady climb.
+- **Leaders:** no leader changed title or price wording. Users30 swings: wulfcare App Store Scraper 428 to 569 and sourabhbgp Apple App Store Scraper 44 to 153 (app-listing-details niche); jobo.world ATS Jobs API 466 to 575 (career-site-jobs niche); memo23 remote-jobs-aggregator 204 to 153 (remote-jobs niche). Shopify leaders are flat.
+- **Pattern:** the niches with a fast riser (app stores, ATS jobs) are growing, so demand exists. Remote jobs is flat to falling, so it is the weakest niche for us.
+- **Idea for the Tuesday 5 Jan copy experiment:** remote-jobs. Leader titles and first lines name the boards. Lead the first description line and SEO description with "Remote OK, Jobicy, We Work Remotely" and keep the title. Last copy change on remote-jobs was 10 Dec, so one is allowed. Compare ranks on 19 Jan.
+- **Next check:** 12 Jan, career-site-jobs ranks against the 28 Dec baseline.
+- No Actor code or copy changed today.
