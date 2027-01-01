@@ -142,3 +142,4 @@ Done on 9 Dec 2026: Step 1 census; Temasek cleared by Johnathan; Instahyre, Ad T
 6. Weekly: Store search rank check for each Actor's `buyerPhrases` (see Weekly run).
 7. Done 29 Dec 2026: career-site-jobs copy experiment (see `research/LISTINGS.md`). Next: on 12 Jan 2027 compare ranks and users for career-site-jobs against the 28 Dec baseline, then pick the next Tuesday experiment.
 8. Done 30 Dec 2026: shopify-products filters (onlyOnSale, onlyInStock) and discountPercent field (see its COMPLIANCE.md). Next Wednesday: pick another Actor.
+9. Done 1 Jan 2027: Friday rank comparison (see `research/LISTINGS.md`). Next Tuesday, 5 Jan: remote-jobs copy experiment (lead with the board names). 12 Jan: compare career-site-jobs ranks against the 28 Dec baseline.
